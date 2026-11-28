@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-28 13:28",
- "total": 920,
+ "atualizado": "2026-11-28 13:31",
+ "total": 901,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -108,23 +108,7 @@
    ]
   },
   {
-   "arquivo": "agua-mineral-bulnez-com-gas-510ml.jpg",
-   "produto": "Água Mineral Bulnez Com Gás 510ml",
-   "tamanho": "510 ml",
-   "outros_nomes": [
-    "agua mineral bulnez com gas 510ml"
-   ]
-  },
-  {
    "arquivo": "agua-mineral-bulnez-sem-gas-1-5l-2.jpg",
-   "produto": "Água Mineral Bulnez Sem Gás 1,5L",
-   "tamanho": "1500 ml",
-   "outros_nomes": [
-    "agua mineral bulnez sem gas 1,5l"
-   ]
-  },
-  {
-   "arquivo": "agua-mineral-bulnez-sem-gas-1-5l.jpg",
    "produto": "Água Mineral Bulnez Sem Gás 1,5L",
    "tamanho": "1500 ml",
    "outros_nomes": [
@@ -249,14 +233,7 @@
    "produto": "Água Sanitária Qboa 2 Litros",
    "tamanho": "",
    "outros_nomes": [
-    "agua sanitaria qboa 2 litros"
-   ]
-  },
-  {
-   "arquivo": "agua-sanitaria-qboa-2l.jpg",
-   "produto": "Água Sanitária Qboa 2L",
-   "tamanho": "2000 ml",
-   "outros_nomes": [
+    "agua sanitaria qboa 2 litros",
     "agua sanitaria qboa 2l"
    ]
   },
@@ -477,19 +454,12 @@
    ]
   },
   {
-   "arquivo": "arroz-barao-tipo1-5kg.jpg",
-   "produto": "Arroz Barão Tipo1 5kg",
-   "tamanho": "5000 g",
-   "outros_nomes": [
-    "arroz barao tipo1 5kg"
-   ]
-  },
-  {
    "arquivo": "arroz-barao-tradicional-tipo-1-5kg.jpg",
    "produto": "Arroz Barão Tradicional Tipo 1 5KG",
    "tamanho": "5000 g",
    "outros_nomes": [
-    "arroz barao tradicional tipo 1 5kg"
+    "arroz barao tradicional tipo 1 5kg",
+    "arroz barao tipo1 5kg"
    ]
   },
   {
@@ -525,28 +495,14 @@
    ]
   },
   {
-   "arquivo": "arroz-cristal-5kg.jpg",
-   "produto": "Arroz Cristal 5kg",
-   "tamanho": "5000 g",
-   "outros_nomes": [
-    "arroz cristal 5kg"
-   ]
-  },
-  {
-   "arquivo": "arroz-cristal-alimentos-tipo1-5kg.jpg",
-   "produto": "Arroz Cristal Alimentos Tipo1 5kg",
-   "tamanho": "5000 g",
-   "outros_nomes": [
-    "arroz cristal alimentos tipo1 5kg"
-   ]
-  },
-  {
    "arquivo": "arroz-cristal-tradicional-tipo-1-5kg.jpg",
    "produto": "Arroz Cristal Tradicional Tipo 1 5KG",
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz cristal tradicional tipo 1 5kg",
-    "arroz cristal tipo 1 5kg"
+    "arroz cristal tipo 1 5kg",
+    "arroz cristal alimentos tipo1 5kg",
+    "arroz cristal 5kg"
    ]
   },
   {
@@ -2207,19 +2163,12 @@
    ]
   },
   {
-   "arquivo": "creme-de-leite-bendito-200g.jpg",
-   "produto": "Creme de Leite Bendito 200g",
-   "tamanho": "200 g",
-   "outros_nomes": [
-    "creme de leite bendito 200g"
-   ]
-  },
-  {
    "arquivo": "creme-de-leite-bendito-tp-200g.jpg",
    "produto": "Creme de Leite Bendito TP 200G",
    "tamanho": "200 g",
    "outros_nomes": [
-    "creme de leite bendito tp 200g"
+    "creme de leite bendito tp 200g",
+    "creme de leite bendito 200g"
    ]
   },
   {
@@ -2783,14 +2732,6 @@
    ]
   },
   {
-   "arquivo": "extrato-de-tomate-elefante-pote-300g.jpg",
-   "produto": "Extrato de Tomate Elefante Pote 300g",
-   "tamanho": "300 g",
-   "outros_nomes": [
-    "extrato de tomate elefante pote 300g"
-   ]
-  },
-  {
    "arquivo": "extrato-de-tomate-elefante-so-tomate-pote-300g.jpg",
    "produto": "Extrato de Tomate Elefante Só Tomate Pote 300g",
    "tamanho": "300 g",
@@ -2803,7 +2744,8 @@
    "produto": "Extrato de Tomate Elefante Tradicional Pote 300G",
    "tamanho": "300 g",
    "outros_nomes": [
-    "extrato de tomate elefante tradicional pote 300g"
+    "extrato de tomate elefante tradicional pote 300g",
+    "extrato de tomate elefante pote 300g"
    ]
   },
   {
@@ -4050,14 +3992,6 @@
    ]
   },
   {
-   "arquivo": "linguica-calabresa-seara-400g.jpg",
-   "produto": "Linguiça Calabresa Seara 400g",
-   "tamanho": "400 g",
-   "outros_nomes": [
-    "linguica calabresa seara 400g"
-   ]
-  },
-  {
    "arquivo": "linguica-de-frango-sadia-700g.jpg",
    "produto": "Linguiça de Frango Sadia 700g",
    "tamanho": "700 g",
@@ -4131,14 +4065,6 @@
   },
   {
    "arquivo": "linguica-paio-perdigao-370g-2.jpg",
-   "produto": "Linguiça Paio Perdigão 370g",
-   "tamanho": "370 g",
-   "outros_nomes": [
-    "linguica paio perdigao 370g"
-   ]
-  },
-  {
-   "arquivo": "linguica-paio-perdigao-370g.jpg",
    "produto": "Linguiça Paio Perdigão 370g",
    "tamanho": "370 g",
    "outros_nomes": [
@@ -4490,22 +4416,6 @@
    ]
   },
   {
-   "arquivo": "margarina-qualy-c-sal-500g.jpg",
-   "produto": "Margarina Qualy C/ Sal 500g",
-   "tamanho": "500 g",
-   "outros_nomes": [
-    "margarina qualy c sal 500g"
-   ]
-  },
-  {
-   "arquivo": "margarina-qualy-com-sal-500g.jpg",
-   "produto": "Margarina Qualy com Sal 500g",
-   "tamanho": "500 g",
-   "outros_nomes": [
-    "margarina qualy com sal 500g"
-   ]
-  },
-  {
    "arquivo": "margarina-qualy-com-sal-light-zero-lactose-pote-500g.jpg",
    "produto": "Margarina Qualy com Sal Light Zero Lactose Pote 500g",
    "tamanho": "500 g",
@@ -4550,7 +4460,9 @@
    "produto": "Margarina Qualy Tradicional com Sal 500G",
    "tamanho": "500 g",
    "outros_nomes": [
-    "margarina qualy tradicional com sal 500g"
+    "margarina qualy tradicional com sal 500g",
+    "margarina qualy com sal 500g",
+    "margarina qualy c sal 500g"
    ]
   },
   {
@@ -4602,14 +4514,6 @@
    ]
   },
   {
-   "arquivo": "milho-verde-bonare-170g.jpg",
-   "produto": "Milho Verde Bonare 170g",
-   "tamanho": "170 g",
-   "outros_nomes": [
-    "milho verde bonare 170g"
-   ]
-  },
-  {
    "arquivo": "milho-verde-bonare-em-conserva-sache-170g.jpg",
    "produto": "Milho Verde Bonare em Conserva Sachê 170g",
    "tamanho": "170 g",
@@ -4622,7 +4526,8 @@
    "produto": "Milho Verde Bonare Lata 170g",
    "tamanho": "170 g",
    "outros_nomes": [
-    "milho verde bonare lata 170g"
+    "milho verde bonare lata 170g",
+    "milho verde bonare 170g"
    ]
   },
   {
@@ -5291,14 +5196,6 @@
    ]
   },
   {
-   "arquivo": "pao-de-forma-pullman-tradicional-480g.jpg",
-   "produto": "Pão de Forma Pullman Tradicional 480g",
-   "tamanho": "480 g",
-   "outros_nomes": [
-    "pao de forma pullman tradicional 480g"
-   ]
-  },
-  {
    "arquivo": "pao-de-forma-seven-boys-leite-450g.jpg",
    "produto": "Pão de Forma Seven Boys Leite 450g",
    "tamanho": "450 g",
@@ -5500,14 +5397,6 @@
   },
   {
    "arquivo": "papel-higienico-neve-folha-dupla-40m-6-rolos-2.jpg",
-   "produto": "Papel Higiênico Neve Folha Dupla 40m 6 rolos",
-   "tamanho": "",
-   "outros_nomes": [
-    "papel higienico neve folha dupla 40m 6 rolos"
-   ]
-  },
-  {
-   "arquivo": "papel-higienico-neve-folha-dupla-40m-6-rolos.jpg",
    "produto": "Papel Higiênico Neve Folha Dupla 40m 6 rolos",
    "tamanho": "",
    "outros_nomes": [
@@ -6123,16 +6012,6 @@
    ]
   },
   {
-   "arquivo": "refrigerante-coca-cola-2l.jpg",
-   "produto": "Refrigerante Coca-Cola 2L",
-   "tamanho": "2000 ml",
-   "outros_nomes": [
-    "refrigerante coca cola 2l",
-    "refrigerante coca cola pet 2l",
-    "refrigerante coca cola tradicional pet 2l"
-   ]
-  },
-  {
    "arquivo": "refrigerante-coca-cola-lata-350ml.jpg",
    "produto": "Refrigerante Coca-Cola Lata 350ml",
    "tamanho": "350 ml",
@@ -6145,7 +6024,10 @@
    "produto": "Refrigerante Coca-Cola Original Pet 2 Litros",
    "tamanho": "",
    "outros_nomes": [
-    "refrigerante coca cola original pet 2 litros"
+    "refrigerante coca cola original pet 2 litros",
+    "refrigerante coca cola 2l",
+    "refrigerante coca cola pet 2l",
+    "refrigerante coca cola tradicional pet 2l"
    ]
   },
   {
@@ -6397,14 +6279,6 @@
    ]
   },
   {
-   "arquivo": "sabao-em-po-tixan-ype-maciez-800g.jpg",
-   "produto": "Sabão em Pó Tixan Ypê Maciez 800g",
-   "tamanho": "800 g",
-   "outros_nomes": [
-    "sabao em po tixan ype maciez 800g"
-   ]
-  },
-  {
    "arquivo": "sabao-em-po-tixan-ype-maciez-sache-1-6kg.jpg",
    "produto": "Sabão em Pó Tixan Ypê Maciez Sachê 1,6Kg",
    "tamanho": "1600 g",
@@ -6446,14 +6320,6 @@
   },
   {
    "arquivo": "sabao-em-po-tixan-ype-primavera-800g-2.jpg",
-   "produto": "Sabão em Pó Tixan Ypê Primavera 800g",
-   "tamanho": "800 g",
-   "outros_nomes": [
-    "sabao em po tixan ype primavera 800g"
-   ]
-  },
-  {
-   "arquivo": "sabao-em-po-tixan-ype-primavera-800g.jpg",
    "produto": "Sabão em Pó Tixan Ypê Primavera 800g",
    "tamanho": "800 g",
    "outros_nomes": [
@@ -7249,7 +7115,8 @@
    "produto": "Tempero em Pó Sazón 60G",
    "tamanho": "60 g",
    "outros_nomes": [
-    "tempero em po sazon 60g"
+    "tempero em po sazon 60g",
+    "tempero sazon em po 60g"
    ]
   },
   {
@@ -7306,14 +7173,6 @@
    "tamanho": "40 g",
    "outros_nomes": [
     "tempero para frango kisabor 40g"
-   ]
-  },
-  {
-   "arquivo": "tempero-sazon-em-po-60g.jpg",
-   "produto": "Tempero Sazón em Pó 60G",
-   "tamanho": "60 g",
-   "outros_nomes": [
-    "tempero sazon em po 60g"
    ]
   },
   {
