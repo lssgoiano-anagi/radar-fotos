@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-28 13:31",
- "total": 918,
+ "atualizado": "2026-11-28 13:38",
+ "total": 949,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -8,6 +8,14 @@
    "tamanho": "400 g",
    "outros_nomes": [
     "abacaxi em calda tozzi 400g"
+   ]
+  },
+  {
+   "arquivo": "abobora-cabotia.jpg",
+   "produto": "Abóbora Cabotiá",
+   "tamanho": "",
+   "outros_nomes": [
+    "abobora cabotia"
    ]
   },
   {
@@ -89,6 +97,22 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "acucar refinado uniao 1kg"
+   ]
+  },
+  {
+   "arquivo": "adocante-em-po-sacarose-magro-fit-400g.jpg",
+   "produto": "Adoçante Em Pó Sacarose Magro Fit 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "adocante em po sacarose magro fit 400g"
+   ]
+  },
+  {
+   "arquivo": "adocante-sacarose-uniao-classicos-fit-pacote-500g.jpg",
+   "produto": "Adoçante Sacarose União Clássicos Fit Pacote 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "adocante sacarose uniao classicos fit pacote 500g"
    ]
   },
   {
@@ -570,6 +594,14 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz tio joao branco tipo1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-titular-tipo-1-5kg.jpg",
+   "produto": "Arroz Titular Tipo 1 5Kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz titular tipo 1 5kg"
    ]
   },
   {
@@ -1102,6 +1134,16 @@
    ]
   },
   {
+   "arquivo": "biscoito-rancheiro-rosquinha-recheada-chocolate-90g.jpg",
+   "produto": "Biscoito Rancheiro Rosquinha Recheada Chocolate 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito rancheiro rosquinha recheada chocolate 90g",
+    "biscoito rosquinha recheada rancheiro coco chocolate 90g",
+    "biscoito rosquinha recheada rancheiro 90g"
+   ]
+  },
+  {
    "arquivo": "biscoito-recheado-bono-nestle-chocolate-90g.jpg",
    "produto": "Biscoito Recheado Bono Nestlé Chocolate 90g",
    "tamanho": "90 g",
@@ -1291,6 +1333,46 @@
    "tamanho": "73 g",
    "outros_nomes": [
     "biscoito recheado visconti morango 73g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-rosquinha-coco-zero-lactose-rancheiro-pacote-600g.jpg",
+   "produto": "Biscoito Rosquinha Coco Zero Lactose Rancheiro Pacote 600G",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "biscoito rosquinha coco zero lactose rancheiro pacote 600g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-rosquinha-vegano-chocolate-rancheiro-pacote-300g.jpg",
+   "produto": "Biscoito Rosquinha Vegano Chocolate Rancheiro Pacote 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "biscoito rosquinha vegano chocolate rancheiro pacote 300g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-wafer-vegano-baunilha-rancheiro-pacote-78g.jpg",
+   "produto": "Biscoito Wafer Vegano Baunilha Rancheiro Pacote 78G",
+   "tamanho": "78 g",
+   "outros_nomes": [
+    "biscoito wafer vegano baunilha rancheiro pacote 78g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-wafer-vegano-chocolate-rancheiro-pacote-78g.jpg",
+   "produto": "Biscoito Wafer Vegano Chocolate Rancheiro Pacote 78G",
+   "tamanho": "78 g",
+   "outros_nomes": [
+    "biscoito wafer vegano chocolate rancheiro pacote 78g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-wafer-vegano-limao-rancheiro-pacote-78g.jpg",
+   "produto": "Biscoito Wafer Vegano Limão Rancheiro Pacote 78G",
+   "tamanho": "78 g",
+   "outros_nomes": [
+    "biscoito wafer vegano limao rancheiro pacote 78g"
    ]
   },
   {
@@ -1977,6 +2059,14 @@
    ]
   },
   {
+   "arquivo": "chocolate-kitkat-ao-leite-41-5g.jpg",
+   "produto": "Chocolate Kitkat Ao Leite 41,5G",
+   "tamanho": "42 g",
+   "outros_nomes": [
+    "chocolate kitkat ao leite 41,5g"
+   ]
+  },
+  {
    "arquivo": "chocolate-trio-nestle-cookies-and-cream-90g.jpg",
    "produto": "Chocolate Trio Nestlé Cookies and Cream 90g",
    "tamanho": "90 g",
@@ -2150,6 +2240,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "coxinha da asa seara congelada 1kg"
+   ]
+  },
+  {
+   "arquivo": "coxinhas-das-asas-super-frango-bandeja-1kg.jpg",
+   "produto": "Coxinhas Das Asas Super Frango Bandeja 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "coxinhas das asas super frango bandeja 1kg"
    ]
   },
   {
@@ -2482,6 +2580,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "desinfetante kalipto lavanda lv 2l pg 1,9l"
+   ]
+  },
+  {
+   "arquivo": "desinfetante-proeza-lavanda-2l.jpg",
+   "produto": "Desinfetante Proeza Lavanda 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "desinfetante proeza lavanda 2l"
    ]
   },
   {
@@ -3077,6 +3183,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "feijao carioca pantera tipo 1 1kg"
+   ]
+  },
+  {
+   "arquivo": "feijao-carioca-titular-1kg.jpg",
+   "produto": "Feijão Carioca Titular 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "feijao carioca titular 1kg"
    ]
   },
   {
@@ -4402,6 +4516,14 @@
    ]
   },
   {
+   "arquivo": "manga-palmer.jpg",
+   "produto": "Manga Palmer",
+   "tamanho": "",
+   "outros_nomes": [
+    "manga palmer"
+   ]
+  },
+  {
    "arquivo": "manteiga-piracanjuba-com-sal-500g.jpg",
    "produto": "Manteiga Piracanjuba com Sal 500g",
    "tamanho": "500 g",
@@ -4597,6 +4719,14 @@
    "outros_nomes": [
     "meio da asa seara iqf 1kg",
     "meio da asa seara 1kg"
+   ]
+  },
+  {
+   "arquivo": "melao-nacional-amarelo.jpg",
+   "produto": "Melão Nacional Amarelo",
+   "tamanho": "",
+   "outros_nomes": [
+    "melao nacional amarelo"
    ]
   },
   {
@@ -4943,6 +5073,14 @@
    "tamanho": "",
    "outros_nomes": [
     "mussarela peca ou meia peca a partir de"
+   ]
+  },
+  {
+   "arquivo": "nectar-adoralle-pessego-light-1l.jpg",
+   "produto": "Néctar Adoralle Pêssego Light 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "nectar adoralle pessego light 1l"
    ]
   },
   {
@@ -5411,6 +5549,14 @@
    ]
   },
   {
+   "arquivo": "pao-integral-trigostoso-450g.jpg",
+   "produto": "Pão Integral Trigostoso 450G",
+   "tamanho": "450 g",
+   "outros_nomes": [
+    "pao integral trigostoso 450g"
+   ]
+  },
+  {
    "arquivo": "pao-visconti-integral-400g.jpg",
    "produto": "Pão Visconti Integral 400G",
    "tamanho": "400 g",
@@ -5537,6 +5683,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico neve supreme folha tripla neutro 20m com 4 unidades"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-proeza-vip-folha-dupla-20-metros-com-12-rolos.jpg",
+   "produto": "Papel Higiênico Proeza Vip Folha Dupla 20 Metros Com 12 Rolos",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico proeza vip folha dupla 20 metros com 12 rolos"
    ]
   },
   {
@@ -5925,6 +6079,39 @@
    "outros_nomes": []
   },
   {
+   "arquivo": "proteina-de-soja-200-g.jpg",
+   "produto": "Proteína De Soja 200 G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "proteina de soja 200 g",
+    "proteina de soja vitao media 200g"
+   ]
+  },
+  {
+   "arquivo": "proteina-de-soja-dicel-300g.jpg",
+   "produto": "Proteína De Soja Dicel 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "proteina de soja dicel 300g"
+   ]
+  },
+  {
+   "arquivo": "proteina-de-soja-natural-life-clara-400g.jpg",
+   "produto": "Proteína De Soja Natural Life Clara 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "proteina de soja natural life clara 400g"
+   ]
+  },
+  {
+   "arquivo": "proteina-texturizada-de-soja-carne-natural-life-pacote-400g.jpg",
+   "produto": "Proteína Texturizada De Soja Carne Natural Life Pacote 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "proteina texturizada de soja carne natural life pacote 400g"
+   ]
+  },
+  {
    "arquivo": "protetor-labial-nivea-4-8g.jpg",
    "produto": "Protetor Labial Nivea 4,8G",
    "tamanho": "5 g",
@@ -6256,6 +6443,14 @@
    ]
   },
   {
+   "arquivo": "refrigerante-goianinho-zero-acucar-2l.jpg",
+   "produto": "Refrigerante Goianinho Zero Açúcar 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante goianinho zero acucar 2l"
+   ]
+  },
+  {
    "arquivo": "refrigerante-guarana-jesus-pet-2l.jpg",
    "produto": "Refrigerante Guaraná Jesus Pet 2L",
    "tamanho": "2000 ml",
@@ -6353,6 +6548,30 @@
    ]
   },
   {
+   "arquivo": "repolho-verde.jpg",
+   "produto": "Repolho Verde",
+   "tamanho": "",
+   "outros_nomes": [
+    "repolho verde"
+   ]
+  },
+  {
+   "arquivo": "requeijao-cremoso-com-amido-de-milho-canto-de-minas-light-200g.jpg",
+   "produto": "Requeijão Cremoso Com Amido De Milho Canto De Minas Light 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "requeijao cremoso com amido de milho canto de minas light 200g"
+   ]
+  },
+  {
+   "arquivo": "requeijao-cremoso-danone-light-200gr.jpg",
+   "produto": "Requeijao Cremoso Danone Light 200Gr",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "requeijao cremoso danone light 200gr"
+   ]
+  },
+  {
    "arquivo": "requeijao-cremoso-itambe-light-zero-lactose-200g.jpg",
    "produto": "Requeijão Cremoso Itambé Light Zero Lactose 200G",
    "tamanho": "200 g",
@@ -6374,6 +6593,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "rosquinha de coco emege 600g"
+   ]
+  },
+  {
+   "arquivo": "rosquinha-rancheiro-rech-morango-90g.jpg",
+   "produto": "Rosquinha Rancheiro Rech.Morango 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "rosquinha rancheiro rech.morango 90g"
    ]
   },
   {
@@ -6809,6 +7036,14 @@
    ]
   },
   {
+   "arquivo": "sal-moido-beija-flor-1kg.jpg",
+   "produto": "Sal Moído Beija Flor 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "sal moido beija flor 1kg"
+   ]
+  },
+  {
    "arquivo": "sal-para-churrasco-swift-1kg.jpg",
    "produto": "Sal para Churrasco Swift 1kg",
    "tamanho": "1000 g",
@@ -7006,6 +7241,14 @@
    "tamanho": "170 g",
    "outros_nomes": [
     "seleta de legumes bonare 170g"
+   ]
+  },
+  {
+   "arquivo": "semente-chia-org-natural-life-100g.jpg",
+   "produto": "Semente Chia Org Natural Life 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "semente chia org natural life 100g"
    ]
   },
   {
@@ -7335,6 +7578,14 @@
    "tamanho": "40 g",
    "outros_nomes": [
     "tempero para frango kisabor 40g"
+   ]
+  },
+  {
+   "arquivo": "vinagre-de-maca-natural-life-sem-gluten-500ml.jpg",
+   "produto": "Vinagre De Maçã Natural Life Sem Glúten 500Ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "vinagre de maca natural life sem gluten 500ml"
    ]
   },
   {
