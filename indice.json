@@ -1,6 +1,6 @@
 {
  "atualizado": "2026-11-28 13:31",
- "total": 901,
+ "total": 918,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -434,7 +434,8 @@
    "produto": "Aparelho de Barbear Bic Comfort 3 (leve 4 pague 3)",
    "tamanho": "",
    "outros_nomes": [
-    "aparelho de barbear bic comfort 3 leve 4 pague 3"
+    "aparelho de barbear bic comfort 3 leve 4 pague 3",
+    "aparelho de barbear bic comfort 3 hybrid"
    ]
   },
   {
@@ -450,7 +451,8 @@
    "produto": "Arroz Agulilha Bonoarroz Tipo1 5kg",
    "tamanho": "5000 g",
    "outros_nomes": [
-    "arroz agulilha bonoarroz tipo1 5kg"
+    "arroz agulilha bonoarroz tipo1 5kg",
+    "arroz bonoarroz tipo 1 5kg"
    ]
   },
   {
@@ -467,7 +469,8 @@
    "produto": "Arroz Branco Camil Tipo1 5Kg",
    "tamanho": "5000 g",
    "outros_nomes": [
-    "arroz branco camil tipo1 5kg"
+    "arroz branco camil tipo1 5kg",
+    "arroz camil tradicional tipo 1 5kg"
    ]
   },
   {
@@ -802,6 +805,15 @@
    ]
   },
   {
+   "arquivo": "bebida-ice-51-long-neck-275ml.jpg",
+   "produto": "Bebida Ice 51 Long Neck 275ML",
+   "tamanho": "275 ml",
+   "outros_nomes": [
+    "bebida ice 51 long neck 275ml",
+    "bebida mista smirnoff ice limao long neck 275ml"
+   ]
+  },
+  {
    "arquivo": "bebida-lactea-belagurt-480g.jpg",
    "produto": "Bebida Láctea Belagurt 480G",
    "tamanho": "480 g",
@@ -847,6 +859,14 @@
    "tamanho": "140 g",
    "outros_nomes": [
     "biscoito adria tortinhas chocolate 140g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-amanteigado-aymore-248g.jpg",
+   "produto": "Biscoito Amanteigado Aymoré 248G",
+   "tamanho": "248 g",
+   "outros_nomes": [
+    "biscoito amanteigado aymore 248g"
    ]
   },
   {
@@ -1642,6 +1662,14 @@
    ]
   },
   {
+   "arquivo": "cereja-em-calda-predilecta-100g.jpg",
+   "produto": "Cereja em Calda Predilecta 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "cereja em calda predilecta 100g"
+   ]
+  },
+  {
    "arquivo": "cerveja-amstel-269ml.jpg",
    "produto": "Cerveja Amstel 269ml",
    "tamanho": "269 ml",
@@ -1759,7 +1787,9 @@
    "produto": "Cerveja Heineken Lata 350ml",
    "tamanho": "350 ml",
    "outros_nomes": [
-    "cerveja heineken lata 350ml"
+    "cerveja heineken lata 350ml",
+    "cerveja heineken sleek lager puro malte lata 350ml",
+    "cerveja heineken lager puro malte sleek lata 350ml"
    ]
   },
   {
@@ -1928,6 +1958,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "chocolate em barra lacta amaro 80g"
+   ]
+  },
+  {
+   "arquivo": "chocolate-em-barra-lacta-tamanho-familia-145g.jpg",
+   "produto": "Chocolate em Barra Lacta Tamanho Família 145G",
+   "tamanho": "145 g",
+   "outros_nomes": [
+    "chocolate em barra lacta tamanho familia 145g"
    ]
   },
   {
@@ -2107,6 +2145,14 @@
    ]
   },
   {
+   "arquivo": "coxinha-da-asa-seara-congelada-1kg.jpg",
+   "produto": "Coxinha da Asa Seara Congelada 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "coxinha da asa seara congelada 1kg"
+   ]
+  },
+  {
    "arquivo": "cravo-da-india-kisabor-20g.jpg",
    "produto": "Cravo-da-Índia Kisabor 20g",
    "tamanho": "20 g",
@@ -2184,7 +2230,8 @@
    "produto": "Creme de Leite Italac 1,030kg",
    "tamanho": "1030 g",
    "outros_nomes": [
-    "creme de leite italac 1,030kg"
+    "creme de leite italac 1,030kg",
+    "creme de leite italac tp 1,030kg 1,030kg"
    ]
   },
   {
@@ -2232,7 +2279,8 @@
    "produto": "Creme Dental Colgate Máxima Proteção Anticáries 90g",
    "tamanho": "90 g",
    "outros_nomes": [
-    "creme dental colgate maxima protecao anticaries 90g"
+    "creme dental colgate maxima protecao anticaries 90g",
+    "creme dental menta refrescante colgate maxima protecao anticaries caixa 90g"
    ]
   },
   {
@@ -2352,7 +2400,8 @@
    "produto": "Creme Dental Sensodyne Branqueador Extra Fresh 90g",
    "tamanho": "90 g",
    "outros_nomes": [
-    "creme dental sensodyne branqueador extra fresh 90g"
+    "creme dental sensodyne branqueador extra fresh 90g",
+    "creme dental sensodyne branqueador 90g"
    ]
   },
   {
@@ -2465,6 +2514,15 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "desinfetante ype bak floral frasco 2l embalagem economica"
+   ]
+  },
+  {
+   "arquivo": "desodorante-aerosol-rexona-150ml.jpg",
+   "produto": "Desodorante Aerosol Rexona 150ML",
+   "tamanho": "150 ml",
+   "outros_nomes": [
+    "desodorante aerosol rexona 150ml",
+    "desodorante aerosol rexona clinical 150ml"
    ]
   },
   {
@@ -2985,7 +3043,8 @@
    "produto": "Feijão Carioca Dona Cota 1KG",
    "tamanho": "1000 g",
    "outros_nomes": [
-    "feijao carioca dona cota 1kg"
+    "feijao carioca dona cota 1kg",
+    "feijao carioca dona de 1kg"
    ]
   },
   {
@@ -3338,7 +3397,8 @@
    "produto": "Iogurte Danoninho Morango 70g",
    "tamanho": "70 g",
    "outros_nomes": [
-    "iogurte danoninho morango 70g"
+    "iogurte danoninho morango 70g",
+    "iogurte danoninho pouch morango 70g"
    ]
   },
   {
@@ -3494,6 +3554,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-nestle-ninho-540g.jpg",
+   "produto": "Iogurte Nestlé Ninho 540G",
+   "tamanho": "540 g",
+   "outros_nomes": [
+    "iogurte nestle ninho 540g"
+   ]
+  },
+  {
    "arquivo": "iogurte-neston-nestle-170g.jpg",
    "produto": "Iogurte Neston Nestlé 170g",
    "tamanho": "170 g",
@@ -3566,6 +3634,14 @@
    ]
   },
   {
+   "arquivo": "jerked-suino-seara-400g.jpg",
+   "produto": "Jerked Suíno Seara 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "jerked suino seara 400g"
+   ]
+  },
+  {
    "arquivo": "ketchup-cepera-tradicional-1-010kg.jpg",
    "produto": "Ketchup Cepêra Tradicional 1,010kg",
    "tamanho": "1010 g",
@@ -3586,7 +3662,8 @@
    "produto": "Ketchup Hellmann's Squeeze Tradicional 380G",
    "tamanho": "380 g",
    "outros_nomes": [
-    "ketchup hellmann s squeeze tradicional 380g"
+    "ketchup hellmann s squeeze tradicional 380g",
+    "ketchup hellmann s tradicional squeeze 380g"
    ]
   },
   {
@@ -3642,7 +3719,8 @@
    "produto": "Kit Shampoo 350ml + Condicionador 150ml Dove Bond Intense Repair",
    "tamanho": "350 ml",
    "outros_nomes": [
-    "kit shampoo 350ml condicionador 150ml dove bond intense repair"
+    "kit shampoo 350ml condicionador 150ml dove bond intense repair",
+    "kit dove shampoo 350ml condicionador 175ml"
    ]
   },
   {
@@ -3690,7 +3768,8 @@
    "produto": "Lava-louças Ypê 500ml",
    "tamanho": "500 ml",
    "outros_nomes": [
-    "lava loucas ype 500ml"
+    "lava loucas ype 500ml",
+    "lava loucas liquido neutro ype squeeze 500ml"
    ]
   },
   {
@@ -3714,7 +3793,8 @@
    "produto": "Lava-Roupas em Pó Tixan Ypê Grátis 10% 2,2KG",
    "tamanho": "2200 g",
    "outros_nomes": [
-    "lava roupas em po tixan ype gratis 10 2,2kg"
+    "lava roupas em po tixan ype gratis 10 2,2kg",
+    "lava roupas em po tixan ype caixa 2,2kg"
    ]
   },
   {
@@ -3776,6 +3856,14 @@
    ]
   },
   {
+   "arquivo": "leite-de-coco-sabor-nordeste-200ml.jpg",
+   "produto": "Leite de Coco Sabor Nordeste 200ML",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "leite de coco sabor nordeste 200ml"
+   ]
+  },
+  {
    "arquivo": "leite-em-po-aurora-integral-750g.jpg",
    "produto": "Leite em Pó Aurora Integral 750g",
    "tamanho": "750 g",
@@ -3788,7 +3876,8 @@
    "produto": "Leite em Pó Italac Integral 200g",
    "tamanho": "200 g",
    "outros_nomes": [
-    "leite em po italac integral 200g"
+    "leite em po italac integral 200g",
+    "leite em po integral instantaneo italac 200g 200g"
    ]
   },
   {
@@ -3988,7 +4077,8 @@
    "produto": "Linguiça Calabresa Seara 400g",
    "tamanho": "400 g",
    "outros_nomes": [
-    "linguica calabresa seara 400g"
+    "linguica calabresa seara 400g",
+    "linguica calabresa seara defumada 400g"
    ]
   },
   {
@@ -4304,11 +4394,21 @@
    ]
   },
   {
+   "arquivo": "maionese-arisco-tradicional-500g.jpg",
+   "produto": "Maionese Arisco Tradicional 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "maionese arisco tradicional 500g"
+   ]
+  },
+  {
    "arquivo": "manteiga-piracanjuba-com-sal-500g.jpg",
    "produto": "Manteiga Piracanjuba com Sal 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "manteiga piracanjuba com sal 500g"
+    "manteiga piracanjuba com sal 500g",
+    "manteiga piracanjuba pote com sal 500g",
+    "manteiga piracanjuba com sal pote 500g"
    ]
   },
   {
@@ -4340,7 +4440,8 @@
    "produto": "Margarina Claybom Manteiga Cremosa com Sal Pote 1Kg",
    "tamanho": "1000 g",
    "outros_nomes": [
-    "margarina claybom manteiga cremosa com sal pote 1kg"
+    "margarina claybom manteiga cremosa com sal pote 1kg",
+    "margarina claybom tradicional com sal pote 1kg"
    ]
   },
   {
@@ -4490,6 +4591,15 @@
    ]
   },
   {
+   "arquivo": "meio-da-asa-seara-iqf-1kg.jpg",
+   "produto": "Meio da Asa Seara IQF 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "meio da asa seara iqf 1kg",
+    "meio da asa seara 1kg"
+   ]
+  },
+  {
    "arquivo": "meu-menu-perdigao-congelado-carne-moida-300g.jpg",
    "produto": "Meu Menu Perdigão Congelado Carne Moída 300g",
    "tamanho": "300 g",
@@ -4502,7 +4612,8 @@
    "produto": "Milho Bonare 1,5kg",
    "tamanho": "1500 g",
    "outros_nomes": [
-    "milho bonare 1,5kg"
+    "milho bonare 1,5kg",
+    "milho verde bonare 1,5kg"
    ]
   },
   {
@@ -5084,6 +5195,14 @@
    ]
   },
   {
+   "arquivo": "panetone-bello-forno-frutas-300g.jpg",
+   "produto": "Panetone Bello Forno Frutas 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "panetone bello forno frutas 300g"
+   ]
+  },
+  {
    "arquivo": "panetone-bello-forno-gotas-de-chocolate-300g.jpg",
    "produto": "Panetone Bello Forno Gotas de Chocolate 300G",
    "tamanho": "300 g",
@@ -5328,7 +5447,8 @@
    "produto": "Papel Higiênico Duetto 30m Folha Dupla (4 rolos)",
    "tamanho": "",
    "outros_nomes": [
-    "papel higienico duetto 30m folha dupla 4 rolos"
+    "papel higienico duetto 30m folha dupla 4 rolos",
+    "papel higienico duetto folha dupla 4 rolos perfumado 30m"
    ]
   },
   {
@@ -5572,11 +5692,36 @@
    ]
   },
   {
+   "arquivo": "peru-temperado-sadia-congelado-kg.jpg",
+   "produto": "Peru Temperado Sadia Congelado (kg)",
+   "tamanho": "",
+   "outros_nomes": [
+    "peru temperado sadia congelado kg"
+   ]
+  },
+  {
    "arquivo": "peta-caseira-200g.jpg",
    "produto": "Peta Caseira 200g",
    "tamanho": "200 g",
    "outros_nomes": [
     "peta caseira 200g"
+   ]
+  },
+  {
+   "arquivo": "petit-suisse-danoninho-320g.jpg",
+   "produto": "Petit Suisse Danoninho 320G",
+   "tamanho": "320 g",
+   "outros_nomes": [
+    "petit suisse danoninho 320g"
+   ]
+  },
+  {
+   "arquivo": "presunto-boua-fatiado-200g.jpg",
+   "produto": "Presunto Boua Fatiado 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "presunto boua fatiado 200g",
+    "presunto cozido boua fatiado 200g"
    ]
   },
   {
@@ -6147,7 +6292,8 @@
    "produto": "Refrigerante Sprite Zero 2L",
    "tamanho": "2000 ml",
    "outros_nomes": [
-    "refrigerante sprite zero 2l"
+    "refrigerante sprite zero 2l",
+    "refrigerante sprite tradicional ou zero acucar pet 2l"
    ]
   },
   {
@@ -6524,6 +6670,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete johnsons roma 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-liquido-banho-a-banho-250ml.jpg",
+   "produto": "Sabonete Líquido Banho a Banho 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "sabonete liquido banho a banho 250ml"
    ]
   },
   {
@@ -6951,6 +7105,14 @@
    ]
   },
   {
+   "arquivo": "soda-caustica-sol-1kg.jpg",
+   "produto": "Soda Cáustica Sol 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "soda caustica sol 1kg"
+   ]
+  },
+  {
    "arquivo": "sopa-qualimax-creme-de-cebola-1-01kg.jpg",
    "produto": "Sopa Qualimax Creme de Cebola 1,01kg",
    "tamanho": "1010 g",
@@ -7180,7 +7342,8 @@
    "produto": "Vinho Concha y Toro Sauvignon Blanc 750ML",
    "tamanho": "750 ml",
    "outros_nomes": [
-    "vinho concha y toro sauvignon blanc 750ml"
+    "vinho concha y toro sauvignon blanc 750ml",
+    "vinho concha y toro reservado sauvignon blanc 750ml"
    ]
   },
   {
