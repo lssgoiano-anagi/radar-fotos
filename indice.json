@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-28 13:15",
- "total": 865,
+ "atualizado": "2026-11-28 13:28",
+ "total": 920,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -43,6 +43,14 @@
    ]
   },
   {
+   "arquivo": "acucar-cristal-itaja-5kg.jpg",
+   "produto": "Açúcar Cristal Itajá 5KG",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "acucar cristal itaja 5kg"
+   ]
+  },
+  {
    "arquivo": "acucar-cristalcucar-uniao-cristal-5kg.jpg",
    "produto": "Açúcar Cristalçúcar União Cristal 5kg",
    "tamanho": "5000 g",
@@ -81,6 +89,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "acucar refinado uniao 1kg"
+   ]
+  },
+  {
+   "arquivo": "agua-com-gas-porto-real-adicionada-de-sais-pet-500ml.jpg",
+   "produto": "Água com Gás Porto Real Adicionada de Sais Pet 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "agua com gas porto real adicionada de sais pet 500ml"
    ]
   },
   {
@@ -172,6 +188,14 @@
    ]
   },
   {
+   "arquivo": "agua-mineral-prata-com-gas-510ml.jpg",
+   "produto": "Água Mineral Prata Com gás 510ml",
+   "tamanho": "510 ml",
+   "outros_nomes": [
+    "agua mineral prata com gas 510ml"
+   ]
+  },
+  {
    "arquivo": "agua-mineral-prata-sem-gas-2-5l.jpg",
    "produto": "Água Mineral Prata Sem gás 2,5L",
    "tamanho": "2500 ml",
@@ -226,6 +250,14 @@
    "tamanho": "",
    "outros_nomes": [
     "agua sanitaria qboa 2 litros"
+   ]
+  },
+  {
+   "arquivo": "agua-sanitaria-qboa-2l.jpg",
+   "produto": "Água Sanitária Qboa 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "agua sanitaria qboa 2l"
    ]
   },
   {
@@ -298,6 +330,14 @@
    "tamanho": "10100 g",
    "outros_nomes": [
     "alimento para caes filhotes alpo carne 10,1kg"
+   ]
+  },
+  {
+   "arquivo": "amaciante-concentrado-comfort-leve-500ml-pague-400ml.jpg",
+   "produto": "Amaciante Concentrado Comfort (leve 500ml pague 400ml)",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "amaciante concentrado comfort leve 500ml pague 400ml 500ml"
    ]
   },
   {
@@ -413,6 +453,14 @@
    ]
   },
   {
+   "arquivo": "aparelho-de-barbear-bic-comfort-3-leve-4-pague-3.jpg",
+   "produto": "Aparelho de Barbear Bic Comfort 3 (leve 4 pague 3)",
+   "tamanho": "",
+   "outros_nomes": [
+    "aparelho de barbear bic comfort 3 leve 4 pague 3"
+   ]
+  },
+  {
    "arquivo": "apresuntado-perdigao-fatiado-a-vacuo-200g.jpg",
    "produto": "Apresuntado Perdigão Fatiado a Vácuo 200g",
    "tamanho": "200 g",
@@ -434,6 +482,14 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz barao tipo1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-barao-tradicional-tipo-1-5kg.jpg",
+   "produto": "Arroz Barão Tradicional Tipo 1 5KG",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz barao tradicional tipo 1 5kg"
    ]
   },
   {
@@ -534,6 +590,14 @@
    ]
   },
   {
+   "arquivo": "arroz-rubi-5kg.jpg",
+   "produto": "Arroz Rubi 5KG",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz rubi 5kg"
+   ]
+  },
+  {
    "arquivo": "arroz-safra-tradicional-tipo-3-5kg.jpg",
    "produto": "Arroz Safra Tradicional Tipo 3 5KG",
    "tamanho": "5000 g",
@@ -563,6 +627,30 @@
    "tamanho": "130 g",
    "outros_nomes": [
     "atum ralado gomes da costa natural 130g"
+   ]
+  },
+  {
+   "arquivo": "auroggets-frango-aurora-queijo-275g.jpg",
+   "produto": "Auroggets Frango Aurora Queijo 275G",
+   "tamanho": "275 g",
+   "outros_nomes": [
+    "auroggets frango aurora queijo 275g"
+   ]
+  },
+  {
+   "arquivo": "auroggets-frango-aurora-tradicional-275g.jpg",
+   "produto": "Auroggets Frango Aurora Tradicional 275G",
+   "tamanho": "275 g",
+   "outros_nomes": [
+    "auroggets frango aurora tradicional 275g"
+   ]
+  },
+  {
+   "arquivo": "azeite-de-oliva-andorinha-extra-virgem-250ml.jpg",
+   "produto": "Azeite de Oliva Andorinha Extra Virgem 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "azeite de oliva andorinha extra virgem 250ml"
    ]
   },
   {
@@ -758,11 +846,35 @@
    ]
   },
   {
+   "arquivo": "bebida-lactea-belagurt-480g.jpg",
+   "produto": "Bebida Láctea Belagurt 480G",
+   "tamanho": "480 g",
+   "outros_nomes": [
+    "bebida lactea belagurt 480g"
+   ]
+  },
+  {
+   "arquivo": "bebida-lactea-itambe-540g.jpg",
+   "produto": "Bebida Láctea Itambé 540G",
+   "tamanho": "540 g",
+   "outros_nomes": [
+    "bebida lactea itambe 540g"
+   ]
+  },
+  {
    "arquivo": "bebida-lactea-uht-parmalat-fit-whey-15g-proteinas-zero-lactose-zero-ac.jpg",
    "produto": "Bebida Láctea UHT Parmalat Fit Whey 15g Proteínas Zero Lactose Zero Açúcar Milho Verde 250ml",
    "tamanho": "15 g",
    "outros_nomes": [
     "bebida lactea uht parmalat fit whey 15g proteinas zero lactose zero acucar milho verde 250ml"
+   ]
+  },
+  {
+   "arquivo": "bebida-mista-skol-beats-long-neck-269ml.jpg",
+   "produto": "Bebida Mista Skol Beats Long Neck 269ML",
+   "tamanho": "269 ml",
+   "outros_nomes": [
+    "bebida mista skol beats long neck 269ml"
    ]
   },
   {
@@ -782,6 +894,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-aymore-tortini-90g.jpg",
+   "produto": "Biscoito Aymoré Tortini 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito aymore tortini 90g"
+   ]
+  },
+  {
    "arquivo": "biscoito-bauducco-cereale-castanha-170g.jpg",
    "produto": "Biscoito Bauducco Cereale Castanha 170g",
    "tamanho": "170 g",
@@ -795,6 +915,14 @@
    "tamanho": "141 g",
    "outros_nomes": [
     "biscoito bauducco cereale maca com passas 141g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-belma-300g.jpg",
+   "produto": "Biscoito Belma 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "biscoito belma 300g"
    ]
   },
   {
@@ -1831,6 +1959,22 @@
    ]
   },
   {
+   "arquivo": "chocolate-em-barra-garoto-80g.jpg",
+   "produto": "Chocolate em Barra Garoto 80G",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "chocolate em barra garoto 80g"
+   ]
+  },
+  {
+   "arquivo": "chocolate-em-barra-lacta-amaro-80g.jpg",
+   "produto": "Chocolate em Barra Lacta Amaro 80G",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "chocolate em barra lacta amaro 80g"
+   ]
+  },
+  {
    "arquivo": "chocolate-em-po-qualimax-50-cacau-2kg.jpg",
    "produto": "Chocolate em Pó Qualimax 50% Cacau 2kg",
    "tamanho": "2000 g",
@@ -2015,6 +2159,14 @@
    ]
   },
   {
+   "arquivo": "cream-cheese-polenghi-150g.jpg",
+   "produto": "Cream Cheese Polenghi 150G",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "cream cheese polenghi 150g"
+   ]
+  },
+  {
    "arquivo": "creme-culinario-triangulo-1kg.jpg",
    "produto": "Creme Culinário Triângulo 1kg",
    "tamanho": "1000 g",
@@ -2092,6 +2244,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "creme de leite triangulo 200g"
+   ]
+  },
+  {
+   "arquivo": "creme-de-pentear-seda-boom-1kg.jpg",
+   "produto": "Creme de Pentear Seda Boom 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "creme de pentear seda boom 1kg"
    ]
   },
   {
@@ -2359,6 +2519,14 @@
    ]
   },
   {
+   "arquivo": "desodorante-giovanna-baby-body-splash-260ml.jpg",
+   "produto": "Desodorante Giovanna Baby Body Splash 260ML",
+   "tamanho": "260 ml",
+   "outros_nomes": [
+    "desodorante giovanna baby body splash 260ml"
+   ]
+  },
+  {
    "arquivo": "detergente-liquido-bulnez-clear-500ml.jpg",
    "produto": "Detergente Líquido Bulnez Clear 500ml",
    "tamanho": "500 ml",
@@ -2599,6 +2767,14 @@
    ]
   },
   {
+   "arquivo": "esponja-de-la-de-aco-assolan-10-45g.jpg",
+   "produto": "Esponja de Lã de Aço Assolan 10% 45G",
+   "tamanho": "45 g",
+   "outros_nomes": [
+    "esponja de la de aco assolan 10 45g"
+   ]
+  },
+  {
    "arquivo": "extrato-de-tomate-elefante-caixa-535g.jpg",
    "produto": "Extrato de Tomate Elefante Caixa 535g",
    "tamanho": "535 g",
@@ -2620,6 +2796,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "extrato de tomate elefante so tomate pote 300g"
+   ]
+  },
+  {
+   "arquivo": "extrato-de-tomate-elefante-tradicional-pote-300g.jpg",
+   "produto": "Extrato de Tomate Elefante Tradicional Pote 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "extrato de tomate elefante tradicional pote 300g"
    ]
   },
   {
@@ -2775,6 +2959,14 @@
    ]
   },
   {
+   "arquivo": "farinha-de-trigo-venturelli-1kg.jpg",
+   "produto": "Farinha de Trigo Venturelli 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "farinha de trigo venturelli 1kg"
+   ]
+  },
+  {
    "arquivo": "farinha-de-trigo-venturelli-pizza-5kg.jpg",
    "produto": "Farinha de Trigo Venturelli Pizza 5kg",
    "tamanho": "5000 g",
@@ -2788,6 +2980,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "farinha flocada da terrinha panko 1kg"
+   ]
+  },
+  {
+   "arquivo": "farinha-lactea-italac-sache-180g.jpg",
+   "produto": "Farinha Láctea Italac Sachê 180G",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "farinha lactea italac sache 180g"
    ]
   },
   {
@@ -2968,11 +3168,27 @@
    ]
   },
   {
+   "arquivo": "file-de-peito-super-frango-congelado-1kg.jpg",
+   "produto": "Filé de Peito Super Frango Congelado 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "file de peito super frango congelado 1kg"
+   ]
+  },
+  {
    "arquivo": "filezinho-de-peito-de-frango-resfriado-quilo.jpg",
    "produto": "Filezinho de Peito de Frango Resfriado quilo",
    "tamanho": "",
    "outros_nomes": [
     "filezinho de peito de frango resfriado quilo"
+   ]
+  },
+  {
+   "arquivo": "filtro-de-papel-3-coracoes-103.jpg",
+   "produto": "Filtro de Papel 3 Corações (103)",
+   "tamanho": "",
+   "outros_nomes": [
+    "filtro de papel 3 coracoes 103"
    ]
   },
   {
@@ -3072,6 +3288,14 @@
    ]
   },
   {
+   "arquivo": "gel-fixador-bozzano-300g.jpg",
+   "produto": "Gel Fixador Bozzano 300G",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "gel fixador bozzano 300g"
+   ]
+  },
+  {
    "arquivo": "gelatina-dr-oetker-abacaxi-20g.jpg",
    "produto": "Gelatina Dr. Oetker Abacaxi 20g",
    "tamanho": "20 g",
@@ -3136,11 +3360,27 @@
    ]
   },
   {
+   "arquivo": "iogurte-canto-de-minas-natural-180g.jpg",
+   "produto": "Iogurte Canto de Minas Natural 180G",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "iogurte canto de minas natural 180g"
+   ]
+  },
+  {
    "arquivo": "iogurte-chambinho-morango-100g.jpg",
    "produto": "Iogurte Chambinho Morango 100g",
    "tamanho": "100 g",
    "outros_nomes": [
     "iogurte chambinho morango 100g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-chambinho-morango-165g.jpg",
+   "produto": "Iogurte Chambinho Morango 165g",
+   "tamanho": "165 g",
+   "outros_nomes": [
+    "iogurte chambinho morango 165g"
    ]
   },
   {
@@ -3272,6 +3512,22 @@
    ]
   },
   {
+   "arquivo": "iogurte-nestle-garrafa-1150g.jpg",
+   "produto": "Iogurte Nestlé Garrafa 1150G",
+   "tamanho": "1150 g",
+   "outros_nomes": [
+    "iogurte nestle garrafa 1150g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-nestle-garrafa-zero-1150g.jpg",
+   "produto": "Iogurte Nestlé Garrafa Zero 1150G",
+   "tamanho": "1150 g",
+   "outros_nomes": [
+    "iogurte nestle garrafa zero 1150g"
+   ]
+  },
+  {
    "arquivo": "iogurte-nestle-integral-natural-copo-170g.jpg",
    "produto": "Iogurte Nestlé Integral Natural Copo 170g",
    "tamanho": "170 g",
@@ -3285,6 +3541,14 @@
    "tamanho": "170 g",
    "outros_nomes": [
     "iogurte nestle morango 170g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-nestle-natural-170g.jpg",
+   "produto": "Iogurte Nestlé Natural 170G",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "iogurte nestle natural 170g"
    ]
   },
   {
@@ -3333,6 +3597,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "iogurte vigor natural 150g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-vigor-pistache-170g.jpg",
+   "produto": "Iogurte Vigor Pistache 170g",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "iogurte vigor pistache 170g"
    ]
   },
   {
@@ -3448,6 +3720,14 @@
    ]
   },
   {
+   "arquivo": "lava-loucas-liquido-brisa-500ml.jpg",
+   "produto": "Lava-Louças Líquido Brisa 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "lava loucas liquido brisa 500ml"
+   ]
+  },
+  {
    "arquivo": "lava-loucas-liquido-minuano-lenon-squeeze-500ml.jpg",
    "produto": "Lava-Louças Líquido Minuano Lenon Squeeze 500ml",
    "tamanho": "500 ml",
@@ -3501,6 +3781,14 @@
    "tamanho": "2200 g",
    "outros_nomes": [
     "lava roupas geo 2,2kg"
+   ]
+  },
+  {
+   "arquivo": "lava-roupas-liquido-brilhante-3l.jpg",
+   "produto": "Lava-Roupas Líquido Brilhante 3L",
+   "tamanho": "3000 ml",
+   "outros_nomes": [
+    "lava roupas liquido brilhante 3l"
    ]
   },
   {
@@ -3703,6 +3991,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "leite zero lactose triangulo 1l"
+   ]
+  },
+  {
+   "arquivo": "limpador-multiuso-triex-tradicional-500ml.jpg",
+   "produto": "Limpador Multiuso Triex Tradicional 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "limpador multiuso triex tradicional 500ml"
    ]
   },
   {
@@ -4250,6 +4546,14 @@
    ]
   },
   {
+   "arquivo": "margarina-qualy-tradicional-com-sal-500g.jpg",
+   "produto": "Margarina Qualy Tradicional com Sal 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "margarina qualy tradicional com sal 500g"
+   ]
+  },
+  {
    "arquivo": "margarina-vigor-77-lipidios-com-sal-1kg.jpg",
    "produto": "Margarina Vigor 77% Lipídios Com sal 1kg",
    "tamanho": "1000 g",
@@ -4418,6 +4722,14 @@
    ]
   },
   {
+   "arquivo": "molho-de-tomate-bonare-tradicional-300g.jpg",
+   "produto": "Molho de Tomate Bonare Tradicional 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "molho de tomate bonare tradicional 300g"
+   ]
+  },
+  {
    "arquivo": "molho-de-tomate-bulnez-tradicional-300g.jpg",
    "produto": "Molho de Tomate Bulnez Tradicional 300g",
    "tamanho": "300 g",
@@ -4431,6 +4743,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "molho de tomate cica pomodoro sache 300g"
+   ]
+  },
+  {
+   "arquivo": "molho-de-tomate-heinz-bolonhesa-240g.jpg",
+   "produto": "Molho de Tomate Heinz Bolonhesa 240g",
+   "tamanho": "240 g",
+   "outros_nomes": [
+    "molho de tomate heinz bolonhesa 240g"
    ]
   },
   {
@@ -4455,6 +4775,22 @@
    "tamanho": "520 g",
    "outros_nomes": [
     "molho de tomate noel passata 520g"
+   ]
+  },
+  {
+   "arquivo": "molho-de-tomate-ole-manjericao-420g.jpg",
+   "produto": "Molho de Tomate Olé Manjericão 420g",
+   "tamanho": "420 g",
+   "outros_nomes": [
+    "molho de tomate ole manjericao 420g"
+   ]
+  },
+  {
+   "arquivo": "molho-de-tomate-ole-tradicional-420g.jpg",
+   "produto": "Molho de Tomate Olé Tradicional 420g",
+   "tamanho": "420 g",
+   "outros_nomes": [
+    "molho de tomate ole tradicional 420g"
    ]
   },
   {
@@ -4575,6 +4911,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "molho verde billy jack 200g"
+   ]
+  },
+  {
+   "arquivo": "mortadela-perdigao-ouro-defumada-fatiada-200g.jpg",
+   "produto": "Mortadela Perdigão Ouro Defumada Fatiada 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "mortadela perdigao ouro defumada fatiada 200g"
    ]
   },
   {
@@ -5291,6 +5635,14 @@
    ]
   },
   {
+   "arquivo": "pe-de-moca-guimaraes-100g.jpg",
+   "produto": "Pé de Moça Guimarães 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "pe de moca guimaraes 100g"
+   ]
+  },
+  {
    "arquivo": "peito-de-frango-com-osso-resfriado-preco-por-quilo.jpg",
    "produto": "Peito de Frango com Osso Resfriado Preço por quilo",
    "tamanho": "",
@@ -5539,6 +5891,14 @@
    "outros_nomes": []
   },
   {
+   "arquivo": "protetor-labial-nivea-4-8g.jpg",
+   "produto": "Protetor Labial Nivea 4,8G",
+   "tamanho": "5 g",
+   "outros_nomes": [
+    "protetor labial nivea 4,8g"
+   ]
+  },
+  {
    "arquivo": "queijo-mucarela-boua-fatiado-resfriado-150g.jpg",
    "produto": "Queijo Muçarela Boua Fatiado Resfriado 150g",
    "tamanho": "150 g",
@@ -5648,6 +6008,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "queijo mussarela ipanema fatiado 150g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-italac-fatiado-150g.jpg",
+   "produto": "Queijo Mussarela Italac Fatiado 150G",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mussarela italac fatiado 150g"
    ]
   },
   {
@@ -5861,6 +6229,14 @@
    ]
   },
   {
+   "arquivo": "refrigerante-guarana-jesus-pet-2l.jpg",
+   "produto": "Refrigerante Guaraná Jesus Pet 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante guarana jesus pet 2l"
+   ]
+  },
+  {
    "arquivo": "refrigerante-guarana-kuat-2l.jpg",
    "produto": "Refrigerante Guaraná Kuat 2L",
    "tamanho": "2000 ml",
@@ -5954,6 +6330,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "requeijao cremoso itambe light zero lactose 200g"
+   ]
+  },
+  {
+   "arquivo": "requeijao-polenghi-cremoso-200g.jpg",
+   "produto": "Requeijão Polenghi Cremoso 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "requeijao polenghi cremoso 200g"
    ]
   },
   {
@@ -6274,6 +6658,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete johnsons roma 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-liquido-dove-oleo-de-banho-240ml.jpg",
+   "produto": "Sabonete Líquido Dove Óleo de Banho 240ML",
+   "tamanho": "240 ml",
+   "outros_nomes": [
+    "sabonete liquido dove oleo de banho 240ml"
    ]
   },
   {
@@ -6661,6 +7053,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-monange-325ml.jpg",
+   "produto": "Shampoo Monange 325ML",
+   "tamanho": "325 ml",
+   "outros_nomes": [
+    "shampoo monange 325ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-seda-joias-da-natureza-cha-verde-e-citricos-frasco-325ml.jpg",
    "produto": "Shampoo Seda Joias da Natureza Chá Verde e Cítricos Frasco 325ml",
    "tamanho": "325 ml",
@@ -6730,6 +7130,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "sopao maggi galinha com legumes 200g"
+   ]
+  },
+  {
+   "arquivo": "sorvete-vilela-1-5l.jpg",
+   "produto": "Sorvete Vilela 1,5L",
+   "tamanho": "1500 ml",
+   "outros_nomes": [
+    "sorvete vilela 1,5l"
    ]
   },
   {
@@ -6837,6 +7245,14 @@
    ]
   },
   {
+   "arquivo": "tempero-em-po-sazon-60g.jpg",
+   "produto": "Tempero em Pó Sazón 60G",
+   "tamanho": "60 g",
+   "outros_nomes": [
+    "tempero em po sazon 60g"
+   ]
+  },
+  {
    "arquivo": "tempero-kisabor-chimichurri-15g.jpg",
    "produto": "Tempero Kisabor Chimichurri 15g",
    "tamanho": "15 g",
@@ -6901,11 +7317,35 @@
    ]
   },
   {
+   "arquivo": "vinho-concha-y-toro-sauvignon-blanc-750ml.jpg",
+   "produto": "Vinho Concha y Toro Sauvignon Blanc 750ML",
+   "tamanho": "750 ml",
+   "outros_nomes": [
+    "vinho concha y toro sauvignon blanc 750ml"
+   ]
+  },
+  {
    "arquivo": "vinho-julia-florista-750ml.jpg",
    "produto": "Vinho Julia Florista 750ML",
    "tamanho": "750 ml",
    "outros_nomes": [
     "vinho julia florista 750ml"
+   ]
+  },
+  {
+   "arquivo": "vinho-porta-6-750ml.jpg",
+   "produto": "Vinho Porta 6 750ML",
+   "tamanho": "750 ml",
+   "outros_nomes": [
+    "vinho porta 6 750ml"
+   ]
+  },
+  {
+   "arquivo": "vinho-tinto-pergola-suave-1l.jpg",
+   "produto": "Vinho Tinto Pérgola Suave 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "vinho tinto pergola suave 1l"
    ]
   },
   {
