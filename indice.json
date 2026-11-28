@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-28 13:38",
- "total": 949,
+ "atualizado": "2026-11-28 13:44",
+ "total": 948,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -3178,6 +3178,14 @@
    ]
   },
   {
+   "arquivo": "feijao-carioca-mc-gold-1kg.jpg",
+   "produto": "Feijão Carioca MC Gold 1KG",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "feijao carioca mc gold 1kg"
+   ]
+  },
+  {
    "arquivo": "feijao-carioca-pantera-tipo-1-1kg.jpg",
    "produto": "Feijão Carioca Pantera Tipo 1 1kg",
    "tamanho": "1000 g",
@@ -6096,14 +6104,6 @@
    ]
   },
   {
-   "arquivo": "proteina-de-soja-natural-life-clara-400g.jpg",
-   "produto": "Proteína De Soja Natural Life Clara 400G",
-   "tamanho": "400 g",
-   "outros_nomes": [
-    "proteina de soja natural life clara 400g"
-   ]
-  },
-  {
    "arquivo": "proteina-texturizada-de-soja-carne-natural-life-pacote-400g.jpg",
    "produto": "Proteína Texturizada De Soja Carne Natural Life Pacote 400G",
    "tamanho": "400 g",
@@ -6553,14 +6553,6 @@
    "tamanho": "",
    "outros_nomes": [
     "repolho verde"
-   ]
-  },
-  {
-   "arquivo": "requeijao-cremoso-com-amido-de-milho-canto-de-minas-light-200g.jpg",
-   "produto": "Requeijão Cremoso Com Amido De Milho Canto De Minas Light 200G",
-   "tamanho": "200 g",
-   "outros_nomes": [
-    "requeijao cremoso com amido de milho canto de minas light 200g"
    ]
   },
   {
