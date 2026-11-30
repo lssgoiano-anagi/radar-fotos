@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-29 13:03",
- "total": 1066,
+ "atualizado": "2026-11-30 05:12",
+ "total": 1093,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -301,6 +301,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-proeza-5l.jpg",
+   "produto": "Água Sanitária Proeza 5L",
+   "tamanho": "5000 ml",
+   "outros_nomes": [
+    "agua sanitaria proeza 5l"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-qboa-1-litro.jpg",
    "produto": "Água Sanitária Qboa 1 Litro",
    "tamanho": "",
@@ -523,6 +531,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "amaciante ype ultra intenso 2l"
+   ]
+  },
+  {
+   "arquivo": "antitranspirante-aerossol-original-dove-150ml-spray.jpg",
+   "produto": "Antitranspirante Aerossol Original Dove 150Ml Spray",
+   "tamanho": "150 ml",
+   "outros_nomes": [
+    "antitranspirante aerossol original dove 150ml spray"
    ]
   },
   {
@@ -1102,6 +1118,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-cream-cracker-belma-600g.jpg",
+   "produto": "Biscoito Cream Cracker Belma 600G",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "biscoito cream cracker belma 600g"
+   ]
+  },
+  {
    "arquivo": "biscoito-cream-cracker-rancheiro-216g.jpg",
    "produto": "Biscoito Cream Cracker Rancheiro 216G",
    "tamanho": "216 g",
@@ -1155,6 +1179,14 @@
    "tamanho": "35 g",
    "outros_nomes": [
     "biscoito mucilon laranja e banana 35g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-nesfit-integral-cacau-cereais.jpg",
+   "produto": "Biscoito Nesfit Integral Cacau Cereais",
+   "tamanho": "",
+   "outros_nomes": [
+    "biscoito nesfit integral cacau cereais"
    ]
   },
   {
@@ -1720,6 +1752,14 @@
    ]
   },
   {
+   "arquivo": "caixa-de-bombom-amor-carioca-200g.jpg",
+   "produto": "Caixa De Bombom Amor Carioca 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "caixa de bombom amor carioca 200g"
+   ]
+  },
+  {
    "arquivo": "caixa-para-pizza-sao-jose-n-35-25-unidades.jpg",
    "produto": "Caixa para Pizza São José Nº 35 25 unidades",
    "tamanho": "",
@@ -2186,6 +2226,14 @@
    "tamanho": "18 g",
    "outros_nomes": [
     "cha leao funcionais reequilibra 18g"
+   ]
+  },
+  {
+   "arquivo": "cha-leao-fuze-erva-doce-24g.jpg",
+   "produto": "Chá Leão Fuze Erva-Doce 24g",
+   "tamanho": "24 g",
+   "outros_nomes": [
+    "cha leao fuze erva doce 24g"
    ]
   },
   {
@@ -3234,7 +3282,8 @@
    "produto": "Extrato de Tomate Elefante Caixa 535g",
    "tamanho": "535 g",
    "outros_nomes": [
-    "extrato de tomate elefante caixa 535g"
+    "extrato de tomate elefante caixa 535g",
+    "extrato de tomate elefante tradicional pote"
    ]
   },
   {
@@ -3964,6 +4013,14 @@
    ]
   },
   {
+   "arquivo": "hamburguer-misto-sadia.jpg",
+   "produto": "Hambürguer Misto Sadia",
+   "tamanho": "",
+   "outros_nomes": [
+    "hamburguer misto sadia"
+   ]
+  },
+  {
    "arquivo": "iogurte-bulnez-salada-de-frutas-1-15kg.jpg",
    "produto": "Iogurte Bulnez Salada de Frutas 1,15kg",
    "tamanho": "1150 g",
@@ -4375,6 +4432,14 @@
    ]
   },
   {
+   "arquivo": "lasanha-sadia-congelada-600g.jpg",
+   "produto": "Lasanha Sadia Congelada 600G",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "lasanha sadia congelada 600g"
+   ]
+  },
+  {
    "arquivo": "lava-loucas-liquido-brisa-500ml.jpg",
    "produto": "Lava-Louças Líquido Brisa 500ML",
    "tamanho": "500 ml",
@@ -4644,6 +4709,14 @@
    ]
   },
   {
+   "arquivo": "leite-uht-tirol-integral-caixa-com-tampa-1l.jpg",
+   "produto": "Leite UHT Tirol Integral Caixa com Tampa 1l",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite uht tirol integral caixa com tampa 1l"
+   ]
+  },
+  {
    "arquivo": "leite-xando-integral-1l.jpg",
    "produto": "Leite Xandô Integral 1L",
    "tamanho": "1000 ml",
@@ -4688,7 +4761,8 @@
    "produto": "Limpador Multiuso Triex Tradicional 500ML",
    "tamanho": "500 ml",
    "outros_nomes": [
-    "limpador multiuso triex tradicional 500ml"
+    "limpador multiuso triex tradicional 500ml",
+    "limpador multiuso triex 500ml"
    ]
   },
   {
@@ -4885,6 +4959,14 @@
    ]
   },
   {
+   "arquivo": "macarrao-barilla-com-ovos-r-500g.jpg",
+   "produto": "Macarräo Barilla Com Ovos R$ 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao barilla com ovos r 500g"
+   ]
+  },
+  {
    "arquivo": "macarrao-com-ovos-bulnez-espaguete-500g.jpg",
    "produto": "Macarrão com Ovos Bulnez Espaguete 500g",
    "tamanho": "500 g",
@@ -4954,6 +5036,22 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "macarrao da roz yakissoba 500g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-de-semola-safra-espaguete-500g.jpg",
+   "produto": "Macarräo De Sémola Safra Espaguete 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao de semola safra espaguete 500g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-emege-semola-espaguete-500g.jpg",
+   "produto": "Macarrão Emegê Sêmola Espaguete 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao emege semola espaguete 500g"
    ]
   },
   {
@@ -5033,7 +5131,8 @@
    "produto": "Macarrão Instantâneo Nissin Lámen 85G",
    "tamanho": "85 g",
    "outros_nomes": [
-    "macarrao instantaneo nissin lamen 85g"
+    "macarrao instantaneo nissin lamen 85g",
+    "macarrao instantaneo nissin lamen galinha 85g"
    ]
   },
   {
@@ -5082,6 +5181,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "maionese arisco tradicional 500g"
+   ]
+  },
+  {
+   "arquivo": "maionese-heinz-squeeze-390g.jpg",
+   "produto": "Maionese Heinz Squeeze 390G",
+   "tamanho": "390 g",
+   "outros_nomes": [
+    "maionese heinz squeeze 390g"
    ]
   },
   {
@@ -5228,7 +5335,8 @@
    "produto": "Margarina Qualy com Sal Light Zero Lactose Pote 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "margarina qualy com sal light zero lactose pote 500g"
+    "margarina qualy com sal light zero lactose pote 500g",
+    "margarina qualy zero lactose light com sal"
    ]
   },
   {
@@ -5304,6 +5412,14 @@
    "tamanho": "",
    "outros_nomes": [
     "marmitex de isopor com tampa copoplast, com 100 unidades"
+   ]
+  },
+  {
+   "arquivo": "massa-de-semola-para-lasanha-galo.jpg",
+   "produto": "Massa De Sémola Para Lasanha Galo",
+   "tamanho": "",
+   "outros_nomes": [
+    "massa de semola para lasanha galo"
    ]
   },
   {
@@ -5762,7 +5878,8 @@
    "produto": "Óleo de Soja Liza Pet 900ml",
    "tamanho": "900 ml",
    "outros_nomes": [
-    "oleo de soja liza pet 900ml"
+    "oleo de soja liza pet 900ml",
+    "oleo de soja liza 900ml"
    ]
   },
   {
@@ -6207,6 +6324,14 @@
    ]
   },
   {
+   "arquivo": "pao-frances.jpg",
+   "produto": "Pão Francês",
+   "tamanho": "",
+   "outros_nomes": [
+    "pao frances"
+   ]
+  },
+  {
    "arquivo": "pao-integral-trigostoso-450g.jpg",
    "produto": "Pão Integral Trigostoso 450G",
    "tamanho": "450 g",
@@ -6252,7 +6377,8 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico duetto 30m folha dupla 4 rolos",
-    "papel higienico duetto folha dupla 4 rolos perfumado 30m"
+    "papel higienico duetto folha dupla 4 rolos perfumado 30m",
+    "papel higienico duetto perfumado folha dupla 30m 4 rolos"
    ]
   },
   {
@@ -6488,6 +6614,14 @@
    ]
   },
   {
+   "arquivo": "pedra-sanitaria-novo-frescor-22g.jpg",
+   "produto": "Pedra Sanitaria Novo Frescor 22G",
+   "tamanho": "22 g",
+   "outros_nomes": [
+    "pedra sanitaria novo frescor 22g"
+   ]
+  },
+  {
    "arquivo": "peito-de-frango-ceratti-defumado-light-fatiado-100g.jpg",
    "produto": "Peito de Frango Ceratti Defumado Light Fatiado 100g",
    "tamanho": "100 g",
@@ -6559,6 +6693,22 @@
    "tamanho": "320 g",
    "outros_nomes": [
     "petit suisse danoninho 320g"
+   ]
+  },
+  {
+   "arquivo": "petit-suisse-goianinho-morango.jpg",
+   "produto": "Petit Suisse Goianinho Morango",
+   "tamanho": "",
+   "outros_nomes": [
+    "petit suisse goianinho morango"
+   ]
+  },
+  {
+   "arquivo": "pizza-perdigao-brasileira-460g.jpg",
+   "produto": "Pizza Perdigäo Brasileira 460G",
+   "tamanho": "460 g",
+   "outros_nomes": [
+    "pizza perdigao brasileira 460g"
    ]
   },
   {
@@ -6743,7 +6893,8 @@
    "produto": "Presunto Seara Fatiado 180g",
    "tamanho": "180 g",
    "outros_nomes": [
-    "presunto seara fatiado 180g"
+    "presunto seara fatiado 180g",
+    "presunto seara fatiado"
    ]
   },
   {
@@ -6884,6 +7035,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mucarela-piracanjuba-fatiado-150g.jpg",
+   "produto": "Queijo Muçarela Piracanjuba Fatiado 150g",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mucarela piracanjuba fatiado 150g"
+   ]
+  },
+  {
    "arquivo": "queijo-mucarela-president-fatiado-150g.jpg",
    "produto": "Queijo Muçarela Président Fatiado 150g",
    "tamanho": "150 g",
@@ -6964,6 +7123,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-ipanema-fatiado-400g.jpg",
+   "produto": "Queijo Mussarela Ipanema Fatiado 400g",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "queijo mussarela ipanema fatiado 400g"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-italac-fatiado-150g.jpg",
    "produto": "Queijo Mussarela Italac Fatiado 150G",
    "tamanho": "150 g",
@@ -7009,6 +7176,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "queijo mussarela president fatiado 1kg"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-president-fatiado-300g.jpg",
+   "produto": "Queijo Mussarela Président Fatiado 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "queijo mussarela president fatiado 300g"
    ]
   },
   {
@@ -7073,6 +7248,14 @@
    "tamanho": "",
    "outros_nomes": [
     "rabo bovino para rabada congelado"
+   ]
+  },
+  {
+   "arquivo": "realcador-de-sabor-aji-sal-1kg.jpg",
+   "produto": "Realçador de Sabor Aji-Sal 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "realcador de sabor aji sal 1kg"
    ]
   },
   {
@@ -7188,7 +7371,8 @@
    "produto": "Refrigerante Fanta Pet 2L",
    "tamanho": "2000 ml",
    "outros_nomes": [
-    "refrigerante fanta pet 2l"
+    "refrigerante fanta pet 2l",
+    "refrigerante fanta guarana pet 2l"
    ]
   },
   {
@@ -7197,6 +7381,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante goianinho zero acucar 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-guarana-antarctica-zero-acucar-2l.jpg",
+   "produto": "Refrigerante Guaraná Antarctica Zero Açúcar 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante guarana antarctica zero acucar 2l"
    ]
   },
   {
@@ -8005,7 +8197,8 @@
    "produto": "Salame Aurora Fatiado 100G",
    "tamanho": "100 g",
    "outros_nomes": [
-    "salame aurora fatiado 100g"
+    "salame aurora fatiado 100g",
+    "salame aurora fatiado"
    ]
   },
   {
@@ -8014,6 +8207,14 @@
    "tamanho": "135 g",
    "outros_nomes": [
     "salgadinho de milho redinha requeijao yoki yokitos 135g"
+   ]
+  },
+  {
+   "arquivo": "salgadinho-doritos-queijo-nacho-32g.jpg",
+   "produto": "Salgadinho Doritos Queijo Nacho 32g",
+   "tamanho": "32 g",
+   "outros_nomes": [
+    "salgadinho doritos queijo nacho 32g"
    ]
   },
   {
@@ -8070,6 +8271,14 @@
    "tamanho": "153 g",
    "outros_nomes": [
     "salgadinho yokitos conchinha de queijo 153g"
+   ]
+  },
+  {
+   "arquivo": "salsicha-hot-friato-kg.jpg",
+   "produto": "Salsicha Hot Friato (Kg)",
+   "tamanho": "",
+   "outros_nomes": [
+    "salsicha hot friato kg"
    ]
   },
   {
@@ -8523,6 +8732,14 @@
    ]
   },
   {
+   "arquivo": "toalha-de-papel-folha-dupla-maxim-stylus-pacote-2-unidades-com-50-folh.jpg",
+   "produto": "Toalha De Papel Folha Dupla Maxim Stylus Pacote 2 Unidades Com 50 Folhas Cada",
+   "tamanho": "",
+   "outros_nomes": [
+    "toalha de papel folha dupla maxim stylus pacote 2 unidades com 50 folhas cada"
+   ]
+  },
+  {
    "arquivo": "vinagre-de-maca-natural-life-sem-gluten-500ml.jpg",
    "produto": "Vinagre De Maçã Natural Life Sem Glúten 500Ml",
    "tamanho": "500 ml",
@@ -8577,6 +8794,14 @@
    "tamanho": "269 ml",
    "outros_nomes": [
     "vodka smirnoff ice lata 269ml"
+   ]
+  },
+  {
+   "arquivo": "whisky-johnnie-walker-red-label-750ml.jpg",
+   "produto": "Whisky Johnnie Walker Red Label 750ML",
+   "tamanho": "750 ml",
+   "outros_nomes": [
+    "whisky johnnie walker red label 750ml"
    ]
   }
  ]
