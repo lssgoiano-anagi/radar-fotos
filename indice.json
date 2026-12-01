@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-11-30 13:03",
- "total": 1104,
+ "atualizado": "2026-12-01 05:15",
+ "total": 1168,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -72,6 +72,14 @@
    "tamanho": "5 g",
    "outros_nomes": [
     "acucar cristal 3 coracoes minissache 400x5g"
+   ]
+  },
+  {
+   "arquivo": "acucar-cristal-alimentos-5kg.jpg",
+   "produto": "Açúcar Cristal Alimentos 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "acucar cristal alimentos 5kg"
    ]
   },
   {
@@ -276,6 +284,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-geo-1l.jpg",
+   "produto": "Água Sanitária Geo 1l",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "agua sanitaria geo 1l"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-geo-2l.jpg",
    "produto": "Água Sanitária Geo 2l",
    "tamanho": "2000 ml",
@@ -298,6 +314,14 @@
    "outros_nomes": [
     "agua sanitaria ki joia 2lt",
     "agua sanitaria ki joia 2l"
+   ]
+  },
+  {
+   "arquivo": "agua-sanitaria-proeza-2l.jpg",
+   "produto": "Água Sanitária Proeza 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "agua sanitaria proeza 2l"
    ]
   },
   {
@@ -343,6 +367,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-ype-2-litros.jpg",
+   "produto": "Água Sanitária Ypê 2 Litros",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "agua sanitaria ype 2 litros"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-ype-5-litros.jpg",
    "produto": "Água Sanitária Ypê 5 Litros",
    "tamanho": "",
@@ -356,6 +388,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "agua sanitaria zupp 2l"
+   ]
+  },
+  {
+   "arquivo": "agua-sanitaria-zupp-5l.jpg",
+   "produto": "Água Sanitária Zupp 5l",
+   "tamanho": "5000 ml",
+   "outros_nomes": [
+    "agua sanitaria zupp 5l"
    ]
   },
   {
@@ -487,6 +527,14 @@
    ]
   },
   {
+   "arquivo": "amaciante-de-roupas-ype-20.jpg",
+   "produto": "Amaciante De Roupas Ype (20",
+   "tamanho": "",
+   "outros_nomes": [
+    "amaciante de roupas ype 20"
+   ]
+  },
+  {
    "arquivo": "amaciante-ki-joia-lavanda-2l.jpg",
    "produto": "Amaciante Ki-Jóia Lavanda 2l",
    "tamanho": "2000 ml",
@@ -560,6 +608,14 @@
    ]
   },
   {
+   "arquivo": "apresuntado-suino-seara-fatiado-resfriado-180g.jpg",
+   "produto": "Apresuntado Suíno Seara Fatiado Resfriado 180g",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "apresuntado suino seara fatiado resfriado 180g"
+   ]
+  },
+  {
    "arquivo": "arroz-agulilha-bonoarroz-tipo1-5kg.jpg",
    "produto": "Arroz Agulilha Bonoarroz Tipo1 5kg",
    "tamanho": "5000 g",
@@ -600,6 +656,15 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz bulnez agulhinha tipo 1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-california-5kg.jpg",
+   "produto": "Arroz Califórnia 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz california 5kg",
+    "arroz california tipo1 5kg"
    ]
   },
   {
@@ -818,7 +883,8 @@
    "produto": "Azeitona Verde Nucete Fatiada 120G",
    "tamanho": "120 g",
    "outros_nomes": [
-    "azeitona verde nucete fatiada 120g"
+    "azeitona verde nucete fatiada 120g",
+    "azeitona verde nucete fatiada"
    ]
   },
   {
@@ -1465,6 +1531,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-recheado-rancheiro-90g.jpg",
+   "produto": "Biscoito Recheado Rancheiro 90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito recheado rancheiro 90g"
+   ]
+  },
+  {
    "arquivo": "biscoito-recheado-treloso-chocolate-120g.jpg",
    "produto": "Biscoito Recheado Treloso Chocolate 120g",
    "tamanho": "120 g",
@@ -1561,6 +1635,14 @@
    ]
   },
   {
+   "arquivo": "bombom-garoto-caixa-250g.jpg",
+   "produto": "Bombom Garoto Caixa 250g",
+   "tamanho": "250 g",
+   "outros_nomes": [
+    "bombom garoto caixa 250g"
+   ]
+  },
+  {
    "arquivo": "brilhante-sabao-em-po-perfume-e-cuidado-extraordinario-1-6kg.jpg",
    "produto": "Brilhante Sabão em Pó Perfume e Cuidado Extraordinário 1,6kg",
    "tamanho": "1600 g",
@@ -1574,6 +1656,14 @@
    "tamanho": "250 g",
    "outros_nomes": [
     "cafe 3 coracoes tradicional 250g"
+   ]
+  },
+  {
+   "arquivo": "cafe-3-poderes-extraforte-500g.jpg",
+   "produto": "Café 3 Poderes Extraforte 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "cafe 3 poderes extraforte 500g"
    ]
   },
   {
@@ -1598,6 +1688,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "cafe em graos pilao espresso 500g"
+   ]
+  },
+  {
+   "arquivo": "cafe-em-po-3-coracoes-premium-estrada-real-pacote-500g.jpg",
+   "produto": "Café em Pó 3 Corações Premium Estrada Real Pacote 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "cafe em po 3 coracoes premium estrada real pacote 500g"
    ]
   },
   {
@@ -2048,7 +2146,8 @@
    "tamanho": "350 ml",
    "outros_nomes": [
     "cerveja bavaria pilsen 350ml",
-    "cerveja bavaria pilsen lata 350ml"
+    "cerveja bavaria pilsen lata 350ml",
+    "cerveja bavaria 350ml"
    ]
   },
   {
@@ -2138,7 +2237,8 @@
    "produto": "Cerveja Heineken Puro Malte Lata 269ml",
    "tamanho": "269 ml",
    "outros_nomes": [
-    "cerveja heineken puro malte lata 269ml"
+    "cerveja heineken puro malte lata 269ml",
+    "cerveja heineken 269ml"
    ]
   },
   {
@@ -2350,6 +2450,14 @@
    ]
   },
   {
+   "arquivo": "chuchu.jpg",
+   "produto": "Chuchu",
+   "tamanho": "",
+   "outros_nomes": [
+    "chuchu"
+   ]
+  },
+  {
    "arquivo": "cloro-em-gel-lysoform-original-500ml.jpg",
    "produto": "Cloro em Gel Lysoform Original 500ml",
    "tamanho": "500 ml",
@@ -2435,6 +2543,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "coco em flocos sococo 100g"
+   ]
+  },
+  {
+   "arquivo": "coco-ralado-em-flocos-coco-do-vale-pacote-100g.jpg",
+   "produto": "Coco Ralado Em Flocos Coco Do Vale Pacote 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "coco ralado em flocos coco do vale pacote 100g"
    ]
   },
   {
@@ -2982,6 +3098,14 @@
    ]
   },
   {
+   "arquivo": "desinfetante-uso-geral-uau-antibac-flores-e-frutas-vermelhas-frasco-2.jpg",
+   "produto": "Desinfetante Uso Geral Uau Antibac Flores e Frutas Vermelhas Frasco 2 Litros Grátis 10% de Desconto",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "desinfetante uso geral uau antibac flores e frutas vermelhas frasco 2 litros gratis 10 de desconto"
+   ]
+  },
+  {
    "arquivo": "desinfetante-uso-geral-uau-antibac-lavanda-e-rosas-frasco-2-litros-gra.jpg",
    "produto": "Desinfetante Uso Geral Uau Antibac Lavanda e Rosas Frasco 2 Litros Grátis 10% de Desconto",
    "tamanho": "2000 ml",
@@ -3031,6 +3155,38 @@
    ]
   },
   {
+   "arquivo": "detergente-limpol-coco-500ml.jpg",
+   "produto": "Detergente Limpol Coco 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente limpol coco 500ml"
+   ]
+  },
+  {
+   "arquivo": "detergente-limpol-cristal-500ml.jpg",
+   "produto": "Detergente Limpol Cristal 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente limpol cristal 500ml"
+   ]
+  },
+  {
+   "arquivo": "detergente-limpol-limao-500ml.jpg",
+   "produto": "Detergente Limpol Limão 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente limpol limao 500ml"
+   ]
+  },
+  {
+   "arquivo": "detergente-limpol-maca-500ml.jpg",
+   "produto": "Detergente Limpol Maçã 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente limpol maca 500ml"
+   ]
+  },
+  {
    "arquivo": "detergente-liquido-bulnez-clear-500ml.jpg",
    "produto": "Detergente Líquido Bulnez Clear 500ml",
    "tamanho": "500 ml",
@@ -3067,7 +3223,8 @@
    "produto": "Detergente Líquido Limpol Neutro c/ 6 Unid 500ml Cada Leve + Pague -",
    "tamanho": "500 ml",
    "outros_nomes": [
-    "detergente liquido limpol neutro c 6 unid 500ml cada leve pague"
+    "detergente liquido limpol neutro c 6 unid 500ml cada leve pague",
+    "detergente limpol neutro 500ml"
    ]
   },
   {
@@ -3510,7 +3667,8 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "feijao carioca barao t1 1kg",
-    "feijao carioca barao 1kg"
+    "feijao carioca barao 1kg",
+    "feijao carioca barao rajado tipo1 1kg"
    ]
   },
   {
@@ -3647,7 +3805,8 @@
    "produto": "Fígado de Frango Resfriado quilo",
    "tamanho": "",
    "outros_nomes": [
-    "figado de frango resfriado quilo"
+    "figado de frango resfriado quilo",
+    "figado de frango resfriado preco por quilo na bandeja"
    ]
   },
   {
@@ -3714,7 +3873,16 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "file de peito de frango seara congelado 1kg",
-    "file de peito seara congelado 1kg"
+    "file de peito seara congelado 1kg",
+    "file de peito de frango seara bandeja congelado 1kg"
+   ]
+  },
+  {
+   "arquivo": "file-de-peito-de-frango-seara-dagranja-bandeja-600g.jpg",
+   "produto": "Filé de Peito de Frango Seara DaGranja Bandeja 600g",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "file de peito de frango seara dagranja bandeja 600g"
    ]
   },
   {
@@ -3750,11 +3918,35 @@
    ]
   },
   {
+   "arquivo": "file-mignon-bovino-friboi-extra-limpo.jpg",
+   "produto": "Filé Mignon Bovino Friboi Extra Limpo",
+   "tamanho": "",
+   "outros_nomes": [
+    "file mignon bovino friboi extra limpo"
+   ]
+  },
+  {
+   "arquivo": "file-mignon-bovino-friboi-reserva-a-vacuo.jpg",
+   "produto": "Filé Mignon Bovino Friboi Reserva à Vácuo",
+   "tamanho": "",
+   "outros_nomes": [
+    "file mignon bovino friboi reserva a vacuo"
+   ]
+  },
+  {
    "arquivo": "file-mignon-bovino-friboi-resfriado-pedaco.jpg",
    "produto": "Filé Mignon Bovino Friboi Resfriado Pedaço",
    "tamanho": "",
    "outros_nomes": [
     "file mignon bovino friboi resfriado pedaco"
+   ]
+  },
+  {
+   "arquivo": "file-tilapia-camponella-ptc-400g.jpg",
+   "produto": "File Tilapia Camponella Ptc 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "file tilapia camponella ptc 400g"
    ]
   },
   {
@@ -3774,6 +3966,14 @@
    ]
   },
   {
+   "arquivo": "filezinho-de-peito-de-frango-sassami-seara-bandeja-1kg.jpg",
+   "produto": "Filezinho de Peito de Frango Sassami Seara Bandeja 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "filezinho de peito de frango sassami seara bandeja 1kg"
+   ]
+  },
+  {
    "arquivo": "filme-pvc-facilita-pronto-com-trilho-28cm-x-100-metros.jpg",
    "produto": "Filme PVC Facilita & Pronto com Trilho 28cm x 100 Metros",
    "tamanho": "",
@@ -3786,7 +3986,17 @@
    "produto": "Filtro de Papel 3 Corações (103)",
    "tamanho": "",
    "outros_nomes": [
-    "filtro de papel 3 coracoes 103"
+    "filtro de papel 3 coracoes 103",
+    "filtro de papel 3 coracoes n. 103",
+    "filtro de papel 3 coracoes n. 102"
+   ]
+  },
+  {
+   "arquivo": "filtro-de-papel-melitta-grande-n-103-com-30-unidades.jpg",
+   "produto": "Filtro de Papel Melitta Grande N.103 com 30 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "filtro de papel melitta grande n.103 com 30 unidades"
    ]
   },
   {
@@ -3883,6 +4093,14 @@
    "tamanho": "",
    "outros_nomes": [
     "frango defumado perdigao resfriado preco por quilo na peca"
+   ]
+  },
+  {
+   "arquivo": "frango-ducampo-caipira-manafy-congelado.jpg",
+   "produto": "Frango Ducampo Caipira Manafy Congelado",
+   "tamanho": "",
+   "outros_nomes": [
+    "frango ducampo caipira manafy congelado"
    ]
   },
   {
@@ -3995,7 +4213,8 @@
    "produto": "Guaraná Kuat 2L",
    "tamanho": "2000 ml",
    "outros_nomes": [
-    "guarana kuat 2l"
+    "guarana kuat 2l",
+    "guarana kuat 2l tradicional"
    ]
   },
   {
@@ -4004,6 +4223,14 @@
    "tamanho": "",
    "outros_nomes": [
     "guardanapo coquetel folha simples 30cm x 33cm com 100 leve pague"
+   ]
+  },
+  {
+   "arquivo": "guardanapo-de-papel-mili-bistro-folha-dupla-23x22cm-com-50-unidades.jpg",
+   "produto": "Guardanapo de Papel Mili Bistrô Folha Dupla 23X22cm com 50 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "guardanapo de papel mili bistro folha dupla 23x22cm com 50 unidades"
    ]
   },
   {
@@ -4532,6 +4759,14 @@
    ]
   },
   {
+   "arquivo": "lava-roupas-ki-joia-800g.jpg",
+   "produto": "Lava-roupas Ki Joia 800g",
+   "tamanho": "800 g",
+   "outros_nomes": [
+    "lava roupas ki joia 800g"
+   ]
+  },
+  {
    "arquivo": "lava-roupas-liquido-brilhante-3l.jpg",
    "produto": "Lava-Roupas Líquido Brilhante 3L",
    "tamanho": "3000 ml",
@@ -4716,6 +4951,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "leite piracanjuba 1l semidesnatado ou desnatado"
+   ]
+  },
+  {
+   "arquivo": "leite-uht-integral-leitissimo-garrafa-1l.jpg",
+   "produto": "Leite UHT Integral Leitíssimo Garrafa 1l",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite uht integral leitissimo garrafa 1l"
    ]
   },
   {
@@ -4985,11 +5228,20 @@
    ]
   },
   {
+   "arquivo": "maca-nacional.jpg",
+   "produto": "Maçã Nacional",
+   "tamanho": "",
+   "outros_nomes": [
+    "maca nacional"
+   ]
+  },
+  {
    "arquivo": "macarrao-barilla-com-ovos-r-500g.jpg",
    "produto": "Macarräo Barilla Com Ovos R$ 500G",
    "tamanho": "500 g",
    "outros_nomes": [
-    "macarrao barilla com ovos r 500g"
+    "macarrao barilla com ovos r 500g",
+    "macarrao barilla c ovos espaguete 8 pacote 500g"
    ]
   },
   {
@@ -5053,7 +5305,8 @@
    "produto": "Macarrão Cristal Espaguete N° 8 Sêmola 500G",
    "tamanho": "500 g",
    "outros_nomes": [
-    "macarrao cristal espaguete n 8 semola 500g"
+    "macarrao cristal espaguete n 8 semola 500g",
+    "macarrao de semola cristal espaguete n8 500g"
    ]
   },
   {
@@ -5218,6 +5471,14 @@
    ]
   },
   {
+   "arquivo": "mamao-formosa.jpg",
+   "produto": "Mamão Formosa",
+   "tamanho": "",
+   "outros_nomes": [
+    "mamao formosa"
+   ]
+  },
+  {
    "arquivo": "manga-palmer.jpg",
    "produto": "Manga Palmer",
    "tamanho": "",
@@ -5314,6 +5575,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "margarina cremosy com sal pote 500g"
+   ]
+  },
+  {
+   "arquivo": "margarina-delicia-com-creme-de-leite-com-sal-1kg.jpg",
+   "produto": "Margarina Delícia com Creme de Leite com Sal 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "margarina delicia com creme de leite com sal 1kg"
    ]
   },
   {
@@ -5495,7 +5764,8 @@
    "produto": "Milho Verde Bandeja",
    "tamanho": "",
    "outros_nomes": [
-    "milho verde bandeja"
+    "milho verde bandeja",
+    "milho verde bandeja com 5"
    ]
   },
   {
@@ -6006,6 +6276,22 @@
    ]
   },
   {
+   "arquivo": "ovos-brancos-iana-grande-com-12-unid.jpg",
+   "produto": "Ovos Brancos Iana Grande com 12 Unid",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos brancos iana grande com 12 unid"
+   ]
+  },
+  {
+   "arquivo": "ovos-brancos-iana-jumbo-king-egges-com-10-unidades.jpg",
+   "produto": "Ovos Brancos Iana Jumbo King Egges com 10 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos brancos iana jumbo king egges com 10 unidades"
+   ]
+  },
+  {
    "arquivo": "ovos-brancos-josidih-gde-com-12-unid.jpg",
    "produto": "Ovos Brancos Josidih Gde com 12 Unid",
    "tamanho": "",
@@ -6019,6 +6305,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos caipira asa ares do campo com 10 unid"
+   ]
+  },
+  {
+   "arquivo": "ovos-caipira-asa-ares-do-campo-grande-com-20-unidades.jpg",
+   "produto": "Ovos Caipira Asa Ares do Campo Grande com 20 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos caipira asa ares do campo grande com 20 unidades"
    ]
   },
   {
@@ -6075,6 +6369,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos mantiqueira happy eggs vermelho com 20 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-vermelhos-ares-do-campo-jumbo-com-10-unid.jpg",
+   "produto": "Ovos Vermelhos Ares do Campo Jumbo com 10 Unid",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos vermelhos ares do campo jumbo com 10 unid"
    ]
   },
   {
@@ -6278,6 +6580,14 @@
    ]
   },
   {
+   "arquivo": "pao-de-forma-pullman-tradicional-s-casca-450g.jpg",
+   "produto": "Pão de Forma Pullman Tradicional s/Casca 450g",
+   "tamanho": "450 g",
+   "outros_nomes": [
+    "pao de forma pullman tradicional s casca 450g"
+   ]
+  },
+  {
    "arquivo": "pao-de-forma-seven-boys-leite-450g.jpg",
    "produto": "Pão de Forma Seven Boys Leite 450g",
    "tamanho": "450 g",
@@ -6414,11 +6724,28 @@
    ]
   },
   {
+   "arquivo": "papel-higienico-cotton-folha-dupla-neutro-leve-24-pegue-22.jpg",
+   "produto": "Papel Higiênico Cotton Folha Dupla Neutro Leve 24 Pegue 22",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico cotton folha dupla neutro leve 24 pegue 22"
+   ]
+  },
+  {
    "arquivo": "papel-higienico-dama-folha-dupla-30m-lv-24-pg-22-rolos.jpg",
    "produto": "Papel Higiênico Dama Folha Dupla 30m LV 24 PG 22 rolos",
    "tamanho": "",
    "outros_nomes": [
     "papel higienico dama folha dupla 30m lv 24 pg 22 rolos"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-deluxe-cotton-folha-dupla-neutro-leve-12-pague-11.jpg",
+   "produto": "Papel Higiênico Deluxe Cotton Folha Dupla Neutro Leve 12 Pague 11",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico deluxe cotton folha dupla neutro leve 12 pague 11",
+    "papel higienico deluxe folha dupla 20m leve 12 pague 11 unid"
    ]
   },
   {
@@ -6428,7 +6755,8 @@
    "outros_nomes": [
     "papel higienico duetto 30m folha dupla 4 rolos",
     "papel higienico duetto folha dupla 4 rolos perfumado 30m",
-    "papel higienico duetto perfumado folha dupla 30m 4 rolos"
+    "papel higienico duetto perfumado folha dupla 30m 4 rolos",
+    "papel duetto 30m folha"
    ]
   },
   {
@@ -6480,6 +6808,22 @@
    ]
   },
   {
+   "arquivo": "papel-higienico-mili-max-folha-dupla-60m-com-12-unidades.jpg",
+   "produto": "Papel Higiênico Mili Max Folha Dupla 60m com 12 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico mili max folha dupla 60m com 12 unidades"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-mimmo-folha-dupla-30-metros-com-4-unidades.jpg",
+   "produto": "Papel Higiênico Mimmo Folha Dupla 30 Metros com 4 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico mimmo folha dupla 30 metros com 4 unidades"
+   ]
+  },
+  {
    "arquivo": "papel-higienico-mimmo-folha-dupla-30-metros-leve-12-pague-11-uniddades.jpg",
    "produto": "Papel Higiênico Mimmo Folha Dupla 30 Metros Leve 12 Pague 11 Uniddades",
    "tamanho": "",
@@ -6493,6 +6837,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico mimmo folha tripla 20m leve 12 pague 11 unidades"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-neve-folha-dupla-30m-leve-12-pague-11-unidades.jpg",
+   "produto": "Papel Higiênico Neve Folha Dupla 30m Leve 12 Pague 11 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico neve folha dupla 30m leve 12 pague 11 unidades"
    ]
   },
   {
@@ -6517,6 +6869,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico neve leve 12 pague 11 rolos ftaq 20m"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-neve-supreme-folha-tripla-20m-leve-12-pague-11-unidade.jpg",
+   "produto": "Papel Higiênico Neve Supreme Folha Tripla 20m Leve 12 Pague 11 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico neve supreme folha tripla 20m leve 12 pague 11 unidades"
    ]
   },
   {
@@ -6770,6 +7130,22 @@
    ]
   },
   {
+   "arquivo": "polpa-de-fruta-triang-caju-100g.jpg",
+   "produto": "Polpa De Fruta Triang Caju 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "polpa de fruta triang caju 100g"
+   ]
+  },
+  {
+   "arquivo": "polpa-de-fruta-triang-tamarindo-100g.jpg",
+   "produto": "Polpa De Fruta Triang Tamarindo 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "polpa de fruta triang tamarindo 100g"
+   ]
+  },
+  {
    "arquivo": "porta-filtro-3-coracoes-103.jpg",
    "produto": "Porta Filtro 3 Corações 103",
    "tamanho": "",
@@ -6808,6 +7184,14 @@
    "outros_nomes": [
     "presunto boua fatiado 200g",
     "presunto cozido boua fatiado 200g"
+   ]
+  },
+  {
+   "arquivo": "presunto-boua-inteiro.jpg",
+   "produto": "Presunto Boua Inteiro",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto boua inteiro"
    ]
   },
   {
@@ -7090,6 +7474,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mucarela importado pedaco"
+   ]
+  },
+  {
+   "arquivo": "queijo-mucarela-itambe-fatiada-150g.jpg",
+   "produto": "Queijo Muçarela Itambé Fatiada 150G",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mucarela itambe fatiada 150g"
    ]
   },
   {
@@ -7401,11 +7793,27 @@
    ]
   },
   {
+   "arquivo": "refrigerante-coca-cola-sem-acucar-pet-1-5-litros.jpg",
+   "produto": "Refrigerante Coca-Cola sem Açúcar Pet 1,5 Litros",
+   "tamanho": "1500 ml",
+   "outros_nomes": [
+    "refrigerante coca cola sem acucar pet 1,5 litros"
+   ]
+  },
+  {
    "arquivo": "refrigerante-coca-cola-sem-acucar-pet-1l.jpg",
    "produto": "Refrigerante Coca-Cola sem Açúcar Pet 1l",
    "tamanho": "1000 ml",
    "outros_nomes": [
     "refrigerante coca cola sem acucar pet 1l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-coca-cola-sem-acucar-pet-2l.jpg",
+   "produto": "Refrigerante Coca-Cola sem Açúcar Pet 2l",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante coca cola sem acucar pet 2l"
    ]
   },
   {
@@ -7496,6 +7904,14 @@
    "outros_nomes": [
     "refrigerante sprite zero 2l",
     "refrigerante sprite tradicional ou zero acucar pet 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-sukita-laranja-2l.jpg",
+   "produto": "Refrigerante Sukita Laranja 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante sukita laranja 2l"
    ]
   },
   {
@@ -7619,6 +8035,22 @@
    ]
   },
   {
+   "arquivo": "rosquinha-rancheiro-rech-choc-coco-90g.jpg",
+   "produto": "Rosquinha Rancheiro Rech. Choc+Coco 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "rosquinha rancheiro rech. choc coco 90g"
+   ]
+  },
+  {
+   "arquivo": "rosquinha-rancheiro-rech-mor-car-90g.jpg",
+   "produto": "Rosquinha Rancheiro Rech.Mor/Car 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "rosquinha rancheiro rech.mor car 90g"
+   ]
+  },
+  {
    "arquivo": "rosquinha-rancheiro-rech-morango-90g.jpg",
    "produto": "Rosquinha Rancheiro Rech.Morango 90G",
    "tamanho": "90 g",
@@ -7675,6 +8107,14 @@
    ]
   },
   {
+   "arquivo": "sabao-em-po-tixan-ype-maciez-2-2kg-embalagem-economica.jpg",
+   "produto": "Sabão em Pó Tixan Ypê Maciez 2,2kg Embalagem Econômica",
+   "tamanho": "2200 g",
+   "outros_nomes": [
+    "sabao em po tixan ype maciez 2,2kg embalagem economica"
+   ]
+  },
+  {
    "arquivo": "sabao-em-po-tixan-ype-maciez-400g.jpg",
    "produto": "Sabão em Pó Tixan Ypê Maciez 400g",
    "tamanho": "400 g",
@@ -7695,7 +8135,8 @@
    "produto": "Sabão em Pó Tixan Ypê Maciez Sachê 1,6Kg",
    "tamanho": "1600 g",
    "outros_nomes": [
-    "sabao em po tixan ype maciez sache 1,6kg"
+    "sabao em po tixan ype maciez sache 1,6kg",
+    "sabao em po tixan ype maciez 1,6kg"
    ]
   },
   {
@@ -7760,6 +8201,14 @@
    "tamanho": "4000 g",
    "outros_nomes": [
     "sabao em po tixan ype sensitive sache 4kg"
+   ]
+  },
+  {
+   "arquivo": "sabonete-albany-gelato-pistache-80g.jpg",
+   "produto": "Sabonete Albany Gelato Pistache 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete albany gelato pistache 80g"
    ]
   },
   {
@@ -7851,6 +8300,22 @@
    ]
   },
   {
+   "arquivo": "sabonete-dove-karite-8x90g.jpg",
+   "produto": "Sabonete Dove Karité 8x90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "sabonete dove karite 8x90g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-dove-original-90g-com-6-unidades.jpg",
+   "produto": "Sabonete Dove Original  90g com 6 Unidades",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "sabonete dove original 90g com 6 unidades"
+   ]
+  },
+  {
    "arquivo": "sabonete-dove-pele-sensivel-90g.jpg",
    "produto": "Sabonete Dove Pele sensível 90g",
    "tamanho": "90 g",
@@ -7880,6 +8345,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete em barra albany hidratacao intensiva amendoa doce e proteinas do leite 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-em-barra-albany-hidratacao-nutritiva-oleo-de-macadamia-80g.jpg",
+   "produto": "Sabonete em Barra Albany Hidratação Nutritiva Óleo de Macadâmia 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete em barra albany hidratacao nutritiva oleo de macadamia 80g"
    ]
   },
   {
@@ -8075,6 +8548,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-siene-erva-doce-85g.jpg",
+   "produto": "Sabonete Siene Erva Doce 85g",
+   "tamanho": "85 g",
+   "outros_nomes": [
+    "sabonete siene erva doce 85g"
+   ]
+  },
+  {
    "arquivo": "sabonete-suave-maran-amendoas-80g.jpg",
    "produto": "Sabonete Suave Maran Amêndoas 80g",
    "tamanho": "80 g",
@@ -8160,6 +8641,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "sal grosso aji sal churrasco 1kg"
+   ]
+  },
+  {
+   "arquivo": "sal-grosso-cisne-1kg.jpg",
+   "produto": "Sal Grosso Cisne 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "sal grosso cisne 1kg"
    ]
   },
   {
@@ -8484,6 +8973,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-350ml-condicionador-150ml-dove-uv-repair-glow-ferulico.jpg",
+   "produto": "Shampoo 350ml + Condicionador 150ml Dove Uv Repair & Glow+Ferúlico",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "shampoo 350ml condicionador 150ml dove uv repair glow ferulico"
+   ]
+  },
+  {
    "arquivo": "shampoo-clear-anti-caspa-max-power-350ml.jpg",
    "produto": "Shampoo Clear Anti Caspa Max Power 350ml",
    "tamanho": "350 ml",
@@ -8532,6 +9029,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-elseve-oleo-extraordinario-nutricao-400ml.jpg",
+   "produto": "Shampoo Elseve Óleo Extraordinário Nutrição 400ml",
+   "tamanho": "400 ml",
+   "outros_nomes": [
+    "shampoo elseve oleo extraordinario nutricao 400ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-monange-325ml.jpg",
    "produto": "Shampoo Monange 325ML",
    "tamanho": "325 ml",
@@ -8545,6 +9050,14 @@
    "tamanho": "400 ml",
    "outros_nomes": [
     "shampoo pantene pro v bambu 400ml"
+   ]
+  },
+  {
+   "arquivo": "shampoo-pantene-pro-v-miracles-colageno-hidrata-resgata-300ml.jpg",
+   "produto": "Shampoo Pantene Pro-V Miracles Colágeno Hidrata & Resgata 300ml",
+   "tamanho": "300 ml",
+   "outros_nomes": [
+    "shampoo pantene pro v miracles colageno hidrata resgata 300ml"
    ]
   },
   {
@@ -8666,6 +9179,14 @@
    "outros_nomes": [
     "suco de maca oq 1l",
     "suco del valle 100 maca 1 litro"
+   ]
+  },
+  {
+   "arquivo": "suco-de-uva-tinto.jpg",
+   "produto": "Suco De Uva Tinto",
+   "tamanho": "",
+   "outros_nomes": [
+    "suco de uva tinto"
    ]
   },
   {
@@ -8884,6 +9405,14 @@
    "tamanho": "269 ml",
    "outros_nomes": [
     "vodka smirnoff ice lata 269ml"
+   ]
+  },
+  {
+   "arquivo": "wafer-rancheiro-78g.jpg",
+   "produto": "Wafer Rancheiro 78g",
+   "tamanho": "78 g",
+   "outros_nomes": [
+    "wafer rancheiro 78g"
    ]
   },
   {
