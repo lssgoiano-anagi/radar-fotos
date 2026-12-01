@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-01 05:15",
- "total": 1168,
+ "atualizado": "2026-12-01 09:06",
+ "total": 1173,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -225,6 +225,14 @@
    "tamanho": "5000 ml",
    "outros_nomes": [
     "agua mineral crystal sem gas 5l"
+   ]
+  },
+  {
+   "arquivo": "agua-mineral-levity-sem-gas-200ml.jpg",
+   "produto": "Água Mineral Levity Sem Gás 200ml",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "agua mineral levity sem gas 200ml"
    ]
   },
   {
@@ -1616,6 +1624,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "bisnaguinha fufes 300g"
+   ]
+  },
+  {
+   "arquivo": "body-splash-260ml.jpg",
+   "produto": "Body Splash 260ML",
+   "tamanho": "260 ml",
+   "outros_nomes": [
+    "body splash 260ml"
    ]
   },
   {
@@ -5760,6 +5776,14 @@
    ]
   },
   {
+   "arquivo": "milho-em-conserva-ole-170g.jpg",
+   "produto": "Milho em Conserva Olé 170g",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "milho em conserva ole 170g"
+   ]
+  },
+  {
    "arquivo": "milho-verde-bandeja.jpg",
    "produto": "Milho Verde Bandeja",
    "tamanho": "",
@@ -5935,6 +5959,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "molho de tomate cica pomodoro sache 300g"
+   ]
+  },
+  {
+   "arquivo": "molho-de-tomate-dez-300g-tradicional.jpg",
+   "produto": "Molho de Tomate Dez 300g Tradicional",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "molho de tomate dez 300g tradicional"
    ]
   },
   {
@@ -9348,6 +9380,14 @@
    "tamanho": "",
    "outros_nomes": [
     "toalha de papel folha dupla maxim stylus pacote 2 unidades com 50 folhas cada"
+   ]
+  },
+  {
+   "arquivo": "toalha-de-papel-mili-360folhas.jpg",
+   "produto": "Toalha De Papel Mili (360Folhas)",
+   "tamanho": "",
+   "outros_nomes": [
+    "toalha de papel mili 360folhas"
    ]
   },
   {
