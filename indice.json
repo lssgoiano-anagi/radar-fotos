@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-01 13:05",
- "total": 1191,
+ "atualizado": "2026-12-02 05:07",
+ "total": 1208,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -960,6 +960,14 @@
    ]
   },
   {
+   "arquivo": "banana-nanica.jpg",
+   "produto": "Banana Nanica",
+   "tamanho": "",
+   "outros_nomes": [
+    "banana nanica"
+   ]
+  },
+  {
    "arquivo": "bananinha-bovina-swift-congelada-1kg.jpg",
    "produto": "Bananinha Bovina Swift Congelada 1kg",
    "tamanho": "1000 g",
@@ -1013,6 +1021,14 @@
    "tamanho": "",
    "outros_nomes": [
     "batata doce roxa"
+   ]
+  },
+  {
+   "arquivo": "batata-inglesa.jpg",
+   "produto": "Batata Inglesa",
+   "tamanho": "",
+   "outros_nomes": [
+    "batata inglesa"
    ]
   },
   {
@@ -2282,6 +2298,14 @@
    ]
   },
   {
+   "arquivo": "cerveja-imigracao-zero-carbo-350ml.jpg",
+   "produto": "Cerveja Imigração Zero Carbo 350ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja imigracao zero carbo 350ml"
+   ]
+  },
+  {
    "arquivo": "cerveja-lagunitas-ipa-350ml.jpg",
    "produto": "Cerveja Lagunitas IPA 350ml",
    "tamanho": "350 ml",
@@ -2391,6 +2415,14 @@
    "tamanho": "25 g",
    "outros_nomes": [
     "cha preto leao gelado frutas vermelhas 25g"
+   ]
+  },
+  {
+   "arquivo": "cha-verde-yai-lichia-290ml.jpg",
+   "produto": "Chá Verde Yaí Lichia 290ml",
+   "tamanho": "290 ml",
+   "outros_nomes": [
+    "cha verde yai lichia 290ml"
    ]
   },
   {
@@ -2885,7 +2917,8 @@
    "produto": "Creme Dental Colgate Total Limpeza Interdental 90g",
    "tamanho": "90 g",
    "outros_nomes": [
-    "creme dental colgate total limpeza interdental 90g"
+    "creme dental colgate total limpeza interdental 90g",
+    "creme dental colgate total 12 prevencao ativa limpeza interdental 90g"
    ]
   },
   {
@@ -4362,6 +4395,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-danone-natural-integral-160g.jpg",
+   "produto": "Iogurte Danone Natural Integral 160g",
+   "tamanho": "160 g",
+   "outros_nomes": [
+    "iogurte danone natural integral 160g"
+   ]
+  },
+  {
    "arquivo": "iogurte-danoninho-morango-70g.jpg",
    "produto": "Iogurte Danoninho Morango 70g",
    "tamanho": "70 g",
@@ -4563,6 +4604,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-ninho-parcialmente-desnatado-morango-salada-de-frutas-maca-eba.jpg",
+   "produto": "Iogurte Ninho Parcialmente Desnatado Morango + Salada de Frutas + Maçã eBanana Bandeja 540g 6 Unid",
+   "tamanho": "540 g",
+   "outros_nomes": [
+    "iogurte ninho parcialmente desnatado morango salada de frutas maca ebanana bandeja 540g 6 unid"
+   ]
+  },
+  {
    "arquivo": "iogurte-parcialmente-desnatado-danone-morango-garrafa-1-25kg-embalagem.jpg",
    "produto": "Iogurte Parcialmente Desnatado Danone Morango Garrafa 1,25Kg Embalagem Supereconômica",
    "tamanho": "1250 g",
@@ -4579,11 +4628,27 @@
    ]
   },
   {
+   "arquivo": "iogurte-parcialmente-desnatado-nestle-morango-1-15kg-tamanho-familia.jpg",
+   "produto": "Iogurte Parcialmente Desnatado Nestlé Morango 1,15kg Tamanho Família",
+   "tamanho": "1150 g",
+   "outros_nomes": [
+    "iogurte parcialmente desnatado nestle morango 1,15kg tamanho familia"
+   ]
+  },
+  {
    "arquivo": "iogurte-parcialmente-desnatado-parmalat-fit-zero-lactose-sem-acucar-10.jpg",
    "produto": "Iogurte Parcialmente Desnatado Parmalat Fit Zero Lactose sem Açúcar 10g Proteínas Morango 100g",
    "tamanho": "10 g",
    "outros_nomes": [
     "iogurte parcialmente desnatado parmalat fit zero lactose sem acucar 10g proteinas morango 100g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-serramar-batido-900g.jpg",
+   "produto": "Iogurte Serramar Batido 900g",
+   "tamanho": "900 g",
+   "outros_nomes": [
+    "iogurte serramar batido 900g"
    ]
   },
   {
@@ -5090,6 +5155,14 @@
    ]
   },
   {
+   "arquivo": "limao-taiti.jpg",
+   "produto": "Limão-Taiti",
+   "tamanho": "",
+   "outros_nomes": [
+    "limao taiti"
+   ]
+  },
+  {
    "arquivo": "limpa-aluminio-politriz-limao-500ml.jpg",
    "produto": "Limpa Alumínio Politriz Limão 500ml",
    "tamanho": "500 ml",
@@ -5492,6 +5565,14 @@
    "outros_nomes": [
     "macarrao instantaneo nissin lamen 85g",
     "macarrao instantaneo nissin lamen galinha 85g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-instantaneo-nissin-turma-da-monica-galinha-85g.jpg",
+   "produto": "Macarrão Instantâneo Nissin Turma da Mônica Galinha 85g",
+   "tamanho": "85 g",
+   "outros_nomes": [
+    "macarrao instantaneo nissin turma da monica galinha 85g"
    ]
   },
   {
@@ -6905,6 +6986,14 @@
    ]
   },
   {
+   "arquivo": "papel-higienico-mili-folha-tripla-prime-confort-com-12-unidades.jpg",
+   "produto": "Papel Higiênico Mili Folha Tripla Prime Confort com 12 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico mili folha tripla prime confort com 12 unidades"
+   ]
+  },
+  {
    "arquivo": "papel-higienico-mili-max-folha-dupla-60m-com-12-unidades.jpg",
    "produto": "Papel Higiênico Mili Max Folha Dupla 60m com 12 Unidades",
    "tamanho": "",
@@ -7726,6 +7815,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-galbani-zero-lactose-fatiado-130g.jpg",
+   "produto": "Queijo Mussarela Galbani Zero Lactose Fatiado 130g",
+   "tamanho": "130 g",
+   "outros_nomes": [
+    "queijo mussarela galbani zero lactose fatiado 130g"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-goiabal-fatiado-400g.jpg",
    "produto": "Queijo Mussarela Goiabal Fatiado 400g",
    "tamanho": "400 g",
@@ -8018,6 +8115,14 @@
    ]
   },
   {
+   "arquivo": "refrigerante-fanta-guarana-zero-2l.jpg",
+   "produto": "Refrigerante Fanta Guaraná Zero 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante fanta guarana zero 2l"
+   ]
+  },
+  {
    "arquivo": "refrigerante-fanta-pet-2l.jpg",
    "produto": "Refrigerante Fanta Pet 2L",
    "tamanho": "2000 ml",
@@ -8056,6 +8161,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante guarana kuat 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-pepsi-black-2l.jpg",
+   "produto": "Refrigerante Pepsi Black 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante pepsi black 2l"
    ]
   },
   {
@@ -8378,6 +8491,22 @@
    "tamanho": "4000 g",
    "outros_nomes": [
     "sabao em po tixan ype sensitive sache 4kg"
+   ]
+  },
+  {
+   "arquivo": "sabonete-albany-gelato-baunilha-80g.jpg",
+   "produto": "Sabonete Albany Gelato Baunilha 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete albany gelato baunilha 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-albany-gelato-melancia-80g.jpg",
+   "produto": "Sabonete Albany Gelato Melancia 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete albany gelato melancia 80g"
    ]
   },
   {
@@ -9452,6 +9581,14 @@
    "tamanho": "1500 ml",
    "outros_nomes": [
     "suco xando laranja 1,5l"
+   ]
+  },
+  {
+   "arquivo": "tapioca-500g-dona-raiz-sem-gluten-zero-sodio.jpg",
+   "produto": "Tapioca 500G Dona Raiz Sem Glúten/ Zero Sódio",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "tapioca 500g dona raiz sem gluten zero sodio"
    ]
   },
   {
