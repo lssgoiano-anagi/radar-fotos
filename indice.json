@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-02 05:07",
- "total": 1208,
+ "atualizado": "2026-12-02 09:10",
+ "total": 1211,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -281,6 +281,14 @@
    "tamanho": "2500 ml",
    "outros_nomes": [
     "agua mineral prata sem gas 2,5l"
+   ]
+  },
+  {
+   "arquivo": "agua-mineral-prata-sem-gas-510ml.jpg",
+   "produto": "Água Mineral Prata Sem gás 510ml",
+   "tamanho": "510 ml",
+   "outros_nomes": [
+    "agua mineral prata sem gas 510ml"
    ]
   },
   {
@@ -672,7 +680,8 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz california 5kg",
-    "arroz california tipo1 5kg"
+    "arroz california tipo1 5kg",
+    "arroz california tradicional tipo 1 5kg"
    ]
   },
   {
@@ -2137,7 +2146,8 @@
    "tamanho": "269 ml",
    "outros_nomes": [
     "cerveja amstel puro malte lata 269ml",
-    "cerveja amstel lager puro malte lata 269ml"
+    "cerveja amstel lager puro malte lata 269ml",
+    "cerveja amstel lager puro malte lata"
    ]
   },
   {
@@ -5003,6 +5013,14 @@
    ]
   },
   {
+   "arquivo": "leite-em-po-italac-integral-750g.jpg",
+   "produto": "Leite em Pó Italac Integral 750g",
+   "tamanho": "750 g",
+   "outros_nomes": [
+    "leite em po italac integral 750g"
+   ]
+  },
+  {
    "arquivo": "leite-em-po-ninho-integral-975g.jpg",
    "produto": "Leite em Pó Ninho Integral 975g",
    "tamanho": "975 g",
@@ -5055,7 +5073,8 @@
    "produto": "Leite Longa Vida Bulnez Integral 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "leite longa vida bulnez integral 1l"
+    "leite longa vida bulnez integral 1l",
+    "leite longa vida bulnez integral com tampa 1l"
    ]
   },
   {
@@ -8112,6 +8131,14 @@
    "tamanho": "200 ml",
    "outros_nomes": [
     "refrigerante coca cola zero pet 200ml"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-dolly-guarana-zero-2l.jpg",
+   "produto": "Refrigerante Dolly Guaraná Zero 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante dolly guarana zero 2l"
    ]
   },
   {
