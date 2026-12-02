@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-02 09:10",
- "total": 1211,
+ "atualizado": "2026-12-02 13:03",
+ "total": 1236,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1948,6 +1948,14 @@
    ]
   },
   {
+   "arquivo": "carne-bovina-cubos-de-costela-swift-congelada-500g.jpg",
+   "produto": "Carne Bovina Cubos de Costela Swift Congelada 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "carne bovina cubos de costela swift congelada 500g"
+   ]
+  },
+  {
    "arquivo": "carne-bovina-em-cubos-swift-acem-1kg.jpg",
    "produto": "Carne Bovina em Cubos Swift Acém 1kg",
    "tamanho": "1000 g",
@@ -2932,6 +2940,14 @@
    ]
   },
   {
+   "arquivo": "creme-dental-colgate-total-original-mint-220g.jpg",
+   "produto": "Creme Dental Colgate Total Original Mint 220g",
+   "tamanho": "220 g",
+   "outros_nomes": [
+    "creme dental colgate total original mint 220g"
+   ]
+  },
+  {
    "arquivo": "creme-dental-colgate-total-original-mint-90g.jpg",
    "produto": "Creme Dental Colgate Total Original Mint 90g",
    "tamanho": "90 g",
@@ -3033,7 +3049,8 @@
    "produto": "Creme Dental Sensodyne Proteção Completa 180g",
    "tamanho": "180 g",
    "outros_nomes": [
-    "creme dental sensodyne protecao completa 180g"
+    "creme dental sensodyne protecao completa 180g",
+    "creme dental sensodyne protecao completa 2x180g"
    ]
   },
   {
@@ -3090,6 +3107,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "creme vegetal com sal qualy vita pote 500g"
+   ]
+  },
+  {
+   "arquivo": "croissant-swift-presunto-e-queijo-180g.jpg",
+   "produto": "Croissant Swift Presunto e Queijo 180g",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "croissant swift presunto e queijo 180g"
    ]
   },
   {
@@ -3910,6 +3935,14 @@
    ]
   },
   {
+   "arquivo": "file-de-peito-de-frango-copacol-resfriado-bifes-600g.jpg",
+   "produto": "Filé de Peito de Frango Copacol Resfriado Bifes 600g",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "file de peito de frango copacol resfriado bifes 600g"
+   ]
+  },
+  {
    "arquivo": "file-de-peito-de-frango-resfriado-preco-por-quilo.jpg",
    "produto": "Filé de Peito de Frango Resfriado Preço por quilo",
    "tamanho": "",
@@ -3974,6 +4007,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "file de peito de frango swift mais congelado 1kg"
+   ]
+  },
+  {
+   "arquivo": "file-de-peito-de-frango-swift-temperado-800g.jpg",
+   "produto": "Filé de Peito de Frango Swift Temperado 800g",
+   "tamanho": "800 g",
+   "outros_nomes": [
+    "file de peito de frango swift temperado 800g"
    ]
   },
   {
@@ -4123,6 +4164,22 @@
    ]
   },
   {
+   "arquivo": "frango-a-passarinho-aurora-congelado-3kg.jpg",
+   "produto": "Frango a Passarinho Aurora Congelado 3kg",
+   "tamanho": "3000 g",
+   "outros_nomes": [
+    "frango a passarinho aurora congelado 3kg"
+   ]
+  },
+  {
+   "arquivo": "frango-a-passarinho-copacol-congelado-800g.jpg",
+   "produto": "Frango à Passarinho Copacol Congelado 800g",
+   "tamanho": "800 g",
+   "outros_nomes": [
+    "frango a passarinho copacol congelado 800g"
+   ]
+  },
+  {
    "arquivo": "frango-a-passarinho-resfriado-preco-por-quilo.jpg",
    "produto": "Frango a Passarinho Resfriado Preço por quilo",
    "tamanho": "",
@@ -4144,6 +4201,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "frango a passarinho super frango 1kg"
+   ]
+  },
+  {
+   "arquivo": "frango-a-passarinho-swift-congelado-1kg.jpg",
+   "produto": "Frango a Passarinho Swift Congelado 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "frango a passarinho swift congelado 1kg"
    ]
   },
   {
@@ -4249,6 +4314,14 @@
    "tamanho": "",
    "outros_nomes": [
     "frango resfriado"
+   ]
+  },
+  {
+   "arquivo": "frango-seara-sem-miudos-congelado-20kg.jpg",
+   "produto": "Frango Seara sem Miúdos Congelado 20kg",
+   "tamanho": "20000 g",
+   "outros_nomes": [
+    "frango seara sem miudos congelado 20kg"
    ]
   },
   {
@@ -4510,6 +4583,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-grego-nestle-light-3-sabores-540g.jpg",
+   "produto": "Iogurte Grego Nestlé Light 3 Sabores 540g",
+   "tamanho": "540 g",
+   "outros_nomes": [
+    "iogurte grego nestle light 3 sabores 540g"
+   ]
+  },
+  {
    "arquivo": "iogurte-integral-batavo-tradicional-450g.jpg",
    "produto": "Iogurte Integral Batavo Tradicional 450g",
    "tamanho": "450 g",
@@ -4603,6 +4684,14 @@
    "tamanho": "540 g",
    "outros_nomes": [
     "iogurte nestle ninho 540g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-nestle-parcialmente-desnatado-cenoura-laranja-e-mel-copo-170g.jpg",
+   "produto": "Iogurte Nestlé Parcialmente Desnatado Cenoura, Laranja e Mel Copo 170g",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "iogurte nestle parcialmente desnatado cenoura, laranja e mel copo 170g"
    ]
   },
   {
@@ -5045,6 +5134,14 @@
    ]
   },
   {
+   "arquivo": "leite-leitbom-longa-vida-integral-1lt.jpg",
+   "produto": "Leite Leitbom Longa Vida Integral 1Lt",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite leitbom longa vida integral 1lt"
+   ]
+  },
+  {
    "arquivo": "leite-liquido-ninho-integral-zero-lactose-vitaminado-1l.jpg",
    "produto": "Leite Líquido Ninho Integral Zero Lactose Vitaminado 1l",
    "tamanho": "1000 ml",
@@ -5146,7 +5243,8 @@
    "produto": "Leite UHT Tirol Integral Caixa com Tampa 1l",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "leite uht tirol integral caixa com tampa 1l"
+    "leite uht tirol integral caixa com tampa 1l",
+    "leite uht tirol integral caixa 1l"
    ]
   },
   {
@@ -5253,6 +5351,14 @@
    "outros_nomes": [
     "linguica calabresa seara 400g",
     "linguica calabresa seara defumada 400g"
+   ]
+  },
+  {
+   "arquivo": "linguica-de-frango-copacol-congelada-700g.jpg",
+   "produto": "Linguiça de Frango Copacol Congelada 700g",
+   "tamanho": "700 g",
+   "outros_nomes": [
+    "linguica de frango copacol congelada 700g"
    ]
   },
   {
@@ -5381,6 +5487,14 @@
    "tamanho": "700 g",
    "outros_nomes": [
     "linguica toscana perdigao na brasa congelada 700g"
+   ]
+  },
+  {
+   "arquivo": "linguica-toscana-perdigao-nabrasa-700g.jpg",
+   "produto": "Linguiça Toscana Perdigão Nabrasa 700g",
+   "tamanho": "700 g",
+   "outros_nomes": [
+    "linguica toscana perdigao nabrasa 700g"
    ]
   },
   {
@@ -7416,6 +7530,22 @@
    ]
   },
   {
+   "arquivo": "presunto-cozido-aurora-fatiado-180g.jpg",
+   "produto": "Presunto Cozido Aurora Fatiado 180g",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "presunto cozido aurora fatiado 180g"
+   ]
+  },
+  {
+   "arquivo": "presunto-cozido-frimesa-fatiado-500g.jpg",
+   "produto": "Presunto Cozido Frimesa Fatiado 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "presunto cozido frimesa fatiado 500g"
+   ]
+  },
+  {
    "arquivo": "presunto-cozido-magro-oval-seara.jpg",
    "produto": "Presunto Cozido Magro Oval Seara",
    "tamanho": "",
@@ -7508,7 +7638,8 @@
    "produto": "Presunto Haciendas Serrano 100g",
    "tamanho": "100 g",
    "outros_nomes": [
-    "presunto haciendas serrano 100g"
+    "presunto haciendas serrano 100g",
+    "presunto serrano haciendas fatiado 100g"
    ]
   },
   {
@@ -7858,6 +7989,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-ipanema-fatiado-1kg.jpg",
+   "produto": "Queijo Mussarela Ipanema Fatiado 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "queijo mussarela ipanema fatiado 1kg"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-ipanema-fatiado-400g.jpg",
    "produto": "Queijo Mussarela Ipanema Fatiado 400g",
    "tamanho": "400 g",
@@ -7895,6 +8034,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mussarela maxima fatiado"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-piracanjuba-fatiado-500g.jpg",
+   "produto": "Queijo Mussarela Piracanjuba Fatiado 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "queijo mussarela piracanjuba fatiado 500g"
    ]
   },
   {
@@ -8749,7 +8896,8 @@
    "produto": "Sabonete em Barra Nivea Hidratante Aveia Flow Pack 85g",
    "tamanho": "85 g",
    "outros_nomes": [
-    "sabonete em barra nivea hidratante aveia flow pack 85g"
+    "sabonete em barra nivea hidratante aveia flow pack 85g",
+    "sabonete em barra nivea aveia 85g"
    ]
   },
   {
@@ -8782,6 +8930,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete em barra rejuvenescedora amendoas johnsons nutri spaenvoltorio80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-farnese-limao-siciliano-85g.jpg",
+   "produto": "Sabonete Farnese Limão Siciliano 85g",
+   "tamanho": "85 g",
+   "outros_nomes": [
+    "sabonete farnese limao siciliano 85g"
    ]
   },
   {
@@ -8873,11 +9029,35 @@
    ]
   },
   {
+   "arquivo": "sabonete-liquido-lux-lavanda-200ml.jpg",
+   "produto": "Sabonete Líquido Lux Lavanda 200ml",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "sabonete liquido lux lavanda 200ml"
+   ]
+  },
+  {
    "arquivo": "sabonete-liquido-palmolive-naturals-suavidade-delicada-refil-200ml.jpg",
    "produto": "Sabonete Líquido Palmolive Naturals Suavidade Delicada Refil 200ml",
    "tamanho": "200 ml",
    "outros_nomes": [
     "sabonete liquido palmolive naturals suavidade delicada refil 200ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-liquido-vizet-lavanda-1l.jpg",
+   "produto": "Sabonete Líquido Vizet Lavanda 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "sabonete liquido vizet lavanda 1l"
+   ]
+  },
+  {
+   "arquivo": "sabonete-lux-buque-de-jasmim-6x85.jpg",
+   "produto": "Sabonete Lux Buquê de Jasmim 6x85",
+   "tamanho": "",
+   "outros_nomes": [
+    "sabonete lux buque de jasmim 6x85"
    ]
   },
   {
@@ -8910,6 +9090,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete suave maran rosas 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-ype-siene-lavanda-85g.jpg",
+   "produto": "Sabonete Ypê Siene Lavanda 85g",
+   "tamanho": "85 g",
+   "outros_nomes": [
+    "sabonete ype siene lavanda 85g"
    ]
   },
   {
@@ -9151,6 +9339,22 @@
    "tamanho": "167 g",
    "outros_nomes": [
     "salgadinho elma chips batata ruffles cebola e salsa 167g"
+   ]
+  },
+  {
+   "arquivo": "salgadinho-lucky-fofura-presunto-60g.jpg",
+   "produto": "Salgadinho Lucky Fofura Presunto 60g",
+   "tamanho": "60 g",
+   "outros_nomes": [
+    "salgadinho lucky fofura presunto 60g"
+   ]
+  },
+  {
+   "arquivo": "salgadinho-romanato-agora-presunto-35g.jpg",
+   "produto": "Salgadinho Romanato Agora Presunto 35g",
+   "tamanho": "35 g",
+   "outros_nomes": [
+    "salgadinho romanato agora presunto 35g"
    ]
   },
   {
