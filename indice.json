@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-03 09:09",
- "total": 1277,
+ "atualizado": "2026-12-03 13:03",
+ "total": 1280,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -32,6 +32,14 @@
    "tamanho": "",
    "outros_nomes": [
     "acem bovino com osso congelado"
+   ]
+  },
+  {
+   "arquivo": "acem-bovino-friboi-a-vacuo-peso.jpg",
+   "produto": "Acém Bovino Friboi a Vácuo Peso",
+   "tamanho": "",
+   "outros_nomes": [
+    "acem bovino friboi a vacuo peso"
    ]
   },
   {
@@ -2500,6 +2508,14 @@
    ]
   },
   {
+   "arquivo": "cha-verde-yai-jabuticaba-290ml.jpg",
+   "produto": "Chá Verde Yaí Jabuticaba 290ml",
+   "tamanho": "290 ml",
+   "outros_nomes": [
+    "cha verde yai jabuticaba 290ml"
+   ]
+  },
+  {
    "arquivo": "cha-verde-yai-lichia-290ml.jpg",
    "produto": "Chá Verde Yaí Lichia 290ml",
    "tamanho": "290 ml",
@@ -3147,7 +3163,8 @@
    "produto": "Creme Dental Sensodyne Rápido Alívio 180g",
    "tamanho": "180 g",
    "outros_nomes": [
-    "creme dental sensodyne rapido alivio 180g"
+    "creme dental sensodyne rapido alivio 180g",
+    "creme dental sensodyne rapido alivio 2x180g"
    ]
   },
   {
@@ -4112,7 +4129,8 @@
    "produto": "Filé de Peito de Frango Swift Mais Congelado 1kg",
    "tamanho": "1000 g",
    "outros_nomes": [
-    "file de peito de frango swift mais congelado 1kg"
+    "file de peito de frango swift mais congelado 1kg",
+    "file de peito de frango swift congelado 1kg"
    ]
   },
   {
@@ -8298,6 +8316,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "queijo mussarela itambe fatiado 150g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-itambe-fatiado-300g.jpg",
+   "produto": "Queijo Mussarela Itambé Fatiado 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "queijo mussarela itambe fatiado 300g"
    ]
   },
   {
