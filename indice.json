@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-02 13:03",
- "total": 1236,
+ "atualizado": "2026-12-03 05:14",
+ "total": 1261,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -177,6 +177,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "adocante sacarose uniao classicos fit pacote 500g"
+   ]
+  },
+  {
+   "arquivo": "agua-c-gas-indaia-pet-500ml.jpg",
+   "produto": "Ågua C,' Gås Indaiå Pet 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "agua c, gas indaia pet 500ml"
    ]
   },
   {
@@ -905,6 +913,14 @@
    ]
   },
   {
+   "arquivo": "bacon-aurora-fatiado.jpg",
+   "produto": "Bacon Aurora Fatiado (",
+   "tamanho": "",
+   "outros_nomes": [
+    "bacon aurora fatiado"
+   ]
+  },
+  {
    "arquivo": "bala-de-gelatina-dori-boca-12x13g.jpg",
    "produto": "Bala de Gelatina Dori Boca 12x13g",
    "tamanho": "13 g",
@@ -1046,6 +1062,14 @@
    "tamanho": "2000 g",
    "outros_nomes": [
     "batata palito uai congelada 2kg"
+   ]
+  },
+  {
+   "arquivo": "batata-ruffles-original-tubo-100g.jpg",
+   "produto": "Batata Ruffles Original Tubo 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "batata ruffles original tubo 100g"
    ]
   },
   {
@@ -1564,11 +1588,27 @@
    ]
   },
   {
+   "arquivo": "biscoito-recheado-plugados-chocolate-120g.jpg",
+   "produto": "Biscoito Recheado Plugados Chocolate 120g",
+   "tamanho": "120 g",
+   "outros_nomes": [
+    "biscoito recheado plugados chocolate 120g"
+   ]
+  },
+  {
    "arquivo": "biscoito-recheado-plugados-limao-120g.jpg",
    "produto": "Biscoito Recheado Plugados Limão 120g",
    "tamanho": "120 g",
    "outros_nomes": [
     "biscoito recheado plugados limao 120g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-recheado-plugados-morango-120g.jpg",
+   "produto": "Biscoito Recheado Plugados Morango 120g",
+   "tamanho": "120 g",
+   "outros_nomes": [
+    "biscoito recheado plugados morango 120g"
    ]
   },
   {
@@ -1585,6 +1625,14 @@
    "tamanho": "120 g",
    "outros_nomes": [
     "biscoito recheado treloso chocolate 120g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-recheado-treloso-morango-120g.jpg",
+   "produto": "Biscoito Recheado Treloso Morango 120g",
+   "tamanho": "120 g",
+   "outros_nomes": [
+    "biscoito recheado treloso morango 120g"
    ]
   },
   {
@@ -1752,7 +1800,8 @@
    "produto": "Café em Pó 3 Corações Torrado e Moído Extraforte Pacote 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "cafe em po 3 coracoes torrado e moido extraforte pacote 500g"
+    "cafe em po 3 coracoes torrado e moido extraforte pacote 500g",
+    "cafe 3 coracoes tradicional 500g"
    ]
   },
   {
@@ -1864,7 +1913,8 @@
    "produto": "Café Moinho Fino Extra forte 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "cafe moinho fino extra forte 500g"
+    "cafe moinho fino extra forte 500g",
+    "cafe rancheiro extra forte ou cafe moinho fino varios 500g"
    ]
   },
   {
@@ -3821,6 +3871,14 @@
    ]
   },
   {
+   "arquivo": "feijao-carioca-haiti-1kg.jpg",
+   "produto": "Feijão Carioca Haiti 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "feijao carioca haiti 1kg"
+   ]
+  },
+  {
    "arquivo": "feijao-carioca-kicaldo-1kg.jpg",
    "produto": "Feijão Carioca Kicaldo 1Kg",
    "tamanho": "1000 g",
@@ -4430,6 +4488,14 @@
    ]
   },
   {
+   "arquivo": "hidratante-corporal-banho-a-banho-pump.jpg",
+   "produto": "Hidratante Corporal Banho A Banho Pump",
+   "tamanho": "",
+   "outros_nomes": [
+    "hidratante corporal banho a banho pump"
+   ]
+  },
+  {
    "arquivo": "iogurte-batavo-graviola-170g.jpg",
    "produto": "Iogurte Batavo Graviola 170g",
    "tamanho": "170 g",
@@ -4607,6 +4673,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-itambe-morango-170g.jpg",
+   "produto": "Iogurte Itambé Morango 170g",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "iogurte itambe morango 170g"
+   ]
+  },
+  {
    "arquivo": "iogurte-itambe-zero-morango-1-15kg.jpg",
    "produto": "Iogurte Itambé Zero Morango 1,15Kg",
    "tamanho": "1150 g",
@@ -4727,6 +4801,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-parcialmente-desnatado-grego-batavo-zero-lactose-pensezerotrad.jpg",
+   "produto": "Iogurte Parcialmente Desnatado Grego Batavo Zero Lactose PenseZeroTradicional 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "iogurte parcialmente desnatado grego batavo zero lactose pensezerotradicional 100g"
+   ]
+  },
+  {
    "arquivo": "iogurte-parcialmente-desnatado-nestle-morango-1-15kg-tamanho-familia.jpg",
    "produto": "Iogurte Parcialmente Desnatado Nestlé Morango 1,15kg Tamanho Família",
    "tamanho": "1150 g",
@@ -4748,6 +4830,14 @@
    "tamanho": "900 g",
    "outros_nomes": [
     "iogurte serramar batido 900g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-trevo-morango-1-1kg.jpg",
+   "produto": "Iogurte Trevo Morango 1,1Kg",
+   "tamanho": "1100 g",
+   "outros_nomes": [
+    "iogurte trevo morango 1,1kg"
    ]
   },
   {
@@ -5134,6 +5224,14 @@
    ]
   },
   {
+   "arquivo": "leite-leitbom-longa-vida-desnatado-1lt.jpg",
+   "produto": "Leite Leitbom Longa Vida Desnatado 1Lt",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite leitbom longa vida desnatado 1lt"
+   ]
+  },
+  {
    "arquivo": "leite-leitbom-longa-vida-integral-1lt.jpg",
    "produto": "Leite Leitbom Longa Vida Integral 1Lt",
    "tamanho": "1000 ml",
@@ -5302,6 +5400,22 @@
    "outros_nomes": [
     "limpador multiuso triex tradicional 500ml",
     "limpador multiuso triex 500ml"
+   ]
+  },
+  {
+   "arquivo": "limpador-multiuso-uau-lavanda-leve-pague-500ml.jpg",
+   "produto": "Limpador Multiuso Uau Lavanda Leve Pague 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "limpador multiuso uau lavanda leve pague 500ml"
+   ]
+  },
+  {
+   "arquivo": "limpador-perfumado-desire-casaflor-frasco-1l.jpg",
+   "produto": "Limpador Perfumado Desire Casaflor Frasco 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "limpador perfumado desire casaflor frasco 1l"
    ]
   },
   {
@@ -5506,6 +5620,14 @@
    ]
   },
   {
+   "arquivo": "listerine-listerine-cool-mint.jpg",
+   "produto": "Listerine Listerine Cool Mint",
+   "tamanho": "",
+   "outros_nomes": [
+    "listerine listerine cool mint"
+   ]
+  },
+  {
    "arquivo": "lombinho-acem-bovino-friboi-reserva-resfriado.jpg",
    "produto": "Lombinho Acém Bovino Friboi Reserva Resfriado",
    "tamanho": "",
@@ -5592,7 +5714,16 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "macarrao cristal espaguete n 8 semola 500g",
-    "macarrao de semola cristal espaguete n8 500g"
+    "macarrao de semola cristal espaguete n8 500g",
+    "macarrao espaguete n 8 semola cristal 5006"
+   ]
+  },
+  {
+   "arquivo": "macarrao-cristal-penne-semola-500g.jpg",
+   "produto": "Macarrão Cristal Penne Sêmola 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao cristal penne semola 500g"
    ]
   },
   {
@@ -6527,7 +6658,8 @@
    "tamanho": "900 ml",
    "outros_nomes": [
     "oleo de soja vila velha 900ml",
-    "oleo de soja vila velha pet 900ml"
+    "oleo de soja vila velha pet 900ml",
+    "oleo de soja vila velha pet"
    ]
   },
   {
@@ -7019,6 +7151,14 @@
    ]
   },
   {
+   "arquivo": "papel-hig-duetto-f-d-n-30mt-c-12.jpg",
+   "produto": "Papel Hig Duetto F.D.N.30Mt C/12",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel hig duetto f.d.n.30mt c 12"
+   ]
+  },
+  {
    "arquivo": "papel-higienico-bulnez-folha-dupla-30m-12-rolos.jpg",
    "produto": "Papel Higiênico Bulnez Folha Dupla 30m 12 rolos",
    "tamanho": "",
@@ -7057,6 +7197,14 @@
    "outros_nomes": [
     "papel higienico deluxe cotton folha dupla neutro leve 12 pague 11",
     "papel higienico deluxe folha dupla 20m leve 12 pague 11 unid"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-duetto-12und-20m-neutro-folha-tripla.jpg",
+   "produto": "Papel Higienico Duetto 12Und 20M Neutro Folha Tripla",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico duetto 12und 20m neutro folha tripla"
    ]
   },
   {
@@ -7116,6 +7264,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico folha dupla max 30m leve 12 pague 11"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-folha-dupla-perfumado-duetto-30m-pacote-12-unidades-le.jpg",
+   "produto": "Papel Higiênico Folha Dupla Perfumado Duetto 30M Pacote 12 Unidades Leve Mais Pague Menos",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico folha dupla perfumado duetto 30m pacote 12 unidades leve mais pague menos"
    ]
   },
   {
@@ -8281,6 +8437,22 @@
    ]
   },
   {
+   "arquivo": "refrigerante-cruzeiro-guarana-2l.jpg",
+   "produto": "Refrigerante Cruzeiro Guaraná 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante cruzeiro guarana 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-cruzeiro-limonada-2l.jpg",
+   "produto": "Refrigerante Cruzeiro Limonada 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante cruzeiro limonada 2l"
+   ]
+  },
+  {
    "arquivo": "refrigerante-dolly-guarana-zero-2l.jpg",
    "produto": "Refrigerante Dolly Guaraná Zero 2L",
    "tamanho": "2000 ml",
@@ -8302,7 +8474,8 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante fanta pet 2l",
-    "refrigerante fanta guarana pet 2l"
+    "refrigerante fanta guarana pet 2l",
+    "refrigerante rife fanta laranja uva e sprite pet 2l"
    ]
   },
   {
@@ -8732,6 +8905,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-barra-lavanda-johnson-s-daily-care-envoltorio-80g.jpg",
+   "produto": "Sabonete Barra Lavanda Johnson'S Daily Care Envoltório 80G",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete barra lavanda johnson s daily care envoltorio 80g"
+   ]
+  },
+  {
    "arquivo": "sabonete-barra-siene-80g-lavanda.jpg",
    "produto": "Sabonete Barra Siene 80g Lavanda",
    "tamanho": "80 g",
@@ -8849,6 +9030,14 @@
    "tamanho": "80 g",
    "outros_nomes": [
     "sabonete em barra albany perfumes da natureza rosa aveludada 80g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-em-barra-banho-a-banho.jpg",
+   "produto": "Sabonete Em Barra Banho A Banho",
+   "tamanho": "",
+   "outros_nomes": [
+    "sabonete em barra banho a banho"
    ]
   },
   {
@@ -9021,6 +9210,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-liquido-flor-de-ype-refil.jpg",
+   "produto": "Sabonete Liquido Flor De Ypé Refil",
+   "tamanho": "",
+   "outros_nomes": [
+    "sabonete liquido flor de ype refil"
+   ]
+  },
+  {
    "arquivo": "sabonete-liquido-francis-laranja-200ml.jpg",
    "produto": "Sabonete Líquido Francis Laranja 200ml",
    "tamanho": "200 ml",
@@ -9057,7 +9254,8 @@
    "produto": "Sabonete Lux Buquê de Jasmim 6x85",
    "tamanho": "",
    "outros_nomes": [
-    "sabonete lux buque de jasmim 6x85"
+    "sabonete lux buque de jasmim 6x85",
+    "sabonete em barra lux botanicals buque de jasmim 85g"
    ]
   },
   {
@@ -9724,6 +9922,14 @@
    "tamanho": "",
    "outros_nomes": [
     "suco de uva tinto"
+   ]
+  },
+  {
+   "arquivo": "suco-del-valle-100-uva-caixa-1-litro.jpg",
+   "produto": "Suco Del Valle 100% Uva Caixa 1 Litro",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "suco del valle 100 uva caixa 1 litro"
    ]
   },
   {
