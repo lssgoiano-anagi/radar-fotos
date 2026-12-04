@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-04 09:05",
- "total": 1297,
+ "atualizado": "2026-12-04 13:03",
+ "total": 1303,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2668,6 +2668,14 @@
    ]
   },
   {
+   "arquivo": "cloro-gel-vim-aditivado-original-700ml.jpg",
+   "produto": "Cloro Gel Vim Aditivado Original 700ml",
+   "tamanho": "700 ml",
+   "outros_nomes": [
+    "cloro gel vim aditivado original 700ml"
+   ]
+  },
+  {
    "arquivo": "cobertura-de-chocolate-em-gotas-mavalerio-premium-ao-leite-2-1kg.jpg",
    "produto": "Cobertura de Chocolate em Gotas Mavalério Premium Ao Leite 2,1kg",
    "tamanho": "2100 g",
@@ -3729,6 +3737,14 @@
    "tamanho": "45 g",
    "outros_nomes": [
     "esponja de la de aco assolan 10 45g"
+   ]
+  },
+  {
+   "arquivo": "extrato-de-tomate-elefante-caixa-275g.jpg",
+   "produto": "Extrato de Tomate Elefante Caixa 275g",
+   "tamanho": "275 g",
+   "outros_nomes": [
+    "extrato de tomate elefante caixa 275g"
    ]
   },
   {
@@ -7291,7 +7307,8 @@
    "produto": "Pão de Forma Seven Boys Leite 450g",
    "tamanho": "450 g",
    "outros_nomes": [
-    "pao de forma seven boys leite 450g"
+    "pao de forma seven boys leite 450g",
+    "pao de forma seven boys 450g"
    ]
   },
   {
@@ -7343,6 +7360,14 @@
    ]
   },
   {
+   "arquivo": "pao-de-forma-wickbold-do-forno-100-nutricao-500g.jpg",
+   "produto": "Pão de Forma Wickbold do Forno 100% Nutrição 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "pao de forma wickbold do forno 100 nutricao 500g"
+   ]
+  },
+  {
    "arquivo": "pao-de-forma-wickbold-integral-450g.jpg",
    "produto": "Pão de Forma Wickbold Integral 450g",
    "tamanho": "450 g",
@@ -7356,6 +7381,14 @@
    "tamanho": "450 g",
    "outros_nomes": [
     "pao de forma wickbold integral frutas 450g"
+   ]
+  },
+  {
+   "arquivo": "pao-de-forma-wickbold-original-do-forno-450g.jpg",
+   "produto": "Pão de Forma Wickbold Original do Forno 450g",
+   "tamanho": "450 g",
+   "outros_nomes": [
+    "pao de forma wickbold original do forno 450g"
    ]
   },
   {
@@ -8454,7 +8487,8 @@
    "produto": "Queijo Mussarela Máxima Fatiado",
    "tamanho": "",
    "outros_nomes": [
-    "queijo mussarela maxima fatiado"
+    "queijo mussarela maxima fatiado",
+    "queijo mussarela maxima"
    ]
   },
   {
@@ -9413,6 +9447,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-em-barra-rexona-antibacterial-multivitaminas-84g.jpg",
+   "produto": "Sabonete em Barra Rexona Antibacterial Multivitaminas 84g",
+   "tamanho": "84 g",
+   "outros_nomes": [
+    "sabonete em barra rexona antibacterial multivitaminas 84g"
+   ]
+  },
+  {
    "arquivo": "sabonete-farnese-limao-siciliano-85g.jpg",
    "produto": "Sabonete Farnese Limão Siciliano 85g",
    "tamanho": "85 g",
@@ -10052,6 +10094,14 @@
    "tamanho": "350 ml",
    "outros_nomes": [
     "shampoo dove cachos esculturais 350ml"
+   ]
+  },
+  {
+   "arquivo": "shampoo-dove-nutricao-tri-oleos-370ml.jpg",
+   "produto": "Shampoo Dove Nutrição + Tri-Óleos 370ml",
+   "tamanho": "370 ml",
+   "outros_nomes": [
+    "shampoo dove nutricao tri oleos 370ml"
    ]
   },
   {
