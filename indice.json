@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-03 13:03",
- "total": 1280,
+ "atualizado": "2026-12-04 05:09",
+ "total": 1297,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -305,6 +305,14 @@
    "tamanho": "510 ml",
    "outros_nomes": [
     "agua mineral prata sem gas 510ml"
+   ]
+  },
+  {
+   "arquivo": "agua-mineral-sferrie-sem-gas-1-5l.jpg",
+   "produto": "Água Mineral Sferriê Sem Gás 1,5L",
+   "tamanho": "1500 ml",
+   "outros_nomes": [
+    "agua mineral sferrie sem gas 1,5l"
    ]
   },
   {
@@ -1081,6 +1089,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "batata ruffles original tubo 100g"
+   ]
+  },
+  {
+   "arquivo": "bebida-a-base-de-soja-sem-adicao-de-acucar-ades-caixa-1l.jpg",
+   "produto": "Bebida à Base de Soja sem Adição de Açúcar Ades Caixa 1l",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "bebida a base de soja sem adicao de acucar ades caixa 1l"
    ]
   },
   {
@@ -1971,6 +1987,14 @@
    ]
   },
   {
+   "arquivo": "cafe-soluvel-3-coracoes-liofilizado-100g.jpg",
+   "produto": "Café Solúvel 3 Corações Liofilizado 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "cafe soluvel 3 coracoes liofilizado 100g"
+   ]
+  },
+  {
    "arquivo": "caixa-de-bombom-amor-carioca-200g.jpg",
    "produto": "Caixa De Bombom Amor Carioca 200G",
    "tamanho": "200 g",
@@ -2289,6 +2313,14 @@
    ]
   },
   {
+   "arquivo": "cerveja-blue-moon-belgian-whit-ale-lata-350ml.jpg",
+   "produto": "Cerveja Blue Moon Belgian Whit Ale Lata 350ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja blue moon belgian whit ale lata 350ml"
+   ]
+  },
+  {
    "arquivo": "cerveja-blue-moon-sleek-350ml.jpg",
    "produto": "Cerveja Blue Moon Sleek 350ml",
    "tamanho": "350 ml",
@@ -2393,6 +2425,22 @@
    "tamanho": "350 ml",
    "outros_nomes": [
     "cerveja imigracao zero carbo 350ml"
+   ]
+  },
+  {
+   "arquivo": "cerveja-imperio-pilsen-350ml.jpg",
+   "produto": "Cerveja Império Pilsen 350Ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja imperio pilsen 350ml"
+   ]
+  },
+  {
+   "arquivo": "cerveja-imperio-ultra-puro-malte-lata-269ml.jpg",
+   "produto": "Cerveja Império Ultra Puro Malte Lata 269Ml",
+   "tamanho": "269 ml",
+   "outros_nomes": [
+    "cerveja imperio ultra puro malte lata 269ml"
    ]
   },
   {
@@ -2952,6 +3000,14 @@
    ]
   },
   {
+   "arquivo": "creme-dental-closeip-triple-hortela-70g.jpg",
+   "produto": "Creme Dental Closeip Triple Hortelã 70g",
+   "tamanho": "70 g",
+   "outros_nomes": [
+    "creme dental closeip triple hortela 70g"
+   ]
+  },
+  {
    "arquivo": "creme-dental-closeup-triple-menta-70g.jpg",
    "produto": "Creme Dental Closeup Triple Menta 70g",
    "tamanho": "70 g",
@@ -2993,6 +3049,22 @@
    ]
   },
   {
+   "arquivo": "creme-dental-colgate-natural-extracts-carvao-ativado-e-menta-90g.jpg",
+   "produto": "Creme Dental Colgate Natural Extracts Carvão Ativado e Menta 90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "creme dental colgate natural extracts carvao ativado e menta 90g"
+   ]
+  },
+  {
+   "arquivo": "creme-dental-colgate-natural-extracts-detox-90g.jpg",
+   "produto": "Creme Dental Colgate Natural Extracts Detox 90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "creme dental colgate natural extracts detox 90g"
+   ]
+  },
+  {
    "arquivo": "creme-dental-colgate-original-mint-2x90g.jpg",
    "produto": "Creme Dental Colgate Original Mint 2x90g",
    "tamanho": "90 g",
@@ -3000,6 +3072,14 @@
     "creme dental colgate original mint 2x90g",
     "creme dental colgate total original mint 4x90g",
     "creme dental colgate total prevencao ativa original mint 90g"
+   ]
+  },
+  {
+   "arquivo": "creme-dental-colgate-total-12-anti-tartaro-180g.jpg",
+   "produto": "Creme Dental Colgate Total 12 Anti Tártaro 180g",
+   "tamanho": "180 g",
+   "outros_nomes": [
+    "creme dental colgate total 12 anti tartaro 180g"
    ]
   },
   {
@@ -3205,6 +3285,14 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "creme dental sorriso dentes brancos 90g"
+   ]
+  },
+  {
+   "arquivo": "creme-dental-sorriso-tripla-limpeza-completa-70g.jpg",
+   "produto": "Creme Dental Sorriso Tripla Limpeza Completa 70g",
+   "tamanho": "70 g",
+   "outros_nomes": [
+    "creme dental sorriso tripla limpeza completa 70g"
    ]
   },
   {
@@ -3631,7 +3719,8 @@
    "produto": "Esponja de Aço Assolan",
    "tamanho": "",
    "outros_nomes": [
-    "esponja de aco assolan"
+    "esponja de aco assolan",
+    "esponja assolan aco c 08 45g 10"
    ]
   },
   {
@@ -4659,6 +4748,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-desnatado-batavo-pense-zero-sem-acucar-zero-lactose-pedacos-de.jpg",
+   "produto": "Iogurte Desnatado Batavo Pense Zero sem Açúcar Zero Lactose Pedaços de Morango Copo 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "iogurte desnatado batavo pense zero sem acucar zero lactose pedacos de morango copo 100g"
+   ]
+  },
+  {
    "arquivo": "iogurte-desnatado-danone-zero-lactose-sem-acucar-batido-garrafa-1-2kg.jpg",
    "produto": "Iogurte Desnatado Danone Zero Lactose sem Açúcar Batido Garrafa 1,2kg Embalagem Econômica",
    "tamanho": "1200 g",
@@ -5040,7 +5137,8 @@
    "produto": "Kit Dabelle Shampoo 250ml + Condicionador 175ml",
    "tamanho": "250 ml",
    "outros_nomes": [
-    "kit dabelle shampoo 250ml condicionador 175ml"
+    "kit dabelle shampoo 250ml condicionador 175ml",
+    "kit shampoo 250ml condicionador 175ml dabelle hair abacate nutritivo"
    ]
   },
   {
@@ -5114,6 +5212,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "lasanha sadia congelada 600g"
+   ]
+  },
+  {
+   "arquivo": "lava-loucas-limpissima-neutro-500-ml.jpg",
+   "produto": "Lava Loucas Limpissima Neutro 500 Ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "lava loucas limpissima neutro 500 ml"
    ]
   },
   {
@@ -6581,7 +6687,8 @@
    "produto": "Molho de Tomate Pomarola Tradicional Sachê 300g",
    "tamanho": "300 g",
    "outros_nomes": [
-    "molho de tomate pomarola tradicional sache 300g"
+    "molho de tomate pomarola tradicional sache 300g",
+    "molho de tomate pomarola sabores manjericao sache 300g"
    ]
   },
   {
@@ -6849,6 +6956,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos branco cuisine co grande com 20 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-brancos-cartela-com-30.jpg",
+   "produto": "Ovos Brancos (Cartela Com 30)",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos brancos cartela com 30"
    ]
   },
   {
@@ -8503,7 +8618,8 @@
     "refrigerante coca cola original pet 2 litros",
     "refrigerante coca cola 2l",
     "refrigerante coca cola pet 2l",
-    "refrigerante coca cola tradicional pet 2l"
+    "refrigerante coca cola tradicional pet 2l",
+    "refrigerante coca cola original 2l"
    ]
   },
   {
@@ -8608,6 +8724,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante cruzeiro limonada 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-cruzeiro-tubaina-2l.jpg",
+   "produto": "Refrigerante Cruzeiro Tubaína 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante cruzeiro tubaina 2l"
    ]
   },
   {
@@ -9155,7 +9279,8 @@
    "produto": "Sabonete em Barra Albany Antibac Homem Controle de Odor Sport 80g",
    "tamanho": "80 g",
    "outros_nomes": [
-    "sabonete em barra albany antibac homem controle de odor sport 80g"
+    "sabonete em barra albany antibac homem controle de odor sport 80g",
+    "sabonete em barra albany antibac homem 4 em 1 80g"
    ]
   },
   {
@@ -9882,6 +10007,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-anticaspa-head-shoulders-anti-coceira-frasco-400ml.jpg",
+   "produto": "Shampoo Anticaspa Head & Shoulders Anti Coceira Frasco 400ml",
+   "tamanho": "400 ml",
+   "outros_nomes": [
+    "shampoo anticaspa head shoulders anti coceira frasco 400ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-clear-anti-caspa-max-power-350ml.jpg",
    "produto": "Shampoo Clear Anti Caspa Max Power 350ml",
    "tamanho": "350 ml",
@@ -9974,7 +10107,8 @@
    "produto": "Shampoo Seda Luminous UV 300ml",
    "tamanho": "300 ml",
    "outros_nomes": [
-    "shampoo seda luminous uv 300ml"
+    "shampoo seda luminous uv 300ml",
+    "shampoo 300ml condicionador 190ml seda luminous uv"
    ]
   },
   {
@@ -10273,6 +10407,14 @@
    "tamanho": "",
    "outros_nomes": [
     "toalha de papel mili 360folhas"
+   ]
+  },
+  {
+   "arquivo": "tomate-grape-bdj-250g.jpg",
+   "produto": "Tomate Grape Bdj 250G",
+   "tamanho": "250 g",
+   "outros_nomes": [
+    "tomate grape bdj 250g"
    ]
   },
   {
