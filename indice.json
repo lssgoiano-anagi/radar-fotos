@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-04 13:03",
- "total": 1303,
+ "atualizado": "2026-12-05 05:10",
+ "total": 1312,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -671,7 +671,8 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz barao tradicional tipo 1 5kg",
-    "arroz barao tipo1 5kg"
+    "arroz barao tipo1 5kg",
+    "arroz barao tipo 1 5kg"
    ]
   },
   {
@@ -1625,6 +1626,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-recheado-piraque-supreme-chocolate-com-creme-de-avela-80g80g.jpg",
+   "produto": "Biscoito Recheado Piraquê Supreme Chocolate com Creme de Avelã 80g80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "biscoito recheado piraque supreme chocolate com creme de avela 80g80g"
+   ]
+  },
+  {
    "arquivo": "biscoito-recheado-plugados-chocolate-120g.jpg",
    "produto": "Biscoito Recheado Plugados Chocolate 120g",
    "tamanho": "120 g",
@@ -2169,6 +2178,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "carne moida de frango swift congelada 500g"
+   ]
+  },
+  {
+   "arquivo": "carne-moida-de-patinho-bovino-do-chef-resfriada-500g.jpg",
+   "produto": "Carne Moída de Patinho Bovino do Chef Resfriada 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "carne moida de patinho bovino do chef resfriada 500g"
    ]
   },
   {
@@ -4836,6 +4853,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-frutap-salada-de-frutas-1-15kg.jpg",
+   "produto": "Iogurte Frutap Salada de Frutas 1,15kg",
+   "tamanho": "1150 g",
+   "outros_nomes": [
+    "iogurte frutap salada de frutas 1,15kg"
+   ]
+  },
+  {
    "arquivo": "iogurte-grego-nestle-light-3-sabores-540g.jpg",
    "produto": "Iogurte Grego Nestlé Light 3 Sabores 540g",
    "tamanho": "540 g",
@@ -5294,6 +5319,14 @@
    "outros_nomes": [
     "lava roupas em po tixan ype gratis 10 2,2kg",
     "lava roupas em po tixan ype caixa 2,2kg"
+   ]
+  },
+  {
+   "arquivo": "lava-roupas-em-po-tixan-ype-primavera-2-2kg-embalagem-economica.jpg",
+   "produto": "Lava-Roupas em Pó Tixan Ypê Primavera 2,2Kg Embalagem Econômica",
+   "tamanho": "2200 g",
+   "outros_nomes": [
+    "lava roupas em po tixan ype primavera 2,2kg embalagem economica"
    ]
   },
   {
@@ -5830,6 +5863,14 @@
    "tamanho": "400 g",
    "outros_nomes": [
     "linguica tipo calabresa perdigao 400g"
+   ]
+  },
+  {
+   "arquivo": "linguica-tipo-calabresa-sadia-400g.jpg",
+   "produto": "Linguiça tipo Calabresa Sadia 400g",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "linguica tipo calabresa sadia 400g"
    ]
   },
   {
@@ -7196,6 +7237,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "pao de alho baguete zinho tradicional 300g"
+   ]
+  },
+  {
+   "arquivo": "pao-de-forma-bauducco-graos-classicos-390g.jpg",
+   "produto": "Pão de Forma Bauducco Grãos Clássicos 390g",
+   "tamanho": "390 g",
+   "outros_nomes": [
+    "pao de forma bauducco graos classicos 390g"
    ]
   },
   {
@@ -8689,6 +8738,14 @@
    ]
   },
   {
+   "arquivo": "refrigerante-coca-cola-sem-acucar-lata-350ml.jpg",
+   "produto": "Refrigerante Coca-Cola sem Açúcar Lata 350ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "refrigerante coca cola sem acucar lata 350ml"
+   ]
+  },
+  {
    "arquivo": "refrigerante-coca-cola-sem-acucar-mini-lata-220ml.jpg",
    "produto": "Refrigerante Coca-Cola sem Açúcar Mini Lata 220ml",
    "tamanho": "220 ml",
@@ -8824,6 +8881,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante guarana kuat 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-mineiro-guarana-zero-acucar-2l.jpg",
+   "produto": "Refrigerante Mineiro Guaraná Zero Açúcar 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante mineiro guarana zero acucar 2l"
    ]
   },
   {
@@ -10038,6 +10103,14 @@
    "tamanho": "300 ml",
    "outros_nomes": [
     "shampoo 300ml condicionador 190ml seda liso perfeito"
+   ]
+  },
+  {
+   "arquivo": "shampoo-300ml-condicionador-190ml-seda-toque-de-seda.jpg",
+   "produto": "Shampoo 300ml + Condicionador 190ml Seda Toque de Seda",
+   "tamanho": "300 ml",
+   "outros_nomes": [
+    "shampoo 300ml condicionador 190ml seda toque de seda"
    ]
   },
   {
