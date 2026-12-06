@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-06 05:03",
- "total": 1318,
+ "atualizado": "2026-12-06 09:02",
+ "total": 1324,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -112,6 +112,14 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "acucar cristal itaja 5kg"
+   ]
+  },
+  {
+   "arquivo": "acucar-cristal-mais-acucar-5kg.jpg",
+   "produto": "Açúcar Cristal Mais Açúcar 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "acucar cristal mais acucar 5kg"
    ]
   },
   {
@@ -1834,6 +1842,14 @@
    ]
   },
   {
+   "arquivo": "cafe-3-poderes-extra-forte-500g.jpg",
+   "produto": "Café 3 Poderes Extra forte 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "cafe 3 poderes extra forte 500g"
+   ]
+  },
+  {
    "arquivo": "cafe-3-poderes-extraforte-500g.jpg",
    "produto": "Café 3 Poderes Extraforte 500G",
    "tamanho": "500 g",
@@ -2025,6 +2041,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "cafe pilao cafeteria italiano 500g"
+   ]
+  },
+  {
+   "arquivo": "cafe-rancheiro-500g-tradicional-ou-extra-forte.jpg",
+   "produto": "Café Rancheiro 500g Tradicional ou extra forte",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "cafe rancheiro 500g tradicional ou extra forte"
    ]
   },
   {
@@ -3789,6 +3813,14 @@
    ]
   },
   {
+   "arquivo": "extrato-de-tomate-dez-300g.jpg",
+   "produto": "Extrato de Tomate Dez 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "extrato de tomate dez 300g"
+   ]
+  },
+  {
    "arquivo": "extrato-de-tomate-elefante-caixa-275g.jpg",
    "produto": "Extrato de Tomate Elefante Caixa 275g",
    "tamanho": "275 g",
@@ -4374,6 +4406,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "filezinho de peito de frango seara congelado 1kg"
+   ]
+  },
+  {
+   "arquivo": "filezinho-sassami-super-frango-congelado.jpg",
+   "produto": "Filezinho Sassami Super Frango Congelado",
+   "tamanho": "",
+   "outros_nomes": [
+    "filezinho sassami super frango congelado"
    ]
   },
   {
@@ -8635,6 +8675,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "queijo mussarela president fatiado 500g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-president-stick-150g.jpg",
+   "produto": "Queijo Mussarela Président Stick 150g",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mussarela president stick 150g"
    ]
   },
   {
