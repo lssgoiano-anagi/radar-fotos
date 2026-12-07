@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-06 13:03",
- "total": 1325,
+ "atualizado": "2026-12-07 05:08",
+ "total": 1329,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2056,7 +2056,8 @@
    "produto": "Café Solúvel 3 Corações Liofilizado 100g",
    "tamanho": "100 g",
    "outros_nomes": [
-    "cafe soluvel 3 coracoes liofilizado 100g"
+    "cafe soluvel 3 coracoes liofilizado 100g",
+    "cafe soluvel 3 coracoes tradicional 100g"
    ]
   },
   {
@@ -3764,6 +3765,14 @@
    ]
   },
   {
+   "arquivo": "ervilha-camil-500g.jpg",
+   "produto": "Ervilha Camil 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "ervilha camil 500g"
+   ]
+  },
+  {
    "arquivo": "escondidinho-carne-moida-e-pure-de-batata-sadia-congelado-600g.jpg",
    "produto": "Escondidinho Carne Moída e Purê de Batata Sadia Congelado 600g",
    "tamanho": "600 g",
@@ -3908,6 +3917,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "farinha de mandioca ppa torrada 500g"
+   ]
+  },
+  {
+   "arquivo": "farinha-de-mandioca-trindade-torrada-500g.jpg",
+   "produto": "Farinha De Mandioca Trindade Torrada 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "farinha de mandioca trindade torrada 500g"
    ]
   },
   {
@@ -5474,7 +5491,8 @@
    "produto": "Lava Roupas Tixan Ypê 1,6kg",
    "tamanho": "1600 g",
    "outros_nomes": [
-    "lava roupas tixan ype 1,6kg"
+    "lava roupas tixan ype 1,6kg",
+    "lava roupas em po concentrado tixan ype primavera caixa 1,6kg gratis 10"
    ]
   },
   {
@@ -6958,6 +6976,14 @@
    ]
   },
   {
+   "arquivo": "nectar-la-fruit-maracuja-1l.jpg",
+   "produto": "Néctar La Fruit Maracujá 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "nectar la fruit maracuja 1l"
+   ]
+  },
+  {
    "arquivo": "oleo-composto-faisao-200ml.jpg",
    "produto": "Óleo Composto Faisão 200ml",
    "tamanho": "200 ml",
@@ -8070,6 +8096,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "polpa de fruta triang tamarindo 100g"
+   ]
+  },
+  {
+   "arquivo": "polpa-de-tomate-cica-pomodoro-treta-pak-520g.jpg",
+   "produto": "Polpa de Tomate Cica Pomodoro Treta Pak 520g",
+   "tamanho": "520 g",
+   "outros_nomes": [
+    "polpa de tomate cica pomodoro treta pak 520g"
    ]
   },
   {
