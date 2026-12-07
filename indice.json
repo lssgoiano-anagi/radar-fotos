@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-07 09:05",
- "total": 1329,
+ "atualizado": "2026-12-07 13:03",
+ "total": 1335,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1573,7 +1573,8 @@
    "produto": "Biscoito Recheado Negresco Chocolate 90g",
    "tamanho": "90 g",
    "outros_nomes": [
-    "biscoito recheado negresco chocolate 90g"
+    "biscoito recheado negresco chocolate 90g",
+    "biscoito recheado negresco chocolate recheio baunilha pacote 90g"
    ]
   },
   {
@@ -1703,6 +1704,22 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "biscoito recheado rancheiro 90g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-recheado-trakinas-chocolate-pacote-126g.jpg",
+   "produto": "Biscoito Recheado Trakinas Chocolate Pacote 126g",
+   "tamanho": "126 g",
+   "outros_nomes": [
+    "biscoito recheado trakinas chocolate pacote 126g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-recheado-trakinas-morango-pacote-126g.jpg",
+   "produto": "Biscoito Recheado Trakinas Morango Pacote 126g",
+   "tamanho": "126 g",
+   "outros_nomes": [
+    "biscoito recheado trakinas morango pacote 126g"
    ]
   },
   {
@@ -7123,6 +7140,14 @@
    ]
   },
   {
+   "arquivo": "ovos-branco-da-familia-grande-com-20-unidades.jpg",
+   "produto": "Ovos Branco Da Família Grande com 20 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos branco da familia grande com 20 unidades"
+   ]
+  },
+  {
    "arquivo": "ovos-brancos-cartela-com-30.jpg",
    "produto": "Ovos Brancos (Cartela Com 30)",
    "tamanho": "",
@@ -7248,6 +7273,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos vermelhos grandes mantiqueira happy eggs com 30 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-vermelhos-sunny-eggs-com-20-unidades.jpg",
+   "produto": "Ovos Vermelhos Sunny Eggs com 20 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos vermelhos sunny eggs com 20 unidades"
    ]
   },
   {
@@ -9313,6 +9346,14 @@
    ]
   },
   {
+   "arquivo": "sabao-em-po-tixan-ype-maciez-sache-4kg.jpg",
+   "produto": "Sabão em Pó Tixan Ypê Maciez Sachê 4Kg",
+   "tamanho": "4000 g",
+   "outros_nomes": [
+    "sabao em po tixan ype maciez sache 4kg"
+   ]
+  },
+  {
    "arquivo": "sabao-em-po-tixan-ype-primavera-1-6kg.jpg",
    "produto": "Sabão em Pó Tixan Ypê Primavera 1,6kg",
    "tamanho": "1600 g",
@@ -9366,6 +9407,14 @@
    "tamanho": "4000 g",
    "outros_nomes": [
     "sabao em po tixan ype sensitive sache 4kg"
+   ]
+  },
+  {
+   "arquivo": "sabao-liquido-tixan-ype-primavera-3-litros-gratis-10-de-desconto.jpg",
+   "produto": "Sabão Líquido Tixan Ypê Primavera 3 Litros Grátis 10% de Desconto",
+   "tamanho": "3000 ml",
+   "outros_nomes": [
+    "sabao liquido tixan ype primavera 3 litros gratis 10 de desconto"
    ]
   },
   {
