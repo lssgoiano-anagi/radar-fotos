@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-07 13:03",
- "total": 1335,
+ "atualizado": "2026-12-08 05:19",
+ "total": 1386,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -356,6 +356,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-ki-joia-1l.jpg",
+   "produto": "Água Sanitária Ki-Jóia 1l",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "agua sanitaria ki joia 1l"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-ki-joia-2l.jpg",
    "produto": "Água Sanitária Ki-Jóia 2l",
    "tamanho": "2000 ml",
@@ -645,7 +653,36 @@
    "tamanho": "",
    "outros_nomes": [
     "aparelho de barbear bic comfort 3 leve 4 pague 3",
-    "aparelho de barbear bic comfort 3 hybrid"
+    "aparelho de barbear bic comfort 3 hybrid",
+    "aparelho de barbear bic comfort 2und",
+    "aparelho de barbear bic comfort3 2und",
+    "aparelho de barbear bic comfort 3 leve 4 3"
+   ]
+  },
+  {
+   "arquivo": "aparelho-de-barbear-bic-flex3-3.jpg",
+   "produto": "Aparelho De Barbear Bic Flex3 3)",
+   "tamanho": "",
+   "outros_nomes": [
+    "aparelho de barbear bic flex3 3",
+    "aparelho de barbear bic flex 5x1",
+    "aparelho de barbear bic flex 3 hybrid"
+   ]
+  },
+  {
+   "arquivo": "aparelho-de-bic-flex-3-azul.jpg",
+   "produto": "Aparelho De Bic Flex 3 Azul",
+   "tamanho": "",
+   "outros_nomes": [
+    "aparelho de bic flex 3 azul"
+   ]
+  },
+  {
+   "arquivo": "aparelho-de-depilar-bic-soleil-escape-rosa.jpg",
+   "produto": "Aparelho De Depilar Bic Soleil Escape Rosa",
+   "tamanho": "",
+   "outros_nomes": [
+    "aparelho de depilar bic soleil escape rosa"
    ]
   },
   {
@@ -716,6 +753,14 @@
     "arroz california 5kg",
     "arroz california tipo1 5kg",
     "arroz california tradicional tipo 1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-camil-parboilizado-tipo-1-1kg.jpg",
+   "produto": "Arroz Camil Parboilizado Tipo 1 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "arroz camil parboilizado tipo 1 1kg"
    ]
   },
   {
@@ -1771,6 +1816,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-rosquinha-vegano-chocolate-recheio-baunilha-rancheiro-pacote.jpg",
+   "produto": "Biscoito Rosquinha Vegano Chocolate Recheio Baunilha Rancheiro Pacote 90G",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito rosquinha vegano chocolate recheio baunilha rancheiro pacote 90g"
+   ]
+  },
+  {
    "arquivo": "biscoito-wafer-vegano-baunilha-rancheiro-pacote-78g.jpg",
    "produto": "Biscoito Wafer Vegano Baunilha Rancheiro Pacote 78G",
    "tamanho": "78 g",
@@ -1848,6 +1901,22 @@
    "tamanho": "1600 g",
    "outros_nomes": [
     "brilhante sabao em po perfume e cuidado extraordinario 1,6kg"
+   ]
+  },
+  {
+   "arquivo": "brocolis-ninja-unidade.jpg",
+   "produto": "Brócolis Ninja (Unidade)",
+   "tamanho": "",
+   "outros_nomes": [
+    "brocolis ninja unidade"
+   ]
+  },
+  {
+   "arquivo": "bucha-vegetal-marco-boni.jpg",
+   "produto": "Bucha Vegetal Marco Boni",
+   "tamanho": "",
+   "outros_nomes": [
+    "bucha vegetal marco boni"
    ]
   },
   {
@@ -1976,7 +2045,8 @@
    "produto": "Café em Pó Pilão Torrado e Moído 252 Graus 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "cafe em po pilao torrado e moido 252 graus 500g"
+    "cafe em po pilao torrado e moido 252 graus 500g",
+    "cafe pilao torrado e moido 500g"
    ]
   },
   {
@@ -2919,11 +2989,35 @@
    ]
   },
   {
+   "arquivo": "condicionador-dove-uv-repair-bisnaga-250ml.jpg",
+   "produto": "Condicionador Dove Uv Repair Bisnaga 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "condicionador dove uv repair bisnaga 250ml"
+   ]
+  },
+  {
+   "arquivo": "condicionador-elseve-400ml.jpg",
+   "produto": "Condicionador Elseve 400ML",
+   "tamanho": "400 ml",
+   "outros_nomes": [
+    "condicionador elseve 400ml"
+   ]
+  },
+  {
    "arquivo": "condicionador-monange-325ml.jpg",
    "produto": "Condicionador Monange 325ML",
    "tamanho": "325 ml",
    "outros_nomes": [
     "condicionador monange 325ml"
+   ]
+  },
+  {
+   "arquivo": "condicionador-seda-250ml.jpg",
+   "produto": "Condicionador Seda 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "condicionador seda 250ml"
    ]
   },
   {
@@ -3033,11 +3127,20 @@
    ]
   },
   {
+   "arquivo": "creme-de-barbear-bozzano.jpg",
+   "produto": "Creme De Barbear Bozzano",
+   "tamanho": "",
+   "outros_nomes": [
+    "creme de barbear bozzano"
+   ]
+  },
+  {
    "arquivo": "creme-de-barbear-nivea-men-2-em-1-65g.jpg",
    "produto": "Creme de Barbear Nivea Men 2 em 1 65G",
    "tamanho": "65 g",
    "outros_nomes": [
-    "creme de barbear nivea men 2 em 1 65g"
+    "creme de barbear nivea men 2 em 1 65g",
+    "creme de barbear nivea men r"
    ]
   },
   {
@@ -3312,12 +3415,30 @@
    ]
   },
   {
+   "arquivo": "creme-dental-rapido-50g.jpg",
+   "produto": "Creme Dental Råpido 50G",
+   "tamanho": "50 g",
+   "outros_nomes": [
+    "creme dental rapido 50g"
+   ]
+  },
+  {
+   "arquivo": "creme-dental-sensodyne-branqueador-50g.jpg",
+   "produto": "Creme Dental Sensodyne Branqueador 50G",
+   "tamanho": "50 g",
+   "outros_nomes": [
+    "creme dental sensodyne branqueador 50g"
+   ]
+  },
+  {
    "arquivo": "creme-dental-sensodyne-branqueador-extra-fresh-90g.jpg",
    "produto": "Creme Dental Sensodyne Branqueador Extra Fresh 90g",
    "tamanho": "90 g",
    "outros_nomes": [
     "creme dental sensodyne branqueador extra fresh 90g",
-    "creme dental sensodyne branqueador 90g"
+    "creme dental sensodyne branqueador 90g",
+    "creme dental sensodyne 90g",
+    "creme dental sensodyne 506"
    ]
   },
   {
@@ -3343,7 +3464,8 @@
    "tamanho": "180 g",
    "outros_nomes": [
     "creme dental sensodyne rapido alivio 180g",
-    "creme dental sensodyne rapido alivio 2x180g"
+    "creme dental sensodyne rapido alivio 2x180g",
+    "creme rapido alivio 906"
    ]
   },
   {
@@ -3351,7 +3473,8 @@
    "produto": "Creme Dental Sensodyne Repair Whitening 100g",
    "tamanho": "100 g",
    "outros_nomes": [
-    "creme dental sensodyne repair whitening 100g"
+    "creme dental sensodyne repair whitening 100g",
+    "creme dental sensodyne 100g"
    ]
   },
   {
@@ -3392,6 +3515,38 @@
    "tamanho": "70 g",
    "outros_nomes": [
     "creme dental sorriso tripla limpeza completa 70g"
+   ]
+  },
+  {
+   "arquivo": "creme-leave-in-tresemme-200ml.jpg",
+   "produto": "Creme Leave-In Tresemmé 200ML",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "creme leave in tresemme 200ml"
+   ]
+  },
+  {
+   "arquivo": "creme-para-pentear-elseve-250ml.jpg",
+   "produto": "Creme Para Pentear Elseve 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "creme para pentear elseve 250ml"
+   ]
+  },
+  {
+   "arquivo": "creme-para-pentear-niely-gold-250ml.jpg",
+   "produto": "Creme Para Pentear Niely Gold 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "creme para pentear niely gold 250ml"
+   ]
+  },
+  {
+   "arquivo": "creme-para-seda-300ml.jpg",
+   "produto": "Creme Para Seda 300ML",
+   "tamanho": "300 ml",
+   "outros_nomes": [
+    "creme para seda 300ml"
    ]
   },
   {
@@ -3532,12 +3687,53 @@
    ]
   },
   {
+   "arquivo": "desodorante-aerossol-bozzano-150ml.jpg",
+   "produto": "Desodorante Aerossol Bozzano 150ML",
+   "tamanho": "150 ml",
+   "outros_nomes": [
+    "desodorante aerossol bozzano 150ml",
+    "desodorante aerossol 11 clinical bozzano 150ml"
+   ]
+  },
+  {
+   "arquivo": "desodorante-aerossol-monange-150ml.jpg",
+   "produto": "Desodorante Aerossol Monange 150ML",
+   "tamanho": "150 ml",
+   "outros_nomes": [
+    "desodorante aerossol monange 150ml"
+   ]
+  },
+  {
+   "arquivo": "desodorante-aerossol-rexona-250ml.jpg",
+   "produto": "Desodorante Aerossol Rexona 250ML",
+   "tamanho": "250 ml",
+   "outros_nomes": [
+    "desodorante aerossol rexona 250ml"
+   ]
+  },
+  {
    "arquivo": "desodorante-giovanna-baby-body-splash-260ml.jpg",
    "produto": "Desodorante Giovanna Baby Body Splash 260ML",
    "tamanho": "260 ml",
    "outros_nomes": [
     "desodorante giovanna baby body splash 260ml",
     "desodorante giovanna baby body splash"
+   ]
+  },
+  {
+   "arquivo": "desodorante-nivea-clinical-derma-protect.jpg",
+   "produto": "Desodorante Nivea Clinical Derma Protect",
+   "tamanho": "",
+   "outros_nomes": [
+    "desodorante nivea clinical derma protect"
+   ]
+  },
+  {
+   "arquivo": "desodorante-roll-on-dove-50ml.jpg",
+   "produto": "Desodorante Roll-On Dove 50ML",
+   "tamanho": "50 ml",
+   "outros_nomes": [
+    "desodorante roll on dove 50ml"
    ]
   },
   {
@@ -3782,6 +3978,24 @@
    ]
   },
   {
+   "arquivo": "enxaguante-bucal-listerine-il.jpg",
+   "produto": "Enxaguante Bucal Listerine (Il)",
+   "tamanho": "",
+   "outros_nomes": [
+    "enxaguante bucal listerine il",
+    "enxaguante bucal listerine 500ml",
+    "enxaguante bucal listerine cuidadototal 250ml"
+   ]
+  },
+  {
+   "arquivo": "enxaguante-bucal-listerine-zero-menta.jpg",
+   "produto": "Enxaguante Bucal Listerine Zero Menta",
+   "tamanho": "",
+   "outros_nomes": [
+    "enxaguante bucal listerine zero menta"
+   ]
+  },
+  {
    "arquivo": "ervilha-camil-500g.jpg",
    "produto": "Ervilha Camil 500g",
    "tamanho": "500 g",
@@ -3814,6 +4028,40 @@
    ]
   },
   {
+   "arquivo": "escova-dental-johnson-tek-dura.jpg",
+   "produto": "Escova Dental Johnson Tek Dura",
+   "tamanho": "",
+   "outros_nomes": [
+    "escova dental johnson tek dura"
+   ]
+  },
+  {
+   "arquivo": "escova-dental-sensodyne-gentle.jpg",
+   "produto": "Escova Dental Sensodyne Gentle",
+   "tamanho": "",
+   "outros_nomes": [
+    "escova dental sensodyne gentle"
+   ]
+  },
+  {
+   "arquivo": "escova-dental-sensodyne-multiprotecao.jpg",
+   "produto": "Escova Dental Sensodyne Multiprotecäo",
+   "tamanho": "",
+   "outros_nomes": [
+    "escova dental sensodyne multiprotecao"
+   ]
+  },
+  {
+   "arquivo": "escova-marco-boni.jpg",
+   "produto": "Escova Marco Boni",
+   "tamanho": "",
+   "outros_nomes": [
+    "escova marco boni",
+    "escova marco boni unique un",
+    "escova cabelo marco boni curley"
+   ]
+  },
+  {
    "arquivo": "esponja-aco-bombril-eco-45g-6-unidades.jpg",
    "produto": "Esponja Aço Bombril Eco 45G 6 Unidades",
    "tamanho": "45 g",
@@ -3836,6 +4084,14 @@
    "tamanho": "45 g",
    "outros_nomes": [
     "esponja de la de aco assolan 10 45g"
+   ]
+  },
+  {
+   "arquivo": "esponja-marco-boni-nylon.jpg",
+   "produto": "Esponja Marco Boni Nylon",
+   "tamanho": "",
+   "outros_nomes": [
+    "esponja marco boni nylon"
    ]
   },
   {
@@ -4477,6 +4733,22 @@
    ]
   },
   {
+   "arquivo": "fio-dental-johnson-reach-100m.jpg",
+   "produto": "Fio Dental Johnson Reach (100M)",
+   "tamanho": "",
+   "outros_nomes": [
+    "fio dental johnson reach 100m"
+   ]
+  },
+  {
+   "arquivo": "fio-dental-johnson-reach-50m.jpg",
+   "produto": "Fio Dental Johnson Reach (50M)",
+   "tamanho": "",
+   "outros_nomes": [
+    "fio dental johnson reach 50m"
+   ]
+  },
+  {
    "arquivo": "flocao-sinha-400g.jpg",
    "produto": "Flocão Sinhá 400G",
    "tamanho": "400 g",
@@ -4791,6 +5063,14 @@
    ]
   },
   {
+   "arquivo": "hidratante-corporal-400ml.jpg",
+   "produto": "Hidratante Corporal 400ML",
+   "tamanho": "400 ml",
+   "outros_nomes": [
+    "hidratante corporal 400ml"
+   ]
+  },
+  {
    "arquivo": "hidratante-corporal-banho-a-banho-pump.jpg",
    "produto": "Hidratante Corporal Banho A Banho Pump",
    "tamanho": "",
@@ -4965,6 +5245,14 @@
    "tamanho": "1150 g",
    "outros_nomes": [
     "iogurte frutap salada de frutas 1,15kg"
+   ]
+  },
+  {
+   "arquivo": "iogurte-grego-batavo-r.jpg",
+   "produto": "Iogurte Grego Batavo R$",
+   "tamanho": "",
+   "outros_nomes": [
+    "iogurte grego batavo r"
    ]
   },
   {
@@ -5298,6 +5586,22 @@
    ]
   },
   {
+   "arquivo": "kit-niely-gold-shampoo-275ml.jpg",
+   "produto": "Kit Niely Gold Shampoo 275ML",
+   "tamanho": "275 ml",
+   "outros_nomes": [
+    "kit niely gold shampoo 275ml"
+   ]
+  },
+  {
+   "arquivo": "kit-nivea-desodorante-roll-on-2und.jpg",
+   "produto": "Kit Nivea Desodorante Roll-On / 2UND",
+   "tamanho": "",
+   "outros_nomes": [
+    "kit nivea desodorante roll on 2und"
+   ]
+  },
+  {
    "arquivo": "kit-pantene-shampoo-bambu-400ml-condicionador-175ml.jpg",
    "produto": "Kit Pantene Shampoo Bambu 400ml + Condicionador 175ml",
    "tamanho": "400 ml",
@@ -5311,6 +5615,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "kit refrigerante coca cola pet 2l fanta laranja pet 2 litros"
+   ]
+  },
+  {
+   "arquivo": "kit-seda-shampoo.jpg",
+   "produto": "Kit Seda Shampoo +",
+   "tamanho": "",
+   "outros_nomes": [
+    "kit seda shampoo"
    ]
   },
   {
@@ -6554,6 +6866,14 @@
    ]
   },
   {
+   "arquivo": "mascara-de-tresemme-400g.jpg",
+   "produto": "Måscara De Tresemmé 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "mascara de tresemme 400g"
+   ]
+  },
+  {
    "arquivo": "massa-de-semola-para-lasanha-galo.jpg",
    "produto": "Massa De Sémola Para Lasanha Galo",
    "tamanho": "",
@@ -7145,6 +7465,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos branco da familia grande com 20 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-branco-josidith-grande-c-20-unid.jpg",
+   "produto": "Ovos Branco Josidith Grande c/ 20 Unid",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos branco josidith grande c 20 unid"
    ]
   },
   {
@@ -7774,6 +8102,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico mili max folha dupla 60m com 12 unidades"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-mili-max-folha-dupla-60m-com-4-unidades.jpg",
+   "produto": "Papel Higiênico Mili Max Folha Dupla 60m com 4 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico mili max folha dupla 60m com 4 unidades"
    ]
   },
   {
@@ -9562,6 +9898,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-dove-refil-200ml.jpg",
+   "produto": "Sabonete Dove Refil 200ML",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "sabonete dove refil 200ml"
+   ]
+  },
+  {
    "arquivo": "sabonete-em-barra-albany-antibac-homem-controle-de-odor-sport-80g.jpg",
    "produto": "Sabonete em Barra Albany Antibac Homem Controle de Odor Sport 80g",
    "tamanho": "80 g",
@@ -9655,7 +9999,8 @@
    "produto": "Sabonete em Barra Lux Botanicals Lavanda 85g",
    "tamanho": "85 g",
    "outros_nomes": [
-    "sabonete em barra lux botanicals lavanda 85g"
+    "sabonete em barra lux botanicals lavanda 85g",
+    "sabonete lux botanicals 250m"
    ]
   },
   {
@@ -9705,6 +10050,14 @@
    "tamanho": "84 g",
    "outros_nomes": [
     "sabonete em barra rexona antibacterial multivitaminas 84g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-facial-em-gel-nivea-150ml.jpg",
+   "produto": "Sabonete Facial Em Gel Nivea 150ML",
+   "tamanho": "150 ml",
+   "outros_nomes": [
+    "sabonete facial em gel nivea 150ml"
    ]
   },
   {
@@ -9842,6 +10195,38 @@
    "outros_nomes": [
     "sabonete lux buque de jasmim 6x85",
     "sabonete em barra lux botanicals buque de jasmim 85g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-monange-240ml.jpg",
+   "produto": "Sabonete Monange 240ML",
+   "tamanho": "240 ml",
+   "outros_nomes": [
+    "sabonete monange 240ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-monange-400ml.jpg",
+   "produto": "Sabonete Monange 400ML",
+   "tamanho": "400 ml",
+   "outros_nomes": [
+    "sabonete monange 400ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-nivea-200ml.jpg",
+   "produto": "Sabonete Nivea 200ML",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "sabonete nivea 200ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-nivea-refil-200ml.jpg",
+   "produto": "Sabonete Nivea Refil 200ML",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "sabonete nivea refil 200ml"
    ]
   },
   {
@@ -10278,6 +10663,14 @@
    ]
   },
   {
+   "arquivo": "serum-de-tresemme-170ml.jpg",
+   "produto": "Sérum De Tresemmé 170ML",
+   "tamanho": "170 ml",
+   "outros_nomes": [
+    "serum de tresemme 170ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-300ml-condicionador-190ml-seda-ceramidas.jpg",
    "produto": "Shampoo 300ml + Condicionador 190ml Seda Ceramidas",
    "tamanho": "300 ml",
@@ -10330,7 +10723,8 @@
    "produto": "Shampoo Clear Men Anticaspa Limpeza Diária Frasco 200ml",
    "tamanho": "200 ml",
    "outros_nomes": [
-    "shampoo clear men anticaspa limpeza diaria frasco 200ml"
+    "shampoo clear men anticaspa limpeza diaria frasco 200ml",
+    "shampoo clear men anticaspa 200ml"
    ]
   },
   {
@@ -10339,6 +10733,15 @@
    "tamanho": "400 ml",
    "outros_nomes": [
     "shampoo clear men anticaspa sports limpeza profunda frasco 400ml"
+   ]
+  },
+  {
+   "arquivo": "shampoo-dove-bond-intense-repair-175ml.jpg",
+   "produto": "Shampoo Dove Bond Intense Repair 175ML",
+   "tamanho": "175 ml",
+   "outros_nomes": [
+    "shampoo dove bond intense repair 175ml",
+    "shampoo dove bond intense repair 350m"
    ]
   },
   {
@@ -10403,6 +10806,14 @@
    "tamanho": "300 ml",
    "outros_nomes": [
     "shampoo pantene pro v miracles colageno hidrata resgata 300ml"
+   ]
+  },
+  {
+   "arquivo": "shampoo-seda-e-crescimento-300ml.jpg",
+   "produto": "Shampoo Seda E Crescimento 300ML",
+   "tamanho": "300 ml",
+   "outros_nomes": [
+    "shampoo seda e crescimento 300ml"
    ]
   },
   {
@@ -10568,6 +10979,14 @@
    ]
   },
   {
+   "arquivo": "suco-nectar-tial-abacaxi-1l.jpg",
+   "produto": "Suco Néctar Tial Abacaxi 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "suco nectar tial abacaxi 1l"
+   ]
+  },
+  {
    "arquivo": "suco-nectar-tial-caju-1l.jpg",
    "produto": "Suco Néctar Tial Caju 1L",
    "tamanho": "1000 ml",
@@ -10726,6 +11145,14 @@
    "tamanho": "250 g",
    "outros_nomes": [
     "tomate grape bdj 250g"
+   ]
+  },
+  {
+   "arquivo": "tomate.jpg",
+   "produto": "Tomate",
+   "tamanho": "",
+   "outros_nomes": [
+    "tomate"
    ]
   },
   {
