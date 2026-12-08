@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-08 05:19",
- "total": 1386,
+ "atualizado": "2026-12-08 09:07",
+ "total": 1385,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -4737,14 +4737,7 @@
    "produto": "Fio Dental Johnson Reach (100M)",
    "tamanho": "",
    "outros_nomes": [
-    "fio dental johnson reach 100m"
-   ]
-  },
-  {
-   "arquivo": "fio-dental-johnson-reach-50m.jpg",
-   "produto": "Fio Dental Johnson Reach (50M)",
-   "tamanho": "",
-   "outros_nomes": [
+    "fio dental johnson reach 100m",
     "fio dental johnson reach 50m"
    ]
   },
@@ -6307,6 +6300,14 @@
    "tamanho": "700 g",
    "outros_nomes": [
     "linguica toscana perdigao nabrasa 700g"
+   ]
+  },
+  {
+   "arquivo": "linguica-toscana-sadia-congelada-5kg.jpg",
+   "produto": "Linguiça Toscana Sadia Congelada 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "linguica toscana sadia congelada 5kg"
    ]
   },
   {
@@ -10214,19 +10215,12 @@
    ]
   },
   {
-   "arquivo": "sabonete-nivea-200ml.jpg",
-   "produto": "Sabonete Nivea 200ML",
-   "tamanho": "200 ml",
-   "outros_nomes": [
-    "sabonete nivea 200ml"
-   ]
-  },
-  {
    "arquivo": "sabonete-nivea-refil-200ml.jpg",
    "produto": "Sabonete Nivea Refil 200ML",
    "tamanho": "200 ml",
    "outros_nomes": [
-    "sabonete nivea refil 200ml"
+    "sabonete nivea refil 200ml",
+    "sabonete nivea 200ml"
    ]
   },
   {
