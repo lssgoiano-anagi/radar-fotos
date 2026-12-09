@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-09 09:05",
- "total": 1402,
+ "atualizado": "2026-12-09 13:49",
+ "total": 1406,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1676,6 +1676,14 @@
    "tamanho": "270 g",
    "outros_nomes": [
     "biscoito recheado oreo original embalagem economica multipack 270g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-recheado-oreo-original-flowpack-90g.jpg",
+   "produto": "Biscoito Recheado Oreo Original Flowpack 90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito recheado oreo original flowpack 90g"
    ]
   },
   {
@@ -5308,6 +5316,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-integral-natural-nestle-bandeja-340g-c-4-unid.jpg",
+   "produto": "Iogurte Integral Natural Nestlé Bandeja 340g c/ 4 Unid",
+   "tamanho": "340 g",
+   "outros_nomes": [
+    "iogurte integral natural nestle bandeja 340g c 4 unid"
+   ]
+  },
+  {
    "arquivo": "iogurte-itambe-morango-100g.jpg",
    "produto": "Iogurte Itambé Morango 100g",
    "tamanho": "100 g",
@@ -6818,6 +6834,14 @@
    ]
   },
   {
+   "arquivo": "margarina-delicia-com-creme-de-leite-com-sal-250g.jpg",
+   "produto": "Margarina Delícia com Creme de Leite com Sal 250g",
+   "tamanho": "250 g",
+   "outros_nomes": [
+    "margarina delicia com creme de leite com sal 250g"
+   ]
+  },
+  {
    "arquivo": "margarina-delicia-com-creme-de-leite-sem-sal-500g.jpg",
    "produto": "Margarina Delícia com Creme de Leite sem Sal 500g",
    "tamanho": "500 g",
@@ -7290,7 +7314,8 @@
    "produto": "Molho de Tomate Predilecta Tradicional Sachê 300g",
    "tamanho": "300 g",
    "outros_nomes": [
-    "molho de tomate predilecta tradicional sache 300g"
+    "molho de tomate predilecta tradicional sache 300g",
+    "molho de tomate tradicional predilecta sache 300g"
    ]
   },
   {
@@ -9236,6 +9261,14 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "queijo mussarela tirol fatiado 300g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-tirolez-fatiado-light-zero-lactose-150g.jpg",
+   "produto": "Queijo Mussarela Tirolez Fatiado Light Zero Lactose 150g",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mussarela tirolez fatiado light zero lactose 150g"
    ]
   },
   {
