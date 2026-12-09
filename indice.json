@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-08 13:03",
- "total": 1385,
+ "atualizado": "2026-12-09 05:10",
+ "total": 1396,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -727,6 +727,14 @@
    "outros_nomes": [
     "arroz branco camil tipo1 5kg",
     "arroz camil tradicional tipo 1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-brejeiro-tradicional-tipo-1-5kg.jpg",
+   "produto": "Arroz Brejeiro Tradicional Tipo 1 5KG",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz brejeiro tradicional tipo 1 5kg"
    ]
   },
   {
@@ -4351,7 +4359,8 @@
    "outros_nomes": [
     "feijao carioca barao t1 1kg",
     "feijao carioca barao 1kg",
-    "feijao carioca barao rajado tipo1 1kg"
+    "feijao carioca barao rajado tipo1 1kg",
+    "feijao carioca cristal ou barao 1kg"
    ]
   },
   {
@@ -5245,7 +5254,17 @@
    "produto": "Iogurte Grego Batavo R$",
    "tamanho": "",
    "outros_nomes": [
-    "iogurte grego batavo r"
+    "iogurte grego batavo r",
+    "iogurte grego batavo tradicional pote 100g",
+    "iogurte grego batavo"
+   ]
+  },
+  {
+   "arquivo": "iogurte-grego-batavo-zero-lactose-pense-zero-maracuja-pote-100g.jpg",
+   "produto": "Iogurte Grego Batavo Zero Lactose Pense Zero Maracujá Pote 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "iogurte grego batavo zero lactose pense zero maracuja pote 100g"
    ]
   },
   {
@@ -5393,6 +5412,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-parcialmente-desnatado-danone-coco-garrafa-1-25kg-embalagem-su.jpg",
+   "produto": "Iogurte Parcialmente Desnatado Danone Coco Garrafa 1,25kg Embalagem Supereconômica",
+   "tamanho": "1250 g",
+   "outros_nomes": [
+    "iogurte parcialmente desnatado danone coco garrafa 1,25kg embalagem supereconomica"
+   ]
+  },
+  {
    "arquivo": "iogurte-parcialmente-desnatado-danone-morango-garrafa-1-25kg-embalagem.jpg",
    "produto": "Iogurte Parcialmente Desnatado Danone Morango Garrafa 1,25Kg Embalagem Supereconômica",
    "tamanho": "1250 g",
@@ -5422,6 +5449,14 @@
    "tamanho": "1150 g",
    "outros_nomes": [
     "iogurte parcialmente desnatado nestle morango 1,15kg tamanho familia"
+   ]
+  },
+  {
+   "arquivo": "iogurte-parcialmente-desnatado-nestle-vitamina-de-frutas-1-15kgtamanho.jpg",
+   "produto": "Iogurte Parcialmente Desnatado Nestlé Vitamina de Frutas 1,15kgTamanho Família",
+   "tamanho": "",
+   "outros_nomes": [
+    "iogurte parcialmente desnatado nestle vitamina de frutas 1,15kgtamanho familia"
    ]
   },
   {
@@ -5714,6 +5749,14 @@
    "tamanho": "720 g",
    "outros_nomes": [
     "lava roupa em po omo expert branco absoluto 720g"
+   ]
+  },
+  {
+   "arquivo": "lava-roupas-em-po-home-care-1-6kg.jpg",
+   "produto": "Lava-Roupas em Pó Home Care 1.6Kg",
+   "tamanho": "1600 g",
+   "outros_nomes": [
+    "lava roupas em po home care 1.6kg"
    ]
   },
   {
@@ -6288,6 +6331,14 @@
    ]
   },
   {
+   "arquivo": "linguica-toscana-de-frango-sadia-congelada.jpg",
+   "produto": "Linguiça Toscana de Frango Sadia Congelada",
+   "tamanho": "",
+   "outros_nomes": [
+    "linguica toscana de frango sadia congelada"
+   ]
+  },
+  {
    "arquivo": "linguica-toscana-perdigao-na-brasa-congelada-700g.jpg",
    "produto": "Linguiça Toscana Perdigão na Brasa Congelada 700g",
    "tamanho": "700 g",
@@ -6504,6 +6555,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "macarrao grano duro paganini spaguetti 500g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-grano-duro-petybon-cavatappi-500g.jpg",
+   "produto": "Macarrão Grano Duro Petybon Cavatappi 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao grano duro petybon cavatappi 500g"
    ]
   },
   {
@@ -6822,6 +6881,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "margarina qualy sadia cremosa com sal pote 1kg"
+   ]
+  },
+  {
+   "arquivo": "margarina-qualy-sadia-sem-sal-250g.jpg",
+   "produto": "Margarina Qualy Sadia sem Sal 250g",
+   "tamanho": "250 g",
+   "outros_nomes": [
+    "margarina qualy sadia sem sal 250g"
    ]
   },
   {
@@ -8482,7 +8549,8 @@
    "produto": "Porta Filtro 3 Corações 103",
    "tamanho": "",
    "outros_nomes": [
-    "porta filtro 3 coracoes 103"
+    "porta filtro 3 coracoes 103",
+    "porta filtro 3 coracoes 102"
    ]
   },
   {
@@ -8556,6 +8624,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "presunto cozido perdigao fatiado 200g"
+   ]
+  },
+  {
+   "arquivo": "presunto-cozinha-premiada-inteiro.jpg",
+   "produto": "Presunto Cozinha Premiada Inteiro",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto cozinha premiada inteiro"
    ]
   },
   {
@@ -8839,6 +8915,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "queijo mucarela piracanjuba fatiado 150g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mucarela-piracanjuba-pedaco-200g.jpg",
+   "produto": "Queijo Muçarela Piracanjuba Pedaço 200g",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "queijo mucarela piracanjuba pedaco 200g"
    ]
   },
   {
@@ -10222,6 +10306,14 @@
    "outros_nomes": [
     "sabonete nivea refil 200ml",
     "sabonete nivea 200ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-rexona-antibac-multivitaminas-84g.jpg",
+   "produto": "Sabonete Rexona Antibac Multivitaminas 84g",
+   "tamanho": "84 g",
+   "outros_nomes": [
+    "sabonete rexona antibac multivitaminas 84g"
    ]
   },
   {
