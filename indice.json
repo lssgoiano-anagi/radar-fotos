@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-09 05:10",
- "total": 1396,
+ "atualizado": "2026-12-09 09:05",
+ "total": 1402,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -3054,6 +3054,14 @@
    ]
   },
   {
+   "arquivo": "coracao-de-frango-copacol-congelado-1kg.jpg",
+   "produto": "Coração de Frango Copacol Congelado 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "coracao de frango copacol congelado 1kg"
+   ]
+  },
+  {
    "arquivo": "coracao-de-frango-resfriado-preco-por-quilo.jpg",
    "produto": "Coração de Frango Resfriado Preço por quilo",
    "tamanho": "",
@@ -3951,6 +3959,14 @@
    "tamanho": "170 g",
    "outros_nomes": [
     "dueto bulnez ervilha e milho lata 170g"
+   ]
+  },
+  {
+   "arquivo": "empanado-de-frango-nobrinhos-congelado-900g.jpg",
+   "produto": "Empanado de Frango Nobrinhos Congelado 900g",
+   "tamanho": "900 g",
+   "outros_nomes": [
+    "empanado de frango nobrinhos congelado 900g"
    ]
   },
   {
@@ -6363,6 +6379,14 @@
    ]
   },
   {
+   "arquivo": "linguica-toscana-seara-congelada-5kg.jpg",
+   "produto": "Linguiça Toscana Seara Congelada 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "linguica toscana seara congelada 5kg"
+   ]
+  },
+  {
    "arquivo": "linguica-toscana-suina-seara-congelada-600g.jpg",
    "produto": "Linguiça Toscana Suína Seara Congelada 600g",
    "tamanho": "600 g",
@@ -8578,6 +8602,14 @@
    ]
   },
   {
+   "arquivo": "prato-feito-swift-cong-carne-moida-e-legumes-com-arroz-e-feijao-300g.jpg",
+   "produto": "Prato Feito Swift Cong Carne Moída e Legumes com Arroz e Feijão 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "prato feito swift cong carne moida e legumes com arroz e feijao 300g"
+   ]
+  },
+  {
    "arquivo": "presunto-boua-fatiado-200g.jpg",
    "produto": "Presunto Boua Fatiado 200G",
    "tamanho": "200 g",
@@ -9443,6 +9475,14 @@
     "refrigerante fanta pet 2l",
     "refrigerante fanta guarana pet 2l",
     "refrigerante rife fanta laranja uva e sprite pet 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-fanta-uva-zero-2l.jpg",
+   "produto": "Refrigerante Fanta Uva Zero 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "refrigerante fanta uva zero 2l"
    ]
   },
   {
@@ -11006,6 +11046,14 @@
    "tamanho": "1500 ml",
    "outros_nomes": [
     "sorvete vilela 1,5l"
+   ]
+  },
+  {
+   "arquivo": "steak-de-frango-aurora-congelado-100g.jpg",
+   "produto": "Steak de Frango Aurora Congelado 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "steak de frango aurora congelado 100g"
    ]
   },
   {
