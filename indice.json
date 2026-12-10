@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-09 13:49",
- "total": 1406,
+ "atualizado": "2026-12-10 05:13",
+ "total": 1410,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -989,7 +989,8 @@
    "outros_nomes": [
     "azeitona verde nucete fatiada 120g",
     "azeitona verde nucete fatiada",
-    "azeitona verde nucete 120g1"
+    "azeitona verde nucete 120g1",
+    "azeitona verde nucete"
    ]
   },
   {
@@ -1159,6 +1160,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "batata ruffles original tubo 100g"
+   ]
+  },
+  {
+   "arquivo": "batatas-pre-fritas-uai-2kg.jpg",
+   "produto": "Batatas Pré-Fritas Uai 2Kg",
+   "tamanho": "2000 g",
+   "outros_nomes": [
+    "batatas pre fritas uai 2kg"
    ]
   },
   {
@@ -7439,6 +7448,14 @@
    ]
   },
   {
+   "arquivo": "nectar-la-fruit-uva-1l.jpg",
+   "produto": "Néctar La Fruit Uva 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "nectar la fruit uva 1l"
+   ]
+  },
+  {
    "arquivo": "oleo-composto-faisao-200ml.jpg",
    "produto": "Óleo Composto Faisão 200ml",
    "tamanho": "200 ml",
@@ -11147,6 +11164,14 @@
    ]
   },
   {
+   "arquivo": "suco-natural-one-laranja-1-7l.jpg",
+   "produto": "Suco Natural One Laranja 1,7L",
+   "tamanho": "1700 ml",
+   "outros_nomes": [
+    "suco natural one laranja 1,7l"
+   ]
+  },
+  {
    "arquivo": "suco-nectar-tial-abacaxi-1l.jpg",
    "produto": "Suco Néctar Tial Abacaxi 1L",
    "tamanho": "1000 ml",
@@ -11305,6 +11330,14 @@
    "tamanho": "",
    "outros_nomes": [
     "toalha de papel mili 360folhas"
+   ]
+  },
+  {
+   "arquivo": "toalha-umedecida-piquitucho-80und.jpg",
+   "produto": "Toalha Umedecida Piquitucho 80UND",
+   "tamanho": "",
+   "outros_nomes": [
+    "toalha umedecida piquitucho 80und"
    ]
   },
   {
