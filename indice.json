@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-10 05:13",
- "total": 1410,
+ "atualizado": "2026-12-10 09:09",
+ "total": 1419,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -760,7 +760,8 @@
    "outros_nomes": [
     "arroz california 5kg",
     "arroz california tipo1 5kg",
-    "arroz california tradicional tipo 1 5kg"
+    "arroz california tradicional tipo 1 5kg",
+    "arroz california tipo 1 5kg"
    ]
   },
   {
@@ -2261,6 +2262,14 @@
    ]
   },
   {
+   "arquivo": "carne-bovina-moida-de-patinho-reserva-resfriada-quilo.jpg",
+   "produto": "Carne Bovina Moída de Patinho Reserva Resfriada quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "carne bovina moida de patinho reserva resfriada quilo"
+   ]
+  },
+  {
    "arquivo": "carne-bovina-moida-friboi-congelada-500g.jpg",
    "produto": "Carne Bovina Moída Friboi Congelada 500g",
    "tamanho": "500 g",
@@ -2291,6 +2300,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "carne bovina moida rkotima congelada 500g"
+   ]
+  },
+  {
+   "arquivo": "carne-bovina-moida-swift-tubetes-congelada-500g.jpg",
+   "produto": "Carne Bovina Moída Swift Tubetes Congelada 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "carne bovina moida swift tubetes congelada 500g"
    ]
   },
   {
@@ -2487,7 +2504,8 @@
    "outros_nomes": [
     "cerveja bavaria pilsen 350ml",
     "cerveja bavaria pilsen lata 350ml",
-    "cerveja bavaria 350ml"
+    "cerveja bavaria 350ml",
+    "cerveja bavaria age pilsen lata 350ml"
    ]
   },
   {
@@ -4011,6 +4029,14 @@
    ]
   },
   {
+   "arquivo": "energetico-extra-power-tradicional-pet-2l.jpg",
+   "produto": "Energético Extra Power Tradicional Pet 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "energetico extra power tradicional pet 2l"
+   ]
+  },
+  {
    "arquivo": "energetico-red-bull-lata-250ml.jpg",
    "produto": "Energético Red Bull Lata 250ML",
    "tamanho": "250 ml",
@@ -5111,6 +5137,14 @@
    "tamanho": "",
    "outros_nomes": [
     "hidratante corporal banho a banho pump"
+   ]
+  },
+  {
+   "arquivo": "iogurte-batavo-cereal-170g.jpg",
+   "produto": "Iogurte Batavo Cereal 170g",
+   "tamanho": "170 g",
+   "outros_nomes": [
+    "iogurte batavo cereal 170g"
    ]
   },
   {
@@ -6369,6 +6403,14 @@
    "tamanho": "400 g",
    "outros_nomes": [
     "linguica tipo calabresa sadia 400g"
+   ]
+  },
+  {
+   "arquivo": "linguica-toscana-aurora-congelada-700g.jpg",
+   "produto": "Linguiça Toscana Aurora Congelada 700g",
+   "tamanho": "700 g",
+   "outros_nomes": [
+    "linguica toscana aurora congelada 700g"
    ]
   },
   {
@@ -8172,7 +8214,8 @@
    "produto": "Papel Higiênico Familiar Folha Dupla - 30m LV 24 PG 22",
    "tamanho": "",
    "outros_nomes": [
-    "papel higienico familiar folha dupla 30m lv 24 pg 22"
+    "papel higienico familiar folha dupla 30m lv 24 pg 22",
+    "papel higienico familiar folha dupla 30m lv 12 pg 11"
    ]
   },
   {
@@ -8221,6 +8264,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico folha dupla perfumado duetto 30m pacote 12 unidades leve mais pague menos"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-folha-dupla-personal-vip-20m-leve-12-pague-11.jpg",
+   "produto": "Papel Higiénico Folha Dupla Personal Vip 20M Leve 12 Pague 11",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico folha dupla personal vip 20m leve 12 pague 11"
    ]
   },
   {
@@ -8674,6 +8725,14 @@
    "tamanho": "180 g",
    "outros_nomes": [
     "presunto cozido aurora fatiado 180g"
+   ]
+  },
+  {
+   "arquivo": "presunto-cozido-frimesa-fatiado-200g.jpg",
+   "produto": "Presunto Cozido Frimesa Fatiado 200g",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "presunto cozido frimesa fatiado 200g"
    ]
   },
   {
@@ -9749,7 +9808,8 @@
    "produto": "Rosquinha Rancheiro Rech. Choc+Coco 90G",
    "tamanho": "90 g",
    "outros_nomes": [
-    "rosquinha rancheiro rech. choc coco 90g"
+    "rosquinha rancheiro rech. choc coco 90g",
+    "rosquinha de coco rancheiro 6ch g"
    ]
   },
   {
@@ -9938,6 +9998,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-albany-gelato-maracuja-80g.jpg",
+   "produto": "Sabonete Albany Gelato Maracujá 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete albany gelato maracuja 80g"
+   ]
+  },
+  {
    "arquivo": "sabonete-albany-gelato-melancia-80g.jpg",
    "produto": "Sabonete Albany Gelato Melancia 80g",
    "tamanho": "80 g",
@@ -10015,6 +10083,14 @@
    "tamanho": "70 g",
    "outros_nomes": [
     "sabonete baruel baby suave 70g"
+   ]
+  },
+  {
+   "arquivo": "sabonete-bulnez-laranja-e-mandarina-80g.jpg",
+   "produto": "Sabonete Bulnez Laranja e Mandarina 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete bulnez laranja e mandarina 80g"
    ]
   },
   {
