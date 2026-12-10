@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-10 09:09",
- "total": 1419,
+ "atualizado": "2026-12-10 13:03",
+ "total": 1436,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -415,6 +415,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-tuff-2l.jpg",
+   "produto": "Água Sanitária Tuff 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "agua sanitaria tuff 2l"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-ype-1l.jpg",
    "produto": "Água Sanitária Ypê 1l",
    "tamanho": "1000 ml",
@@ -588,6 +596,14 @@
    "tamanho": "",
    "outros_nomes": [
     "amaciante de roupas ype 20"
+   ]
+  },
+  {
+   "arquivo": "amaciante-downy-500ml-fragrancias.jpg",
+   "produto": "Amaciante Downy 500ml Fragrâncias",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "amaciante downy 500ml fragrancias"
    ]
   },
   {
@@ -1211,6 +1227,14 @@
    "tamanho": "540 g",
    "outros_nomes": [
     "bebida lactea itambe 540g"
+   ]
+  },
+  {
+   "arquivo": "bebida-lactea-pira-kids-200ml-chocolate.jpg",
+   "produto": "Bebida Láctea Pira Kids 200ml Chocolate",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "bebida lactea pira kids 200ml chocolate"
    ]
   },
   {
@@ -1919,6 +1943,14 @@
    "tamanho": "250 g",
    "outros_nomes": [
     "bombom garoto caixa 250g"
+   ]
+  },
+  {
+   "arquivo": "bombom-lacta-favoritos-caixa-250-6g.jpg",
+   "produto": "Bombom Lacta Favoritos Caixa 250,6g",
+   "tamanho": "251 g",
+   "outros_nomes": [
+    "bombom lacta favoritos caixa 250,6g"
    ]
   },
   {
@@ -5762,6 +5794,14 @@
    ]
   },
   {
+   "arquivo": "lampada-led-9w-verifique-os-modelos-a-partir-de.jpg",
+   "produto": "Lâmpada LED 9W Verifique os modelos · a partir de",
+   "tamanho": "",
+   "outros_nomes": [
+    "lampada led 9w verifique os modelos a partir de"
+   ]
+  },
+  {
    "arquivo": "laranja-pera-rio.jpg",
    "produto": "Laranja Pera Rio",
    "tamanho": "",
@@ -5848,7 +5888,8 @@
    "tamanho": "2200 g",
    "outros_nomes": [
     "lava roupas em po tixan ype gratis 10 2,2kg",
-    "lava roupas em po tixan ype caixa 2,2kg"
+    "lava roupas em po tixan ype caixa 2,2kg",
+    "lava roupas em po tixan ype 2,2kg"
    ]
   },
   {
@@ -5872,7 +5913,8 @@
    "produto": "Lava-roupas Ki Joia 800g",
    "tamanho": "800 g",
    "outros_nomes": [
-    "lava roupas ki joia 800g"
+    "lava roupas ki joia 800g",
+    "lava roupas em po ki joia 800g"
    ]
   },
   {
@@ -6098,6 +6140,14 @@
    ]
   },
   {
+   "arquivo": "leite-ninho-levinho-1l-semidesnatado.jpg",
+   "produto": "Leite Ninho Levinho 1L Semidesnatado",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite ninho levinho 1l semidesnatado"
+   ]
+  },
+  {
    "arquivo": "leite-pasteurizado-serramar-integral-1l.jpg",
    "produto": "Leite Pasteurizado Serramar Integral 1L",
    "tamanho": "1000 ml",
@@ -6229,6 +6279,14 @@
    ]
   },
   {
+   "arquivo": "linguica-calabresa-aurora-quilo.jpg",
+   "produto": "Linguiça Calabresa Aurora quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "linguica calabresa aurora quilo"
+   ]
+  },
+  {
    "arquivo": "linguica-calabresa-pamplona-400g.jpg",
    "produto": "Linguiça Calabresa Pamplona 400g",
    "tamanho": "400 g",
@@ -6291,6 +6349,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "linguica de frango seara congelada 600g"
+   ]
+  },
+  {
+   "arquivo": "linguica-de-frango-super-frango-churrasco-800g.jpg",
+   "produto": "Linguiça de Frango Super Frango Churrasco 800g",
+   "tamanho": "800 g",
+   "outros_nomes": [
+    "linguica de frango super frango churrasco 800g"
    ]
   },
   {
@@ -6808,7 +6874,8 @@
    "outros_nomes": [
     "manteiga piracanjuba com sal 500g",
     "manteiga piracanjuba pote com sal 500g",
-    "manteiga piracanjuba com sal pote 500g"
+    "manteiga piracanjuba com sal pote 500g",
+    "manteiga piracanjuba 500g com sal"
    ]
   },
   {
@@ -6905,7 +6972,8 @@
    "produto": "Margarina Delícia Com Sal Promopack 2x500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "margarina delicia com sal promopack 2x500g"
+    "margarina delicia com sal promopack 2x500g",
+    "margarina delicia 500g com sal"
    ]
   },
   {
@@ -7474,6 +7542,14 @@
    ]
   },
   {
+   "arquivo": "mussarela-vidalac-pedaco.jpg",
+   "produto": "Mussarela Vidalac Pedaço",
+   "tamanho": "",
+   "outros_nomes": [
+    "mussarela vidalac pedaco"
+   ]
+  },
+  {
    "arquivo": "nectar-adoralle-pessego-light-1l.jpg",
    "produto": "Néctar Adoralle Pêssego Light 1L",
    "tamanho": "1000 ml",
@@ -7613,6 +7689,14 @@
    ]
   },
   {
+   "arquivo": "ovo-caipira-label-rouge-bandeja-com-20-unidades.jpg",
+   "produto": "Ovo Caipira Label Rouge Bandeja com 20 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovo caipira label rouge bandeja com 20 unidades"
+   ]
+  },
+  {
    "arquivo": "ovo-de-codorna-30-un.jpg",
    "produto": "Ovo de Codorna 30 un",
    "tamanho": "",
@@ -7682,6 +7766,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos brancos iana jumbo king egges com 10 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-brancos-iana-pvc-extra-com-20-unidades.jpg",
+   "produto": "Ovos Brancos Iana Pvc Extra com 20 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos brancos iana pvc extra com 20 unidades"
    ]
   },
   {
@@ -8336,6 +8428,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico mimmo folha tripla 20m leve 12 pague 11 unidades"
+   ]
+  },
+  {
+   "arquivo": "papel-higienico-neve-12-rolos-de-20m.jpg",
+   "produto": "Papel Higiênico Neve 12 rolos de 20m",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel higienico neve 12 rolos de 20m"
    ]
   },
   {
@@ -9123,6 +9223,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-em-pedaco-bulnez-quilo.jpg",
+   "produto": "Queijo Mussarela em Pedaço Bulnez quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela em pedaco bulnez quilo"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-em-pedaco-formosa-quilo.jpg",
    "produto": "Queijo Mussarela em Pedaço Formosa quilo",
    "tamanho": "",
@@ -9801,6 +9909,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "rosquinha de coco emege 600g"
+   ]
+  },
+  {
+   "arquivo": "rosquinha-de-coco-rancheiro-600g.jpg",
+   "produto": "Rosquinha de Coco Rancheiro 600g",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "rosquinha de coco rancheiro 600g"
    ]
   },
   {
@@ -11191,12 +11307,28 @@
    ]
   },
   {
+   "arquivo": "suco-de-laranja-prats-integral-1-5l.jpg",
+   "produto": "Suco de Laranja Prat’s Integral 1,5L",
+   "tamanho": "1500 ml",
+   "outros_nomes": [
+    "suco de laranja prats integral 1,5l"
+   ]
+  },
+  {
    "arquivo": "suco-de-maca-oq-1l.jpg",
    "produto": "Suco de Maçã OQ 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
     "suco de maca oq 1l",
     "suco del valle 100 maca 1 litro"
+   ]
+  },
+  {
+   "arquivo": "suco-de-uva-integral-alianca-1l.jpg",
+   "produto": "Suco de Uva Integral Aliança 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "suco de uva integral alianca 1l"
    ]
   },
   {
@@ -11285,6 +11417,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "suco nectar tial pessego 1l"
+   ]
+  },
+  {
+   "arquivo": "suco-nutrinectar-1l-sabores.jpg",
+   "produto": "Suco Nutrinectar 1L Sabores",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "suco nutrinectar 1l sabores"
    ]
   },
   {
