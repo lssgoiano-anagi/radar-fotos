@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-11 09:05",
- "total": 1440,
+ "atualizado": "2026-12-11 13:02",
+ "total": 1442,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -861,6 +861,14 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "arroz safra tradicional tipo 3 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-solito-agulhinha-tipo-1-1kg.jpg",
+   "produto": "Arroz Solito Agulhinha Tipo 1 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "arroz solito agulhinha tipo 1 1kg"
    ]
   },
   {
@@ -9398,6 +9406,14 @@
    "outros_nomes": [
     "queijo mussarela maxima fatiado",
     "queijo mussarela maxima"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-parmalat-fit-27g-de-proteinas-fatiado-130g.jpg",
+   "produto": "Queijo Mussarela Parmalat Fit 27g de Proteínas Fatiado 130g",
+   "tamanho": "27 g",
+   "outros_nomes": [
+    "queijo mussarela parmalat fit 27g de proteinas fatiado 130g"
    ]
   },
   {
