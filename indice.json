@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12 09:04",
- "total": 1453,
+ "atualizado": "2026-12-12 13:03",
+ "total": 1462,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1608,6 +1608,14 @@
    ]
   },
   {
+   "arquivo": "biscoito-recheado-bono-nestle-doce-de-leite-90g.jpg",
+   "produto": "Biscoito Recheado Bono Nestlé Doce de Leite 90g",
+   "tamanho": "90 g",
+   "outros_nomes": [
+    "biscoito recheado bono nestle doce de leite 90g"
+   ]
+  },
+  {
    "arquivo": "biscoito-recheado-bono-nestle-morango-90g.jpg",
    "produto": "Biscoito Recheado Bono Nestlé Morango 90g",
    "tamanho": "90 g",
@@ -1822,7 +1830,8 @@
    "produto": "Biscoito Recheado Trakinas Chocolate Pacote 126g",
    "tamanho": "126 g",
    "outros_nomes": [
-    "biscoito recheado trakinas chocolate pacote 126g"
+    "biscoito recheado trakinas chocolate pacote 126g",
+    "biscoito recheado trakinas meio amargo chocolate branco e preto 126g"
    ]
   },
   {
@@ -4536,6 +4545,14 @@
    ]
   },
   {
+   "arquivo": "feijao-carioca-filetto-1kg.jpg",
+   "produto": "Feijão Carioca Filetto 1kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "feijao carioca filetto 1kg"
+   ]
+  },
+  {
    "arquivo": "feijao-carioca-garotinho-tipo1-1kg.jpg",
    "produto": "Feijão Carioca Garotinho Tipo1 1kg",
    "tamanho": "1000 g",
@@ -4843,7 +4860,8 @@
    "produto": "Filme PVC Facilita & Pronto com Trilho 28cm x 100 Metros",
    "tamanho": "",
    "outros_nomes": [
-    "filme pvc facilita pronto com trilho 28cm x 100 metros"
+    "filme pvc facilita pronto com trilho 28cm x 100 metros",
+    "filme de pvc facilita pronto 28cm x 100 metros"
    ]
   },
   {
@@ -6375,7 +6393,8 @@
    "tamanho": "400 g",
    "outros_nomes": [
     "linguica calabresa seara 400g",
-    "linguica calabresa seara defumada 400g"
+    "linguica calabresa seara defumada 400g",
+    "linguica calabresa seara"
    ]
   },
   {
@@ -8355,7 +8374,8 @@
    "tamanho": "",
    "outros_nomes": [
     "papel higienico deluxe cotton folha dupla neutro leve 12 pague 11",
-    "papel higienico deluxe folha dupla 20m leve 12 pague 11 unid"
+    "papel higienico deluxe folha dupla 20m leve 12 pague 11 unid",
+    "papel higienico deluxe cotton folha dupla neutro 30m com 4 unidades"
    ]
   },
   {
@@ -8909,6 +8929,14 @@
    "tamanho": "",
    "outros_nomes": [
     "presunto cozido fatiado aurora quilo"
+   ]
+  },
+  {
+   "arquivo": "presunto-cozido-fatiado-sadia-soltissimo-200g.jpg",
+   "produto": "Presunto Cozido Fatiado Sadia Soltíssimo 200g",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "presunto cozido fatiado sadia soltissimo 200g"
    ]
   },
   {
@@ -10085,6 +10113,30 @@
    ]
   },
   {
+   "arquivo": "sabao-em-po-5-em-1-surf-cuidado-do-coco-1-6kg.jpg",
+   "produto": "Sabão em Pó 5 em 1 Surf Cuidado do Coco 1,6Kg",
+   "tamanho": "1600 g",
+   "outros_nomes": [
+    "sabao em po 5 em 1 surf cuidado do coco 1,6kg"
+   ]
+  },
+  {
+   "arquivo": "sabao-em-po-5-em-1-surf-explosao-de-flores-1-6kg.jpg",
+   "produto": "Sabão em Pó 5 em 1 Surf Explosão de Flores 1,6Kg",
+   "tamanho": "1600 g",
+   "outros_nomes": [
+    "sabao em po 5 em 1 surf explosao de flores 1,6kg"
+   ]
+  },
+  {
+   "arquivo": "sabao-em-po-5-em-1-surf-lavanda-800g.jpg",
+   "produto": "Sabão em Pó 5 em 1 Surf Lavanda 800g",
+   "tamanho": "800 g",
+   "outros_nomes": [
+    "sabao em po 5 em 1 surf lavanda 800g"
+   ]
+  },
+  {
    "arquivo": "sabao-em-po-geo-multiacao-sache-1-6kg.jpg",
    "produto": "Sabão em Pó Geo Multiacão Sachê 1,6Kg",
    "tamanho": "1600 g",
@@ -10654,6 +10706,14 @@
    "tamanho": "200 ml",
    "outros_nomes": [
     "sabonete liquido francis laranja 200ml"
+   ]
+  },
+  {
+   "arquivo": "sabonete-liquido-lux-botanicals-buque-de-jasmim-refil-200ml.jpg",
+   "produto": "Sabonete Líquido Lux Botanicals Buquê de Jasmim Refil 200ml",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "sabonete liquido lux botanicals buque de jasmim refil 200ml"
    ]
   },
   {
@@ -11294,6 +11354,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-palmolive-naturals-detox-315ml.jpg",
+   "produto": "Shampoo Palmolive Naturals Detox 315ml",
+   "tamanho": "315 ml",
+   "outros_nomes": [
+    "shampoo palmolive naturals detox 315ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-pantene-pro-v-bambu-400ml.jpg",
    "produto": "Shampoo Pantene Pro-V Bambu 400ml",
    "tamanho": "400 ml",
@@ -11501,6 +11569,14 @@
    "tamanho": "1500 ml",
    "outros_nomes": [
     "suco fazenda laranja 1,5l"
+   ]
+  },
+  {
+   "arquivo": "suco-integral-the-natural-one-refrigerado-laranja-1-3-litros.jpg",
+   "produto": "Suco Integral The Natural One Refrigerado Laranja 1,3 Litros",
+   "tamanho": "1300 ml",
+   "outros_nomes": [
+    "suco integral the natural one refrigerado laranja 1,3 litros"
    ]
   },
   {
