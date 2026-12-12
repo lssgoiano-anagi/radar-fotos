@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12 05:11",
- "total": 1449,
+ "atualizado": "2026-12-12 09:04",
+ "total": 1453,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -6349,7 +6349,8 @@
    "produto": "Linguiça Calabresa Perdigão Defumada",
    "tamanho": "",
    "outros_nomes": [
-    "linguica calabresa perdigao defumada"
+    "linguica calabresa perdigao defumada",
+    "linguica calabresa perdigao defumada 1kg"
    ]
   },
   {
@@ -8903,6 +8904,14 @@
    ]
   },
   {
+   "arquivo": "presunto-cozido-fatiado-aurora-quilo.jpg",
+   "produto": "Presunto Cozido Fatiado Aurora quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto cozido fatiado aurora quilo"
+   ]
+  },
+  {
    "arquivo": "presunto-cozido-frimesa-fatiado-200g.jpg",
    "produto": "Presunto Cozido Frimesa Fatiado 200g",
    "tamanho": "200 g",
@@ -9282,6 +9291,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-em-cubo-aurora-quilo.jpg",
+   "produto": "Queijo Mussarela em Cubo Aurora quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela em cubo aurora quilo"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-em-cubo-soberano-quilo.jpg",
    "produto": "Queijo Mussarela em Cubo Soberano quilo",
    "tamanho": "",
@@ -9319,6 +9336,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mussarela em pedaco girolanda quilo"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-em-pedaco-president-quilo.jpg",
+   "produto": "Queijo Mussarela em Pedaço Président quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela em pedaco president quilo"
    ]
   },
   {
@@ -9528,6 +9553,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mussarela ralada aurora quilo"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-ralada-soberano-quilo.jpg",
+   "produto": "Queijo Mussarela Ralada Soberano quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela ralada soberano quilo"
    ]
   },
   {
