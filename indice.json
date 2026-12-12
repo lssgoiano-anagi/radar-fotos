@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-11 13:02",
- "total": 1442,
+ "atualizado": "2026-12-12 05:11",
+ "total": 1449,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -48,6 +48,14 @@
    "tamanho": "",
    "outros_nomes": [
     "acem bovino friboi sem osso resfriado pedaco"
+   ]
+  },
+  {
+   "arquivo": "achocol-toddy-em-po-original-750g.jpg",
+   "produto": "Achocol.Toddy Em Po Original 750G",
+   "tamanho": "750 g",
+   "outros_nomes": [
+    "achocol.toddy em po original 750g"
    ]
   },
   {
@@ -2471,6 +2479,14 @@
    ]
   },
   {
+   "arquivo": "cebola.jpg",
+   "produto": "Cebola",
+   "tamanho": "",
+   "outros_nomes": [
+    "cebola"
+   ]
+  },
+  {
    "arquivo": "cereja-em-calda-predilecta-100g.jpg",
    "produto": "Cereja em Calda Predilecta 100G",
    "tamanho": "100 g",
@@ -4053,6 +4069,14 @@
    ]
   },
   {
+   "arquivo": "empanado-seara-recheado-presunto-e-queijo-110g.jpg",
+   "produto": "Empanado Seara Recheado Presunto e Queijo 110g",
+   "tamanho": "110 g",
+   "outros_nomes": [
+    "empanado seara recheado presunto e queijo 110g"
+   ]
+  },
+  {
    "arquivo": "energetico-baly-uva-verde-250ml.jpg",
    "produto": "Energético Baly Uva Verde 250ml",
    "tamanho": "250 ml",
@@ -5415,6 +5439,14 @@
    ]
   },
   {
+   "arquivo": "iogurte-itambe-integral-natural-milk-pote-450g.jpg",
+   "produto": "Iogurte Itambé Integral Natural Milk Pote 450g",
+   "tamanho": "450 g",
+   "outros_nomes": [
+    "iogurte itambe integral natural milk pote 450g"
+   ]
+  },
+  {
    "arquivo": "iogurte-itambe-morango-100g.jpg",
    "produto": "Iogurte Itambé Morango 100g",
    "tamanho": "100 g",
@@ -5871,7 +5903,9 @@
    "tamanho": "500 ml",
    "outros_nomes": [
     "lava loucas ype 500ml",
-    "lava loucas liquido neutro ype squeeze 500ml"
+    "lava loucas liquido neutro ype squeeze 500ml",
+    "lava loucas liquido clear ype squeeze 500ml",
+    "lava loucas liquido maca ype squeeze 500ml"
    ]
   },
   {
@@ -6583,6 +6617,14 @@
    "outros_nomes": [
     "macarrao barilla com ovos r 500g",
     "macarrao barilla c ovos espaguete 8 pacote 500g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-caseiro-da-roz-gravata-500g.jpg",
+   "produto": "Macarrão Caseiro Da Roz Gravata 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao caseiro da roz gravata 500g"
    ]
   },
   {
@@ -10704,6 +10746,14 @@
    ]
   },
   {
+   "arquivo": "saco-de-lixo-bulnez-reforcado-30l-30-un.jpg",
+   "produto": "Saco de Lixo Bulnez Reforçado 30L 30 un",
+   "tamanho": "30000 ml",
+   "outros_nomes": [
+    "saco de lixo bulnez reforcado 30l 30 un"
+   ]
+  },
+  {
    "arquivo": "saco-de-lixo-bulnez-reforcado-50l-30-un.jpg",
    "produto": "Saco de Lixo Bulnez Reforçado 50L 30 un",
    "tamanho": "50000 ml",
@@ -11345,6 +11395,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "steak de frango aurora congelado 100g"
+   ]
+  },
+  {
+   "arquivo": "steak-de-frango-perdigao-100g.jpg",
+   "produto": "Steak De Frango Perdigão 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "steak de frango perdigao 100g"
    ]
   },
   {
