@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-12 13:03",
- "total": 1462,
+ "atualizado": "2026-12-13 05:03",
+ "total": 1464,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1896,6 +1896,14 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "biscoito rosquinha vegano chocolate recheio baunilha rancheiro pacote 90g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-salgadinho-piraque-presunto-100g.jpg",
+   "produto": "Biscoito Salgadinho Piraquê Presunto 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "biscoito salgadinho piraque presunto 100g"
    ]
   },
   {
@@ -6111,6 +6119,14 @@
    ]
   },
   {
+   "arquivo": "leite-em-po-piracanjuba-integral-380g.jpg",
+   "produto": "Leite em Pó Piracanjuba Integral 380g",
+   "tamanho": "380 g",
+   "outros_nomes": [
+    "leite em po piracanjuba integral 380g"
+   ]
+  },
+  {
    "arquivo": "leite-fazenda-bela-vista-a2-integral-1l.jpg",
    "produto": "Leite Fazenda Bela Vista A2 Integral 1L",
    "tamanho": "1000 ml",
@@ -7585,7 +7601,8 @@
    "produto": "Molho De Tomate Tradicional Fugini Sachê 300G",
    "tamanho": "300 g",
    "outros_nomes": [
-    "molho de tomate tradicional fugini sache 300g"
+    "molho de tomate tradicional fugini sache 300g",
+    "molho de tomate fugini tradicional sache 300g"
    ]
   },
   {
