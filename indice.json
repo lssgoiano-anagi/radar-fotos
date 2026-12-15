@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-14 13:04",
- "total": 1475,
+ "atualizado": "2026-12-15 05:12",
+ "total": 1478,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -468,6 +468,14 @@
    "tamanho": "5000 ml",
    "outros_nomes": [
     "agua sanitaria zupp 5l"
+   ]
+  },
+  {
+   "arquivo": "alho-a-granel.jpg",
+   "produto": "Alho A Granel",
+   "tamanho": "",
+   "outros_nomes": [
+    "alho a granel"
    ]
   },
   {
@@ -5999,6 +6007,14 @@
    ]
   },
   {
+   "arquivo": "lava-roupa-em-po-omo-lavagem-perfeita-caixa-1-4kg.jpg",
+   "produto": "Lava-Roupa em Pó Omo Lavagem Perfeita Caixa 1,4kg",
+   "tamanho": "1400 g",
+   "outros_nomes": [
+    "lava roupa em po omo lavagem perfeita caixa 1,4kg"
+   ]
+  },
+  {
    "arquivo": "lava-roupas-em-po-home-care-1-6kg.jpg",
    "produto": "Lava-Roupas em Pó Home Care 1.6Kg",
    "tamanho": "1600 g",
@@ -9021,6 +9037,14 @@
    ]
   },
   {
+   "arquivo": "presunto-cozido-fatiado-perdigao-quilo.jpg",
+   "produto": "Presunto Cozido Fatiado Perdigão quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto cozido fatiado perdigao quilo"
+   ]
+  },
+  {
    "arquivo": "presunto-cozido-fatiado-sadia-soltissimo-200g.jpg",
    "produto": "Presunto Cozido Fatiado Sadia Soltíssimo 200g",
    "tamanho": "200 g",
@@ -10674,7 +10698,8 @@
    "produto": "Sabonete Em Barra Original Dove Caixa 90G",
    "tamanho": "90 g",
    "outros_nomes": [
-    "sabonete em barra original dove caixa 90g"
+    "sabonete em barra original dove caixa 90g",
+    "sabonete dove original 4x90g"
    ]
   },
   {
