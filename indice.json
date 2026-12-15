@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-15 09:04",
- "total": 1478,
+ "atualizado": "2026-12-15 13:03",
+ "total": 1490,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1192,7 +1192,8 @@
    "tamanho": "2000 g",
    "outros_nomes": [
     "batata palito uai congelada 2kg",
-    "batata uai 2kg"
+    "batata uai 2kg",
+    "batata uai congelada palito 2kg"
    ]
   },
   {
@@ -2263,6 +2264,14 @@
    ]
   },
   {
+   "arquivo": "caixa-de-pizza-sao-jose-n-35-25-un.jpg",
+   "produto": "Caixa de Pizza São José nº 35 · 25 un",
+   "tamanho": "",
+   "outros_nomes": [
+    "caixa de pizza sao jose n 35 25 un"
+   ]
+  },
+  {
    "arquivo": "caixa-para-pizza-sao-jose-n-35-25-unidades.jpg",
    "produto": "Caixa para Pizza São José Nº 35 25 unidades",
    "tamanho": "",
@@ -2532,7 +2541,8 @@
    "produto": "Cerveja Amstel 269ml",
    "tamanho": "269 ml",
    "outros_nomes": [
-    "cerveja amstel 269ml"
+    "cerveja amstel 269ml",
+    "cerveja amstel 269ml gelada ou natural"
    ]
   },
   {
@@ -2584,6 +2594,14 @@
    "tamanho": "350 ml",
    "outros_nomes": [
     "cerveja antarctica original pilsen lata 350ml"
+   ]
+  },
+  {
+   "arquivo": "cerveja-bavaria-350ml-gelada-ou-natural.jpg",
+   "produto": "Cerveja Bavaria 350ml · gelada ou natural",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja bavaria 350ml gelada ou natural"
    ]
   },
   {
@@ -3190,7 +3208,8 @@
    "tamanho": "200 ml",
    "outros_nomes": [
     "copo descartavel 200ml copoflex caixa com 2.500 unidades",
-    "copo descartavel copoflex 200ml caixa com 2.500 unidades"
+    "copo descartavel copoflex 200ml caixa com 2.500 unidades",
+    "copo copoflex 200ml caixa 2.500 un"
    ]
   },
   {
@@ -3248,6 +3267,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "cream cheese polenghi 150g"
+   ]
+  },
+  {
+   "arquivo": "cream-cracker-fortaleza-350g.jpg",
+   "produto": "Cream Cracker Fortaleza · 350g",
+   "tamanho": "350 g",
+   "outros_nomes": [
+    "cream cracker fortaleza 350g"
    ]
   },
   {
@@ -4271,7 +4298,8 @@
    "tamanho": "",
    "outros_nomes": [
     "esponja de aco assolan",
-    "esponja assolan aco c 08 45g 10"
+    "esponja assolan aco c 08 45g 10",
+    "esponja assolan de aco"
    ]
   },
   {
@@ -4320,7 +4348,8 @@
    "produto": "Extrato de Tomate Elefante Só Tomate Pote 300g",
    "tamanho": "300 g",
    "outros_nomes": [
-    "extrato de tomate elefante so tomate pote 300g"
+    "extrato de tomate elefante so tomate pote 300g",
+    "extrato elefante tomate 300g"
    ]
   },
   {
@@ -4481,7 +4510,8 @@
    "produto": "Farinha de Trigo Mattos 1kg",
    "tamanho": "1000 g",
    "outros_nomes": [
-    "farinha de trigo mattos 1kg"
+    "farinha de trigo mattos 1kg",
+    "farinha mattos de trigo 1kg"
    ]
   },
   {
@@ -4653,7 +4683,8 @@
    "produto": "Feijão Carioca Titular 1Kg",
    "tamanho": "1000 g",
    "outros_nomes": [
-    "feijao carioca titular 1kg"
+    "feijao carioca titular 1kg",
+    "feijao titular carioca tipo 1 1kg"
    ]
   },
   {
@@ -5995,7 +6026,8 @@
     "lava loucas ype 500ml",
     "lava loucas liquido neutro ype squeeze 500ml",
     "lava loucas liquido clear ype squeeze 500ml",
-    "lava loucas liquido maca ype squeeze 500ml"
+    "lava loucas liquido maca ype squeeze 500ml",
+    "lava loucas ype fragrancias 500ml"
    ]
   },
   {
@@ -6053,7 +6085,8 @@
    "produto": "Lava-roupas Geo 2,2kg",
    "tamanho": "2200 g",
    "outros_nomes": [
-    "lava roupas geo 2,2kg"
+    "lava roupas geo 2,2kg",
+    "lava roupas geo em po 2,2kg"
    ]
   },
   {
@@ -6062,7 +6095,8 @@
    "tamanho": "800 g",
    "outros_nomes": [
     "lava roupas ki joia 800g",
-    "lava roupas em po ki joia 800g"
+    "lava roupas em po ki joia 800g",
+    "lava roupas ki joia em po 800g"
    ]
   },
   {
@@ -6219,7 +6253,8 @@
    "produto": "Leite Integral Triângulo 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "leite integral triangulo 1l"
+    "leite integral triangulo 1l",
+    "leite triangulo integral 1l"
    ]
   },
   {
@@ -6373,7 +6408,8 @@
    "produto": "Leite Zero Lactose Triângulo 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "leite zero lactose triangulo 1l"
+    "leite zero lactose triangulo 1l",
+    "leite triangulo zero lactose 1l"
    ]
   },
   {
@@ -6733,6 +6769,14 @@
    "outros_nomes": [
     "macarrao barilla com ovos r 500g",
     "macarrao barilla c ovos espaguete 8 pacote 500g"
+   ]
+  },
+  {
+   "arquivo": "macarrao-california-todos-os-cortes-500g.jpg",
+   "produto": "Macarrão Califórnia Todos os cortes · 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "macarrao california todos os cortes 500g"
    ]
   },
   {
@@ -7281,7 +7325,8 @@
    "tamanho": "",
    "outros_nomes": [
     "marmitex de isopor com tampa copoplast, com 100 unidades",
-    "marmitex de isopor copoplast 100 unidades"
+    "marmitex de isopor copoplast 100 unidades",
+    "marmitex copoplast isopor 100 unidades"
    ]
   },
   {
@@ -7339,7 +7384,8 @@
    "produto": "Milho em Conserva Olé 170g",
    "tamanho": "170 g",
    "outros_nomes": [
-    "milho em conserva ole 170g"
+    "milho em conserva ole 170g",
+    "milho ole em conserva 170g"
    ]
   },
   {
@@ -7534,7 +7580,8 @@
    "produto": "Molho de Tomate Dez 300g Tradicional",
    "tamanho": "300 g",
    "outros_nomes": [
-    "molho de tomate dez 300g tradicional"
+    "molho de tomate dez 300g tradicional",
+    "molho dez tradicional 300g"
    ]
   },
   {
@@ -8089,6 +8136,14 @@
    ]
   },
   {
+   "arquivo": "palmito-belo-monte-acaizeiro-inteiro-300g.jpg",
+   "produto": "Palmito Belo Monte Açaizeiro inteiro · 300g",
+   "tamanho": "300 g",
+   "outros_nomes": [
+    "palmito belo monte acaizeiro inteiro 300g"
+   ]
+  },
+  {
    "arquivo": "palmito-de-acai-inteiro-imperador-300g.jpg",
    "produto": "Palmito de Açaí Inteiro Imperador 300G",
    "tamanho": "300 g",
@@ -8201,6 +8256,14 @@
    ]
   },
   {
+   "arquivo": "pao-de-forma-di-napoli-light-com-9-cereais-400g.jpg",
+   "produto": "Pão de Forma Di Napoli Light com 9 Cereais 400g",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "pao de forma di napoli light com 9 cereais 400g"
+   ]
+  },
+  {
    "arquivo": "pao-de-forma-di-napoli-tradicional-450g.jpg",
    "produto": "Pão de Forma Di Napoli Tradicional 450g",
    "tamanho": "450 g",
@@ -8302,7 +8365,8 @@
    "produto": "Pão de Forma Trigostoso Tradicional 450g",
    "tamanho": "450 g",
    "outros_nomes": [
-    "pao de forma trigostoso tradicional 450g"
+    "pao de forma trigostoso tradicional 450g",
+    "pao de forma trigostoso 450g"
    ]
   },
   {
@@ -8928,6 +8992,14 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "pipoca de micro ondas velly 90g"
+   ]
+  },
+  {
+   "arquivo": "pira-kids-bebida-lactea-200ml.jpg",
+   "produto": "Pira Kids Bebida láctea · 200ml",
+   "tamanho": "200 ml",
+   "outros_nomes": [
+    "pira kids bebida lactea 200ml"
    ]
   },
   {
@@ -9608,6 +9680,14 @@
    ]
   },
   {
+   "arquivo": "queijo-mussarela-maralac-peca-inteira.jpg",
+   "produto": "Queijo Mussarela Maralac Peça inteira",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela maralac peca inteira"
+   ]
+  },
+  {
    "arquivo": "queijo-mussarela-maxima-fatiado.jpg",
    "produto": "Queijo Mussarela Máxima Fatiado",
    "tamanho": "",
@@ -9737,6 +9817,14 @@
    ]
   },
   {
+   "arquivo": "queijo-ralado-leitbom-50g.jpg",
+   "produto": "Queijo Ralado Leitbom 50g",
+   "tamanho": "50 g",
+   "outros_nomes": [
+    "queijo ralado leitbom 50g"
+   ]
+  },
+  {
    "arquivo": "queijo-ralado-parmesao-gran-romano-fiapo-40g.jpg",
    "produto": "Queijo Ralado Parmesão Gran Romano Fiapo 40g",
    "tamanho": "40 g",
@@ -9765,7 +9853,8 @@
    "produto": "Ração para Cães Titus 25kg",
    "tamanho": "25000 g",
    "outros_nomes": [
-    "racao para caes titus 25kg"
+    "racao para caes titus 25kg",
+    "racao titus para caes 25kg"
    ]
   },
   {
@@ -10181,7 +10270,8 @@
    "produto": "Rosquinha de Coco Rancheiro 600g",
    "tamanho": "600 g",
    "outros_nomes": [
-    "rosquinha de coco rancheiro 600g"
+    "rosquinha de coco rancheiro 600g",
+    "rosquinha rancheiro de coco 600g"
    ]
   },
   {
@@ -10652,6 +10742,14 @@
    ]
   },
   {
+   "arquivo": "sabonete-em-barra-lifebel-atracao-80g.jpg",
+   "produto": "Sabonete em Barra Lifebel Atração 80g",
+   "tamanho": "80 g",
+   "outros_nomes": [
+    "sabonete em barra lifebel atracao 80g"
+   ]
+  },
+  {
    "arquivo": "sabonete-em-barra-lifebel-sensual-80g.jpg",
    "produto": "Sabonete em Barra Lifebel Sensual 80g",
    "tamanho": "80 g",
@@ -10950,6 +11048,14 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "sabonetephebo amazonian 90g"
+   ]
+  },
+  {
+   "arquivo": "saboroso-mistura-lactea-condensada-395g.jpg",
+   "produto": "Saboroso Mistura Láctea Condensada · 395g",
+   "tamanho": "395 g",
+   "outros_nomes": [
+    "saboroso mistura lactea condensada 395g"
    ]
   },
   {
@@ -11508,6 +11614,14 @@
    ]
   },
   {
+   "arquivo": "shampoo-seda-colageno-e-vitamina-c-300ml.jpg",
+   "produto": "Shampoo Seda Colágeno e Vitamina C 300ml",
+   "tamanho": "300 ml",
+   "outros_nomes": [
+    "shampoo seda colageno e vitamina c 300ml"
+   ]
+  },
+  {
    "arquivo": "shampoo-seda-e-crescimento-300ml.jpg",
    "produto": "Shampoo Seda E Crescimento 300ML",
    "tamanho": "300 ml",
@@ -11666,7 +11780,8 @@
    "produto": "Suco de Uva Integral Aliança 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "suco de uva integral alianca 1l"
+    "suco de uva integral alianca 1l",
+    "suco alianca uva integral 1l"
    ]
   },
   {
@@ -11770,7 +11885,8 @@
    "produto": "Suco Nutrinectar 1L Sabores",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "suco nutrinectar 1l sabores"
+    "suco nutrinectar 1l sabores",
+    "suco nutrinectar sabores 1l"
    ]
   },
   {
