@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-16 05:14",
- "total": 1501,
+ "atualizado": "2026-12-16 09:09",
+ "total": 1507,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -381,6 +381,14 @@
    ]
   },
   {
+   "arquivo": "agua-sanitaria-oeste-2l.jpg",
+   "produto": "Água Sanitária Oeste 2L",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "agua sanitaria oeste 2l"
+   ]
+  },
+  {
    "arquivo": "agua-sanitaria-proeza-2l.jpg",
    "produto": "Água Sanitária Proeza 2L",
    "tamanho": "2000 ml",
@@ -467,7 +475,8 @@
    "produto": "Água Sanitária Zupp 5l",
    "tamanho": "5000 ml",
    "outros_nomes": [
-    "agua sanitaria zupp 5l"
+    "agua sanitaria zupp 5l",
+    "agua sanitaria zupp tradicional 5l"
    ]
   },
   {
@@ -3786,7 +3795,8 @@
    "produto": "Desinfetante Bak Ypê Lavanda 2L",
    "tamanho": "2000 ml",
    "outros_nomes": [
-    "desinfetante bak ype lavanda 2l"
+    "desinfetante bak ype lavanda 2l",
+    "desinfetante ype bak 2l"
    ]
   },
   {
@@ -4326,6 +4336,14 @@
    "tamanho": "45 g",
    "outros_nomes": [
     "esponja aco bombril eco 45g 6 unidades"
+   ]
+  },
+  {
+   "arquivo": "esponja-condor-multiuso-leve-4-e-pague-3.jpg",
+   "produto": "Esponja Condor Multiuso (Leve 4 e Pague 3)",
+   "tamanho": "",
+   "outros_nomes": [
+    "esponja condor multiuso leve 4 e pague 3"
    ]
   },
   {
@@ -5310,7 +5328,8 @@
    "produto": "Guardanapo de Papel Mili Bistrô Folha Dupla 23X22cm com 50 Unidades",
    "tamanho": "",
    "outros_nomes": [
-    "guardanapo de papel mili bistro folha dupla 23x22cm com 50 unidades"
+    "guardanapo de papel mili bistro folha dupla 23x22cm com 50 unidades",
+    "guardanapo mili folha dupla 23x22,5cm"
    ]
   },
   {
@@ -5626,6 +5645,14 @@
    "tamanho": "170 g",
    "outros_nomes": [
     "iogurte itambe morango 170g"
+   ]
+  },
+  {
+   "arquivo": "iogurte-itambe-vitamina-100g.jpg",
+   "produto": "Iogurte Itambé Vitamina 100g",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "iogurte itambe vitamina 100g"
    ]
   },
   {
@@ -6100,11 +6127,27 @@
    ]
   },
   {
+   "arquivo": "lava-roupas-em-po-brilhante-caixa-2-2kg.jpg",
+   "produto": "Lava-Roupas em Pó Brilhante Caixa 2,2KG",
+   "tamanho": "2200 g",
+   "outros_nomes": [
+    "lava roupas em po brilhante caixa 2,2kg"
+   ]
+  },
+  {
    "arquivo": "lava-roupas-em-po-home-care-1-6kg.jpg",
    "produto": "Lava-Roupas em Pó Home Care 1.6Kg",
    "tamanho": "1600 g",
    "outros_nomes": [
     "lava roupas em po home care 1.6kg"
+   ]
+  },
+  {
+   "arquivo": "lava-roupas-em-po-minuano-2-2kg.jpg",
+   "produto": "Lava-Roupas em Pó Minuano 2,2KG",
+   "tamanho": "2200 g",
+   "outros_nomes": [
+    "lava roupas em po minuano 2,2kg"
    ]
   },
   {
@@ -6513,6 +6556,14 @@
    "tamanho": "500 ml",
    "outros_nomes": [
     "limpador multiuso uau lavanda leve pague 500ml"
+   ]
+  },
+  {
+   "arquivo": "limpador-multiuso-veja-gold-500ml.jpg",
+   "produto": "Limpador Multiuso Veja Gold 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "limpador multiuso veja gold 500ml"
    ]
   },
   {
@@ -8721,7 +8772,8 @@
    "produto": "Papel Higiênico Mili Neutro Folha Dupla 30m com 12 Unidades",
    "tamanho": "",
    "outros_nomes": [
-    "papel higienico mili neutro folha dupla 30m com 12 unidades"
+    "papel higienico mili neutro folha dupla 30m com 12 unidades",
+    "papel higienico mili neutro folha dupla leve 12 e pague 11 30m"
    ]
   },
   {
