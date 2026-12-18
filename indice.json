@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-18 09:03",
- "total": 1538,
+ "atualizado": "2026-12-18 13:02",
+ "total": 1541,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -764,6 +764,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "apresuntado perdigao fatiado a vacuo 200g"
+   ]
+  },
+  {
+   "arquivo": "apresuntado-perdigao-retangular-inteiro.jpg",
+   "produto": "Apresuntado Perdigão Retangular Inteiro",
+   "tamanho": "",
+   "outros_nomes": [
+    "apresuntado perdigao retangular inteiro"
    ]
   },
   {
@@ -10245,6 +10253,14 @@
    ]
   },
   {
+   "arquivo": "refrigerante-coca-cola-pet-600ml.jpg",
+   "produto": "Refrigerante Coca-Cola Pet 600ml",
+   "tamanho": "600 ml",
+   "outros_nomes": [
+    "refrigerante coca cola pet 600ml"
+   ]
+  },
+  {
    "arquivo": "refrigerante-coca-cola-sem-acucar-lata-350ml.jpg",
    "produto": "Refrigerante Coca-Cola sem Açúcar Lata 350ml",
    "tamanho": "350 ml",
@@ -10282,6 +10298,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "refrigerante coca cola sem acucar pet 2l"
+   ]
+  },
+  {
+   "arquivo": "refrigerante-coca-cola-sem-acucar-pet-600ml.jpg",
+   "produto": "Refrigerante Coca-Cola sem Açúcar Pet 600ml",
+   "tamanho": "600 ml",
+   "outros_nomes": [
+    "refrigerante coca cola sem acucar pet 600ml"
    ]
   },
   {
