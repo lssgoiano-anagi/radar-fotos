@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-18 13:02",
- "total": 1541,
+ "atualizado": "2026-12-19 05:04",
+ "total": 1546,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2394,6 +2394,14 @@
    ]
   },
   {
+   "arquivo": "carne-bovina-em-cubos-swift-panela-500g.jpg",
+   "produto": "Carne Bovina em Cubos Swift Panela 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "carne bovina em cubos swift panela 500g"
+   ]
+  },
+  {
    "arquivo": "carne-bovina-file-mignon-em-medalhao-swift-congelada-1kg.jpg",
    "produto": "Carne Bovina Filé Mignon em Medalhão Swift Congelada 1kg",
    "tamanho": "1000 g",
@@ -3011,6 +3019,14 @@
    "tamanho": "2000 g",
    "outros_nomes": [
     "chocolate em po qualimax 50 cacau 2kg"
+   ]
+  },
+  {
+   "arquivo": "chocolate-harald-melken-meio-amargo-500g.jpg",
+   "produto": "Chocolate Harald Melken Meio amargo 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "chocolate harald melken meio amargo 500g"
    ]
   },
   {
@@ -5084,6 +5100,14 @@
    "tamanho": "",
    "outros_nomes": [
     "filezinho sassami super frango congelado"
+   ]
+  },
+  {
+   "arquivo": "filezinho-sassami-super-frango-pacote-1kg.jpg",
+   "produto": "Filezinho Sassami Super Frango Pacote 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "filezinho sassami super frango pacote 1kg"
    ]
   },
   {
@@ -8491,6 +8515,14 @@
    ]
   },
   {
+   "arquivo": "pao-de-forma-bauducco-integral-390g.jpg",
+   "produto": "Pão de Forma Bauducco Integral 390g",
+   "tamanho": "390 g",
+   "outros_nomes": [
+    "pao de forma bauducco integral 390g"
+   ]
+  },
+  {
    "arquivo": "pao-de-forma-bulnez-tradicional-400g.jpg",
    "produto": "Pão de Forma Bulnez Tradicional 400g",
    "tamanho": "400 g",
@@ -9907,6 +9939,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mussarela fatiado tirolez quilo"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-galbani-fatiado-150g.jpg",
+   "produto": "Queijo Mussarela Galbani Fatiado 150g",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mussarela galbani fatiado 150g"
    ]
   },
   {
