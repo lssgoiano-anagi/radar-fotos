@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-19 13:02",
- "total": 1548,
+ "atualizado": "2026-12-20 05:02",
+ "total": 1551,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -6237,6 +6237,14 @@
    ]
   },
   {
+   "arquivo": "lava-loucas-liquido-minuano-marine-squeeze-500ml.jpg",
+   "produto": "Lava-Louças Líquido Minuano Marine Squeeze 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "lava loucas liquido minuano marine squeeze 500ml"
+   ]
+  },
+  {
    "arquivo": "lava-loucas-liquido-minuano-neutro-squeeze-500ml.jpg",
    "produto": "Lava-Louças Líquido Minuano Neutro Squeeze 500ml",
    "tamanho": "500 ml",
@@ -8085,6 +8093,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "nectar adoralle pessego light 1l"
+   ]
+  },
+  {
+   "arquivo": "nectar-adoralle-uva-light-1l.jpg",
+   "produto": "Néctar Adoralle Uva Light 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "nectar adoralle uva light 1l"
    ]
   },
   {
@@ -10132,6 +10148,14 @@
    "tamanho": "",
    "outros_nomes": [
     "queijo mussarela ralada aurora quilo"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-ralada-girolanda-quilo.jpg",
+   "produto": "Queijo Mussarela Ralada Girolanda quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela ralada girolanda quilo"
    ]
   },
   {
