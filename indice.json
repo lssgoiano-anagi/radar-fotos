@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-21 13:03",
- "total": 1555,
+ "atualizado": "2026-12-22 05:04",
+ "total": 1558,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2508,6 +2508,14 @@
    ]
   },
   {
+   "arquivo": "carne-bovina-patinho-sem-osso-reserva-resfriada-quilo.jpg",
+   "produto": "Carne Bovina Patinho sem Osso Reserva Resfriada Quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "carne bovina patinho sem osso reserva resfriada quilo"
+   ]
+  },
+  {
    "arquivo": "carne-bovina-rabo-reserva-resfriada-quilo.jpg",
    "produto": "Carne Bovina Rabo Reserva Resfriada quilo",
    "tamanho": "",
@@ -3052,6 +3060,14 @@
    "tamanho": "2000 g",
    "outros_nomes": [
     "chocolate em po qualimax 50 cacau 2kg"
+   ]
+  },
+  {
+   "arquivo": "chocolate-harald-melken-branco-500g.jpg",
+   "produto": "Chocolate Harald Melken Branco 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "chocolate harald melken branco 500g"
    ]
   },
   {
@@ -6634,7 +6650,8 @@
    "produto": "Leite Longa Vida Tirol Integral 1L",
    "tamanho": "1000 ml",
    "outros_nomes": [
-    "leite longa vida tirol integral 1l"
+    "leite longa vida tirol integral 1l",
+    "leite tirol integral 1l"
    ]
   },
   {
@@ -8151,6 +8168,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "nectar la fruit uva 1l"
+   ]
+  },
+  {
+   "arquivo": "nectar-la-fruit-uva-light-1l.jpg",
+   "produto": "Néctar La Fruit Uva Light 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "nectar la fruit uva light 1l"
    ]
   },
   {
