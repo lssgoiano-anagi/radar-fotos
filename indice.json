@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-22 13:03",
- "total": 1559,
+ "atualizado": "2026-12-23 05:10",
+ "total": 1564,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -4177,6 +4177,14 @@
    ]
   },
   {
+   "arquivo": "detergente-proeza-coco-500ml.jpg",
+   "produto": "Detergente Proeza Coco 500Ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente proeza coco 500ml"
+   ]
+  },
+  {
    "arquivo": "detergente-ype-capim-limao-500ml.jpg",
    "produto": "Detergente Ypê Capim Limão 500ml",
    "tamanho": "500 ml",
@@ -4541,7 +4549,8 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "extrato de tomate elefante so tomate pote 300g",
-    "extrato elefante tomate 300g"
+    "extrato elefante tomate 300g",
+    "extrato de tomate elefante tradicional 300g"
    ]
   },
   {
@@ -6278,6 +6287,14 @@
    ]
   },
   {
+   "arquivo": "lava-loucas-liquido-minuano-coco-squeeze-500ml.jpg",
+   "produto": "Lava-Louças Líquido Minuano Coco Squeeze 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "lava loucas liquido minuano coco squeeze 500ml"
+   ]
+  },
+  {
    "arquivo": "lava-loucas-liquido-minuano-lenon-squeeze-500ml.jpg",
    "produto": "Lava-Louças Líquido Minuano Lenon Squeeze 500ml",
    "tamanho": "500 ml",
@@ -7460,6 +7477,14 @@
    ]
   },
   {
+   "arquivo": "manteiga-italac-com-sal-500g.jpg",
+   "produto": "Manteiga Italac Com Sal 500G",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "manteiga italac com sal 500g"
+   ]
+  },
+  {
    "arquivo": "manteiga-piracanjuba-com-sal-500g.jpg",
    "produto": "Manteiga Piracanjuba com Sal 500g",
    "tamanho": "500 g",
@@ -7767,7 +7792,8 @@
    "produto": "Milho Verde Bonare em Conserva Sachê 170g",
    "tamanho": "170 g",
    "outros_nomes": [
-    "milho verde bonare em conserva sache 170g"
+    "milho verde bonare em conserva sache 170g",
+    "milho verde bonare sache 170g"
    ]
   },
   {
@@ -9825,6 +9851,15 @@
    ]
   },
   {
+   "arquivo": "protetor-diario-carefree.jpg",
+   "produto": "Protetor Diårio Carefree",
+   "tamanho": "",
+   "outros_nomes": [
+    "protetor diario carefree",
+    "protetor diario carefree leve mais e pague menos"
+   ]
+  },
+  {
    "arquivo": "protetor-labial-nivea-4-8g.jpg",
    "produto": "Protetor Labial Nivea 4,8G",
    "tamanho": "5 g",
@@ -9870,6 +9905,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "queijo mucarela itambe fatiada 150g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mucarela-piracanjuba-fatiada-150g.jpg",
+   "produto": "Queijo Muçarela Piracanjuba Fatiada 150G",
+   "tamanho": "150 g",
+   "outros_nomes": [
+    "queijo mucarela piracanjuba fatiada 150g"
    ]
   },
   {
@@ -12665,7 +12708,8 @@
    "produto": "Whisky Johnnie Walker Red Label 750ML",
    "tamanho": "750 ml",
    "outros_nomes": [
-    "whisky johnnie walker red label 750ml"
+    "whisky johnnie walker red label 750ml",
+    "whisky johnnie walker red 750ml"
    ]
   },
   {
