@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-23 09:07",
- "total": 1593,
+ "atualizado": "2026-12-23 13:03",
+ "total": 1594,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2782,19 +2782,12 @@
    ]
   },
   {
-   "arquivo": "cerveja-bavaria-350ml-gelada-ou-natural.jpg",
-   "produto": "Cerveja Bavaria 350ml · gelada ou natural",
-   "tamanho": "350 ml",
-   "outros_nomes": [
-    "cerveja bavaria 350ml gelada ou natural"
-   ]
-  },
-  {
    "arquivo": "cerveja-bavaria-lata-350ml-gelada-ou-natural.jpg",
    "produto": "Cerveja Bavaria Lata · 350ml · gelada ou natural",
    "tamanho": "350 ml",
    "outros_nomes": [
-    "cerveja bavaria lata 350ml gelada ou natural"
+    "cerveja bavaria lata 350ml gelada ou natural",
+    "cerveja bavaria 350ml gelada ou natural"
    ]
   },
   {
@@ -8970,6 +8963,14 @@
    ]
   },
   {
+   "arquivo": "pao-de-forma-tri-gostoso-tradicional-450g.jpg",
+   "produto": "Pão de Forma Tri Gostoso Tradicional 450g",
+   "tamanho": "450 g",
+   "outros_nomes": [
+    "pao de forma tri gostoso tradicional 450g"
+   ]
+  },
+  {
    "arquivo": "pao-de-forma-trigostoso-tradicional-450g.jpg",
    "produto": "Pão de Forma Trigostoso Tradicional 450g",
    "tamanho": "450 g",
@@ -9766,6 +9767,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "presunto cozido fatiado sadia soltissimo 200g"
+   ]
+  },
+  {
+   "arquivo": "presunto-cozido-frico-peca.jpg",
+   "produto": "Presunto Cozido Frico Peça",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto cozido frico peca"
    ]
   },
   {
