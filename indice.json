@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-23 13:03",
- "total": 1594,
+ "atualizado": "2026-12-24 05:06",
+ "total": 1603,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -834,6 +834,14 @@
    "outros_nomes": [
     "arroz branco camil tipo1 5kg",
     "arroz camil tradicional tipo 1 5kg"
+   ]
+  },
+  {
+   "arquivo": "arroz-branco-pureza-tipo-1-5kg.jpg",
+   "produto": "Arroz Branco Pureza Tipo 1 5kg",
+   "tamanho": "5000 g",
+   "outros_nomes": [
+    "arroz branco pureza tipo 1 5kg"
    ]
   },
   {
@@ -2414,6 +2422,30 @@
    ]
   },
   {
+   "arquivo": "cafe-soluvel-nescafe-original-200g.jpg",
+   "produto": "Café Solúvel Nescafé Original 200g",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "cafe soluvel nescafe original 200g"
+   ]
+  },
+  {
+   "arquivo": "cafe-soluvel-nescafe-original-40g.jpg",
+   "produto": "Café Solúvel Nescafé Original 40g",
+   "tamanho": "40 g",
+   "outros_nomes": [
+    "cafe soluvel nescafe original 40g"
+   ]
+  },
+  {
+   "arquivo": "cafe-soluvel-nescafe-tradicao-200g.jpg",
+   "produto": "Café Solúvel Nescafé Tradição 200g",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "cafe soluvel nescafe tradicao 200g"
+   ]
+  },
+  {
    "arquivo": "caixa-de-bombom-amor-carioca-200g.jpg",
    "produto": "Caixa De Bombom Amor Carioca 200G",
    "tamanho": "200 g",
@@ -2912,7 +2944,8 @@
    "outros_nomes": [
     "cerveja heineken lata 350ml",
     "cerveja heineken sleek lager puro malte lata 350ml",
-    "cerveja heineken lager puro malte sleek lata 350ml"
+    "cerveja heineken lager puro malte sleek lata 350ml",
+    "cerveja heineken lager 350ml"
    ]
   },
   {
@@ -4289,6 +4322,14 @@
    ]
   },
   {
+   "arquivo": "detergente-proeza-maca-500ml.jpg",
+   "produto": "Detergente Proeza Maçã 500Ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "detergente proeza maca 500ml"
+   ]
+  },
+  {
    "arquivo": "detergente-ype-capim-limao-500ml.jpg",
    "produto": "Detergente Ypê Capim Limão 500ml",
    "tamanho": "500 ml",
@@ -4512,6 +4553,14 @@
    "tamanho": "500 g",
    "outros_nomes": [
     "ervilha camil 500g"
+   ]
+  },
+  {
+   "arquivo": "ervilha-campo-belo-500g.jpg",
+   "produto": "Ervilha Campo Belo 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "ervilha campo belo 500g"
    ]
   },
   {
@@ -6793,6 +6842,14 @@
    ]
   },
   {
+   "arquivo": "leite-longa-vida-itambe-natural-milk-integral-1l.jpg",
+   "produto": "Leite Longa Vida Itambé Natural Milk Integral 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite longa vida itambe natural milk integral 1l"
+   ]
+  },
+  {
    "arquivo": "leite-longa-vida-paulista-integral-1l.jpg",
    "produto": "Leite Longa Vida Paulista Integral 1L",
    "tamanho": "1000 ml",
@@ -8814,7 +8871,8 @@
    "produto": "Pão de Alho Baguete Zinho Tradicional 300G",
    "tamanho": "300 g",
    "outros_nomes": [
-    "pao de alho baguete zinho tradicional 300g"
+    "pao de alho baguete zinho tradicional 300g",
+    "pao de alho baguete zinho 300g"
    ]
   },
   {
@@ -9450,6 +9508,14 @@
    "tamanho": "20 g",
    "outros_nomes": [
     "paprica defumada kodilar 20g"
+   ]
+  },
+  {
+   "arquivo": "passata-de-tomate-antico-molino-680g.jpg",
+   "produto": "Passata de Tomate Antico Molino 680g",
+   "tamanho": "680 g",
+   "outros_nomes": [
+    "passata de tomate antico molino 680g"
    ]
   },
   {
@@ -12224,6 +12290,14 @@
    "tamanho": "90 g",
    "outros_nomes": [
     "sardinha ralada 88 tomate 90g"
+   ]
+  },
+  {
+   "arquivo": "sardinha-robinson-crusoe-em-oleo-lata-84g.jpg",
+   "produto": "Sardinha Robinson Crusoé em Óleo Lata 84g",
+   "tamanho": "84 g",
+   "outros_nomes": [
+    "sardinha robinson crusoe em oleo lata 84g"
    ]
   },
   {
