@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-24 13:02",
- "total": 1606,
+ "atualizado": "2026-12-25 05:05",
+ "total": 1609,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -5275,6 +5275,14 @@
    ]
   },
   {
+   "arquivo": "file-peito-de-frango-sem-osso-resf-preco-por-quilo-na-bdj.jpg",
+   "produto": "Filé Peito de Frango sem Osso Resf Preço por quilo na bdj",
+   "tamanho": "",
+   "outros_nomes": [
+    "file peito de frango sem osso resf preco por quilo na bdj"
+   ]
+  },
+  {
    "arquivo": "file-tilapia-camponella-ptc-400g.jpg",
    "produto": "File Tilapia Camponella Ptc 400G",
    "tamanho": "400 g",
@@ -6847,6 +6855,14 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "leite longa vida itambe natural milk integral 1l"
+   ]
+  },
+  {
+   "arquivo": "leite-longa-vida-jussara-integral-1l.jpg",
+   "produto": "Leite Longa Vida Jussara Integral 1L",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "leite longa vida jussara integral 1l"
    ]
   },
   {
@@ -8883,6 +8899,14 @@
    ]
   },
   {
+   "arquivo": "panettone-bauducco-400g.jpg",
+   "produto": "Panettone Bauducco 400G",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "panettone bauducco 400g"
+   ]
+  },
+  {
    "arquivo": "pao-de-alho-baguete-zinho-tradicional-300g.jpg",
    "produto": "Pão de Alho Baguete Zinho Tradicional 300G",
    "tamanho": "300 g",
@@ -8896,7 +8920,8 @@
    "produto": "Pão de Forma Bauducco Grãos Clássicos 390g",
    "tamanho": "390 g",
    "outros_nomes": [
-    "pao de forma bauducco graos classicos 390g"
+    "pao de forma bauducco graos classicos 390g",
+    "pao de forma bauducco tradicional 390g"
    ]
   },
   {
@@ -12944,7 +12969,8 @@
    "produto": "Toalha Umedecida Piquitucho 80UND",
    "tamanho": "",
    "outros_nomes": [
-    "toalha umedecida piquitucho 80und"
+    "toalha umedecida piquitucho 80und",
+    "toalha umedecida condic10natm piquitucho 17sml 80und"
    ]
   },
   {
