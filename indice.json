@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-25 13:02",
- "total": 1609,
+ "atualizado": "2026-12-26 05:05",
+ "total": 1612,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1075,6 +1075,14 @@
    ]
   },
   {
+   "arquivo": "azeite-de-oliva-nucete-extra-virgem-500ml.jpg",
+   "produto": "Azeite De Oliva Nucete Extra Virgem 500ML",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "azeite de oliva nucete extra virgem 500ml"
+   ]
+  },
+  {
    "arquivo": "azeite-de-oliva-olave-extra-virgem-500ml.jpg",
    "produto": "Azeite de Oliva Olave Extra Virgem 500ml",
    "tamanho": "500 ml",
@@ -1567,6 +1575,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "biscoito cream cracker belma 600g"
+   ]
+  },
+  {
+   "arquivo": "biscoito-cream-cracker-especial-marilan-pacote-350g.jpg",
+   "produto": "Biscoito Cream Cracker Especial Marilan Pacote 350G",
+   "tamanho": "350 g",
+   "outros_nomes": [
+    "biscoito cream cracker especial marilan pacote 350g"
    ]
   },
   {
@@ -7011,7 +7027,8 @@
    "produto": "Limpador Multiuso Veja Gold 500ML",
    "tamanho": "500 ml",
    "outros_nomes": [
-    "limpador multiuso veja gold 500ml"
+    "limpador multiuso veja gold 500ml",
+    "limpador multiuso original veja gold squeeze 500ml"
    ]
   },
   {
@@ -8567,7 +8584,8 @@
    "outros_nomes": [
     "oleo de soja vila velha 900ml",
     "oleo de soja vila velha pet 900ml",
-    "oleo de soja vila velha pet"
+    "oleo de soja vila velha pet",
+    "oleo de soja vila velha"
    ]
   },
   {
@@ -12427,6 +12445,14 @@
    "tamanho": "400 ml",
    "outros_nomes": [
     "shampoo anticaspa head shoulders anti coceira frasco 400ml"
+   ]
+  },
+  {
+   "arquivo": "shampoo-baruel-baby-suave-frasco-210ml.jpg",
+   "produto": "Shampoo Baruel Baby Suave Frasco 210ml",
+   "tamanho": "210 ml",
+   "outros_nomes": [
+    "shampoo baruel baby suave frasco 210ml"
    ]
   },
   {
