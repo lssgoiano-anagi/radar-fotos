@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-28 09:03",
- "total": 1616,
+ "atualizado": "2026-12-28 13:03",
+ "total": 1617,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -4773,6 +4773,14 @@
    ]
   },
   {
+   "arquivo": "farinha-de-mandioca-caseira-torrada-500g.jpg",
+   "produto": "Farinha de Mandioca Caseira Torrada 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "farinha de mandioca caseira torrada 500g"
+   ]
+  },
+  {
    "arquivo": "farinha-de-mandioca-da-terrinha-fina-3kg.jpg",
    "produto": "Farinha de Mandioca Da Terrinha Fina 3kg",
    "tamanho": "3000 g",
@@ -8762,7 +8770,8 @@
    "produto": "Ovos Caipira Label Rouge com 10 Unidades",
    "tamanho": "",
    "outros_nomes": [
-    "ovos caipira label rouge com 10 unidades"
+    "ovos caipira label rouge com 10 unidades",
+    "ovos caipira label rouge proteine com 10 unidades"
    ]
   },
   {
