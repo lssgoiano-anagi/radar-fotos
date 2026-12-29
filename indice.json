@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-28 13:03",
- "total": 1617,
+ "atualizado": "2026-12-29 05:07",
+ "total": 1622,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -728,6 +728,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "amaciante ype ultra intenso 2l"
+   ]
+  },
+  {
+   "arquivo": "ameixa-nacional.jpg",
+   "produto": "Ameixa Nacional",
+   "tamanho": "",
+   "outros_nomes": [
+    "ameixa nacional"
    ]
   },
   {
@@ -4697,6 +4705,14 @@
    ]
   },
   {
+   "arquivo": "espumante-celebrate-660ml.jpg",
+   "produto": "Espumante Celebrate 660ML",
+   "tamanho": "660 ml",
+   "outros_nomes": [
+    "espumante celebrate 660ml"
+   ]
+  },
+  {
    "arquivo": "extrato-de-tomate-dez-300g.jpg",
    "produto": "Extrato de Tomate Dez 300g",
    "tamanho": "300 g",
@@ -5139,6 +5155,14 @@
    "outros_nomes": [
     "figado de frango resfriado quilo",
     "figado de frango resfriado preco por quilo na bandeja"
+   ]
+  },
+  {
+   "arquivo": "file-de-coxas-e-sobrecoxas-super-frango-com-pele-bandeja-1kg.jpg",
+   "produto": "Filé De Coxas E Sobrecoxas Super Frango Com Pele Bandeja 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "file de coxas e sobrecoxas super frango com pele bandeja 1kg"
    ]
   },
   {
@@ -9750,6 +9774,14 @@
    ]
   },
   {
+   "arquivo": "pessego.jpg",
+   "produto": "Pêssego",
+   "tamanho": "",
+   "outros_nomes": [
+    "pessego"
+   ]
+  },
+  {
    "arquivo": "peta-caseira-200g.jpg",
    "produto": "Peta Caseira 200g",
    "tamanho": "200 g",
@@ -10006,6 +10038,14 @@
    "tamanho": "",
    "outros_nomes": [
     "presunto em cubo sadia quilo"
+   ]
+  },
+  {
+   "arquivo": "presunto-em-cubo-seara-quilo.jpg",
+   "produto": "Presunto em Cubo Seara quilo",
+   "tamanho": "",
+   "outros_nomes": [
+    "presunto em cubo seara quilo"
    ]
   },
   {
@@ -12795,7 +12835,8 @@
    "produto": "Suco De Uva Tinto",
    "tamanho": "",
    "outros_nomes": [
-    "suco de uva tinto"
+    "suco de uva tinto",
+    "suco de uva tinto alianca"
    ]
   },
   {
