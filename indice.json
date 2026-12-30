@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-30 09:03",
- "total": 1644,
+ "atualizado": "2026-12-30 13:03",
+ "total": 1648,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -195,6 +195,14 @@
    "tamanho": "1000 g",
    "outros_nomes": [
     "acucar refinado bulnez 1kg"
+   ]
+  },
+  {
+   "arquivo": "acucar-refinado-cuisine-co-pacote-1kg.jpg",
+   "produto": "Açúcar Refinado Cuisine&Co Pacote 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "acucar refinado cuisine co pacote 1kg"
    ]
   },
   {
@@ -4148,7 +4156,8 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "desinfetante bak ype lavanda 2l",
-    "desinfetante ype bak 2l"
+    "desinfetante ype bak 2l",
+    "desinfetante ype bak lavanda frasco 2l embalagem economica"
    ]
   },
   {
@@ -4962,6 +4971,14 @@
    "tamanho": "5000 g",
    "outros_nomes": [
     "farinha de trigo farina tipo 1 5kg"
+   ]
+  },
+  {
+   "arquivo": "farinha-de-trigo-farina-tradicional-tipo-1-papel-1kg.jpg",
+   "produto": "Farinha de Trigo Farina Tradicional Tipo 1 Papel 1Kg",
+   "tamanho": "1000 g",
+   "outros_nomes": [
+    "farinha de trigo farina tradicional tipo 1 papel 1kg"
    ]
   },
   {
@@ -8837,6 +8854,14 @@
    ]
   },
   {
+   "arquivo": "ovos-branco-cuisine-co-jumbo-com-20-unidade.jpg",
+   "produto": "Ovos Branco Cuisine&Co Jumbo com 20 Unidade",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos branco cuisine co jumbo com 20 unidade"
+   ]
+  },
+  {
    "arquivo": "ovos-branco-da-familia-grande-com-20-unidades.jpg",
    "produto": "Ovos Branco Da Família Grande com 20 Unidades",
    "tamanho": "",
@@ -8971,6 +8996,14 @@
    "tamanho": "",
    "outros_nomes": [
     "ovos mantiqueira happy eggs vermelho com 20 unidades"
+   ]
+  },
+  {
+   "arquivo": "ovos-vermelho-cuisine-co-grande-com-12-unidades.jpg",
+   "produto": "Ovos Vermelho Cuisine&Co Grande com 12 Unidades",
+   "tamanho": "",
+   "outros_nomes": [
+    "ovos vermelho cuisine co grande com 12 unidades"
    ]
   },
   {
