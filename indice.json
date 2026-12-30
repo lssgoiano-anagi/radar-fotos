@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-30 05:09",
- "total": 1642,
+ "atualizado": "2026-12-30 09:03",
+ "total": 1644,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -2191,14 +2191,7 @@
    "produto": "Bombom Lacta ou Nestlé Caixa",
    "tamanho": "",
    "outros_nomes": [
-    "bombom lacta ou nestle caixa"
-   ]
-  },
-  {
-   "arquivo": "bombom-nestle-ou-lacta-caixa.jpg",
-   "produto": "Bombom Nestlé ou Lacta Caixa",
-   "tamanho": "",
-   "outros_nomes": [
+    "bombom lacta ou nestle caixa",
     "bombom nestle ou lacta caixa"
    ]
   },
@@ -3120,6 +3113,14 @@
    "outros_nomes": [
     "cerveja sol sem gluten 350ml",
     "cerveja sol lata sem gluten 350ml gelada ou natural"
+   ]
+  },
+  {
+   "arquivo": "cerveja-stella-artois-pure-gold-350ml.jpg",
+   "produto": "Cerveja Stella Artois Pure Gold 350ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja stella artois pure gold 350ml"
    ]
   },
   {
@@ -7245,6 +7246,14 @@
    ]
   },
   {
+   "arquivo": "linguica-churrasco-super-frango-bacon-ou-queijo.jpg",
+   "produto": "Linguiça Churrasco Super Frango Bacon ou queijo",
+   "tamanho": "",
+   "outros_nomes": [
+    "linguica churrasco super frango bacon ou queijo"
+   ]
+  },
+  {
    "arquivo": "linguica-de-costela-bovina-maturatta-300g.jpg",
    "produto": "Linguiça de Costela Bovina Maturatta 300g",
    "tamanho": "300 g",
@@ -10698,6 +10707,14 @@
    "tamanho": "150 g",
    "outros_nomes": [
     "queijo mussarela itambe zero lactose fatiado 150g"
+   ]
+  },
+  {
+   "arquivo": "queijo-mussarela-ki-sabor-pedaco.jpg",
+   "produto": "Queijo Mussarela Ki-Sabor PEDAÇO",
+   "tamanho": "",
+   "outros_nomes": [
+    "queijo mussarela ki sabor pedaco"
    ]
   },
   {
