@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-29 13:02",
- "total": 1626,
+ "atualizado": "2026-12-30 05:09",
+ "total": 1642,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1107,6 +1107,14 @@
    ]
   },
   {
+   "arquivo": "azeite-de-oliva-quinta-de-viana-extravirgem-portugues-500ml.jpg",
+   "produto": "Azeite de Oliva Quinta de Viana Extravirgem · português · 500ml",
+   "tamanho": "500 ml",
+   "outros_nomes": [
+    "azeite de oliva quinta de viana extravirgem portugues 500ml"
+   ]
+  },
+  {
    "arquivo": "azeitona-preta-azapa-rivoli-200g.jpg",
    "produto": "Azeitona Preta Azapa Rivoli 200g",
    "tamanho": "200 g",
@@ -1398,7 +1406,8 @@
    "produto": "Bebida Láctea Itambé 540G",
    "tamanho": "540 g",
    "outros_nomes": [
-    "bebida lactea itambe 540g"
+    "bebida lactea itambe 540g",
+    "bebida lactea itambe itambe bandeja sabores 540g"
    ]
   },
   {
@@ -1954,7 +1963,8 @@
    "tamanho": "130 g",
    "outros_nomes": [
     "biscoito recheado passatempo chocolate 130g",
-    "biscoito recheado passatempo chocolate"
+    "biscoito recheado passatempo chocolate",
+    "biscoito passatempo recheado chocolate"
    ]
   },
   {
@@ -2002,7 +2012,8 @@
    "produto": "Biscoito Recheado Rancheiro 90g",
    "tamanho": "90 g",
    "outros_nomes": [
-    "biscoito recheado rancheiro 90g"
+    "biscoito recheado rancheiro 90g",
+    "biscoito recheado rancheiro"
    ]
   },
   {
@@ -2173,6 +2184,14 @@
    "tamanho": "251 g",
    "outros_nomes": [
     "bombom lacta favoritos caixa 250,6g"
+   ]
+  },
+  {
+   "arquivo": "bombom-lacta-ou-nestle-caixa.jpg",
+   "produto": "Bombom Lacta ou Nestlé Caixa",
+   "tamanho": "",
+   "outros_nomes": [
+    "bombom lacta ou nestle caixa"
    ]
   },
   {
@@ -2814,6 +2833,14 @@
    ]
   },
   {
+   "arquivo": "cerveja-amstel-lata-350ml-gelada-ou-natural.jpg",
+   "produto": "Cerveja Amstel Lata · 350ml · gelada ou natural",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja amstel lata 350ml gelada ou natural"
+   ]
+  },
+  {
    "arquivo": "cerveja-amstel-ultra-sem-gluten-350ml.jpg",
    "produto": "Cerveja Amstel Ultra Sem Glúten 350ml",
    "tamanho": "350 ml",
@@ -3076,6 +3103,14 @@
    "tamanho": "350 ml",
    "outros_nomes": [
     "cerveja roleta russa sem alcool 350ml"
+   ]
+  },
+  {
+   "arquivo": "cerveja-roma-puro-malte-sleek-350ml.jpg",
+   "produto": "Cerveja Roma Puro Malte Sleek 350ml",
+   "tamanho": "350 ml",
+   "outros_nomes": [
+    "cerveja roma puro malte sleek 350ml"
    ]
   },
   {
@@ -3553,6 +3588,14 @@
    "tamanho": "",
    "outros_nomes": [
     "coxa com sobrecoxa congelada"
+   ]
+  },
+  {
+   "arquivo": "coxao-duro.jpg",
+   "produto": "Coxão Duro",
+   "tamanho": "",
+   "outros_nomes": [
+    "coxao duro"
    ]
   },
   {
@@ -4559,7 +4602,9 @@
    "produto": "Energético Extra Power Tradicional Pet 2L",
    "tamanho": "2000 ml",
    "outros_nomes": [
-    "energetico extra power tradicional pet 2l"
+    "energetico extra power tradicional pet 2l",
+    "energetico extra power 2l original",
+    "energetico extra power pet sabores exceto tradicional 2l"
    ]
   },
   {
@@ -4693,7 +4738,8 @@
    "outros_nomes": [
     "esponja de aco assolan",
     "esponja assolan aco c 08 45g 10",
-    "esponja assolan de aco"
+    "esponja assolan de aco",
+    "esponja de aco assolan pacote 45g"
    ]
   },
   {
@@ -5316,6 +5362,14 @@
    ]
   },
   {
+   "arquivo": "file-de-tilapia-seara-congelado.jpg",
+   "produto": "Filé De Tilåpia Seara Congelado",
+   "tamanho": "",
+   "outros_nomes": [
+    "file de tilapia seara congelado"
+   ]
+  },
+  {
    "arquivo": "file-mignon-bovino-friboi-extra-limpo.jpg",
    "produto": "Filé Mignon Bovino Friboi Extra Limpo",
    "tamanho": "",
@@ -5392,7 +5446,8 @@
    "produto": "Filezinho Sassami Super Frango Congelado",
    "tamanho": "",
    "outros_nomes": [
-    "filezinho sassami super frango congelado"
+    "filezinho sassami super frango congelado",
+    "filezinho sassami super frango"
    ]
   },
   {
@@ -5630,6 +5685,14 @@
    "outros_nomes": [
     "frango inteiro resfriado preco por quilo",
     "pe de frango resfriado preco por quilo"
+   ]
+  },
+  {
+   "arquivo": "frango-inteiro-seara-caipira-nho-bento.jpg",
+   "produto": "Frango Inteiro Seara Caipira Nhô Bento",
+   "tamanho": "",
+   "outros_nomes": [
+    "frango inteiro seara caipira nho bento"
    ]
   },
   {
@@ -6357,7 +6420,8 @@
    "tamanho": "380 g",
    "outros_nomes": [
     "ketchup hellmann s squeeze tradicional 380g",
-    "ketchup hellmann s tradicional squeeze 380g"
+    "ketchup hellmann s tradicional squeeze 380g",
+    "ketchup hellmann s tradicional squeeze 3806"
    ]
   },
   {
@@ -6382,6 +6446,14 @@
    "tamanho": "600 g",
    "outros_nomes": [
     "kibe ou coxinha bonaboca 600g"
+   ]
+  },
+  {
+   "arquivo": "kibe-ou-coxinha-bonaboca-congelado-600g.jpg",
+   "produto": "Kibe ou Coxinha Bonaboca Congelado · 600g",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "kibe ou coxinha bonaboca congelado 600g"
    ]
   },
   {
@@ -6923,6 +6995,14 @@
    ]
   },
   {
+   "arquivo": "leite-longa-vida-integral-italac-tp-il.jpg",
+   "produto": "Leite Longa Vida Integral Italac Tp Il",
+   "tamanho": "",
+   "outros_nomes": [
+    "leite longa vida integral italac tp il"
+   ]
+  },
+  {
    "arquivo": "leite-longa-vida-itambe-integral-com-tampa-1l.jpg",
    "produto": "Leite Longa Vida Itambé Integral com Tampa 1L",
    "tamanho": "1000 ml",
@@ -7042,7 +7122,8 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "leite zero lactose triangulo 1l",
-    "leite triangulo zero lactose 1l"
+    "leite triangulo zero lactose 1l",
+    "leite zero lactose triangulo 1 litro"
    ]
   },
   {
@@ -7389,6 +7470,14 @@
    ]
   },
   {
+   "arquivo": "linguica-toscana-perdigao-queijo-600g.jpg",
+   "produto": "Linguiça Toscana Perdigão Queijo 600g",
+   "tamanho": "600 g",
+   "outros_nomes": [
+    "linguica toscana perdigao queijo 600g"
+   ]
+  },
+  {
    "arquivo": "linguica-toscana-sadia-congelada-5kg.jpg",
    "produto": "Linguiça Toscana Sadia Congelada 5kg",
    "tamanho": "5000 g",
@@ -7450,7 +7539,8 @@
    "produto": "Macarrão Califórnia Todos os cortes · 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "macarrao california todos os cortes 500g"
+    "macarrao california todos os cortes 500g",
+    "macarrao california 500g todos os cortes"
    ]
   },
   {
@@ -7734,7 +7824,8 @@
    "produto": "Maionese Cepêra Tradicional · 500g",
    "tamanho": "500 g",
    "outros_nomes": [
-    "maionese cepera tradicional 500g"
+    "maionese cepera tradicional 500g",
+    "maionese cepera 500g"
    ]
   },
   {
@@ -8192,7 +8283,8 @@
    "produto": "Milho Verde Olé 170g",
    "tamanho": "170 g",
    "outros_nomes": [
-    "milho verde ole 170g"
+    "milho verde ole 170g",
+    "milho verde ole lata 170g"
    ]
   },
   {
@@ -8233,6 +8325,14 @@
    "tamanho": "",
    "outros_nomes": [
     "miolo de acem bovino friboi reserva resfriado"
+   ]
+  },
+  {
+   "arquivo": "mistura-de-leite-condensado-saboroso-395g.jpg",
+   "produto": "Mistura de Leite Condensado Saboroso 395g",
+   "tamanho": "395 g",
+   "outros_nomes": [
+    "mistura de leite condensado saboroso 395g"
    ]
   },
   {
@@ -8305,7 +8405,8 @@
    "tamanho": "300 g",
    "outros_nomes": [
     "molho de tomate dez 300g tradicional",
-    "molho dez tradicional 300g"
+    "molho dez tradicional 300g",
+    "molho de tomate dez tradicional 300g"
    ]
   },
   {
@@ -8622,7 +8723,8 @@
    "produto": "Óleo De Soja Comigo 900Ml",
    "tamanho": "900 ml",
    "outros_nomes": [
-    "oleo de soja comigo 900ml"
+    "oleo de soja comigo 900ml",
+    "oleo de soja vila velha ou comigo pet 900ml"
    ]
   },
   {
@@ -8907,7 +9009,8 @@
    "produto": "Palmito Belo Monte Açaizeiro inteiro · 300g",
    "tamanho": "300 g",
    "outros_nomes": [
-    "palmito belo monte acaizeiro inteiro 300g"
+    "palmito belo monte acaizeiro inteiro 300g",
+    "palmito inteiro belo monte 300g"
    ]
   },
   {
@@ -9005,6 +9108,14 @@
    "outros_nomes": [
     "pao de alho baguete zinho tradicional 300g",
     "pao de alho baguete zinho 300g"
+   ]
+  },
+  {
+   "arquivo": "pao-de-alho-que-isso-uai-400g.jpg",
+   "produto": "Pão de Alho Que Isso Uai 400g",
+   "tamanho": "400 g",
+   "outros_nomes": [
+    "pao de alho que isso uai 400g"
    ]
   },
   {
@@ -9786,7 +9897,8 @@
    "produto": "Pêssego em Calda GB Metades · 450g",
    "tamanho": "450 g",
    "outros_nomes": [
-    "pessego em calda gb metades 450g"
+    "pessego em calda gb metades 450g",
+    "pessego em calda gb metades"
    ]
   },
   {
@@ -10782,6 +10894,14 @@
    ]
   },
   {
+   "arquivo": "racao-para-caes-titus-10-1kg.jpg",
+   "produto": "Ração para Cães Titus 10,1kg",
+   "tamanho": "10100 g",
+   "outros_nomes": [
+    "racao para caes titus 10,1kg"
+   ]
+  },
+  {
    "arquivo": "racao-para-caes-titus-25kg.jpg",
    "produto": "Ração para Cães Titus 25kg",
    "tamanho": "25000 g",
@@ -11205,6 +11325,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "requeijao cremoso light itacolomy copo 200g"
+   ]
+  },
+  {
+   "arquivo": "requeijao-cremoso-tirolez-200g.jpg",
+   "produto": "Requeijäo Cremoso Tirolez 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "requeijao cremoso tirolez 200g"
    ]
   },
   {
@@ -12270,7 +12398,8 @@
    "produto": "Salame Italiano Perdigão Fatiado",
    "tamanho": "",
    "outros_nomes": [
-    "salame italiano perdigao fatiado"
+    "salame italiano perdigao fatiado",
+    "salame italiano fatiado"
    ]
   },
   {
@@ -12851,7 +12980,8 @@
    "tamanho": "1000 ml",
    "outros_nomes": [
     "suco de uva integral alianca 1l",
-    "suco alianca uva integral 1l"
+    "suco alianca uva integral 1l",
+    "suco de uva integral alianca 1 litro"
    ]
   },
   {
@@ -13217,6 +13347,22 @@
    "tamanho": "78 g",
    "outros_nomes": [
     "wafer rancheiro 78g"
+   ]
+  },
+  {
+   "arquivo": "wafer-rancheiro.jpg",
+   "produto": "Wafer Rancheiro",
+   "tamanho": "",
+   "outros_nomes": [
+    "wafer rancheiro"
+   ]
+  },
+  {
+   "arquivo": "whisky-johnnie-walker-red-label-1-litro.jpg",
+   "produto": "Whisky Johnnie Walker Red Label 1 litro",
+   "tamanho": "1000 ml",
+   "outros_nomes": [
+    "whisky johnnie walker red label 1 litro"
    ]
   },
   {
