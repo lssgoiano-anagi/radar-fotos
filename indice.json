@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-30 13:03",
- "total": 1648,
+ "atualizado": "2026-12-31 05:07",
+ "total": 1658,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -1326,6 +1326,14 @@
    ]
   },
   {
+   "arquivo": "batata-bem-brasil-air-fryer-7006.jpg",
+   "produto": "Batata Bem Brasil Air Fryer (7006)",
+   "tamanho": "",
+   "outros_nomes": [
+    "batata bem brasil air fryer 7006"
+   ]
+  },
+  {
    "arquivo": "batata-doce-roxa.jpg",
    "produto": "Batata Doce Roxa",
    "tamanho": "",
@@ -2433,6 +2441,14 @@
    ]
   },
   {
+   "arquivo": "cafe-pilao-cafeteria-espresso-500g.jpg",
+   "produto": "Café Pilão Cafeteria Espresso 500g",
+   "tamanho": "500 g",
+   "outros_nomes": [
+    "cafe pilao cafeteria espresso 500g"
+   ]
+  },
+  {
    "arquivo": "cafe-pilao-cafeteria-italiano-500g.jpg",
    "produto": "Café Pilão Cafeteria Italiano 500g",
    "tamanho": "500 g",
@@ -2939,7 +2955,8 @@
    "produto": "Cerveja Budweiser American Lager Lata 350ml",
    "tamanho": "350 ml",
    "outros_nomes": [
-    "cerveja budweiser american lager lata 350ml"
+    "cerveja budweiser american lager lata 350ml",
+    "cerveja budweiser lata 350ml"
    ]
   },
   {
@@ -3677,6 +3694,14 @@
    "tamanho": "200 g",
    "outros_nomes": [
     "creme culinario vegetal damare 200g"
+   ]
+  },
+  {
+   "arquivo": "creme-de-avela-nutella-11.jpg",
+   "produto": "Creme De Avelå Nutella 11",
+   "tamanho": "",
+   "outros_nomes": [
+    "creme de avela nutella 11"
    ]
   },
   {
@@ -5218,6 +5243,14 @@
    "tamanho": "380 g",
    "outros_nomes": [
     "feijao pronto camil carioca 380g"
+   ]
+  },
+  {
+   "arquivo": "fermento-em-po-royal-100g.jpg",
+   "produto": "Fermento Em Pó Royal 100G",
+   "tamanho": "100 g",
+   "outros_nomes": [
+    "fermento em po royal 100g"
    ]
   },
   {
@@ -7867,7 +7900,8 @@
    "produto": "Maionese Hellmann's 500g Tradicional",
    "tamanho": "500 g",
    "outros_nomes": [
-    "maionese hellmann s 500g tradicional"
+    "maionese hellmann s 500g tradicional",
+    "maionese hellmann s pote 500g"
    ]
   },
   {
@@ -9770,6 +9804,14 @@
    "tamanho": "",
    "outros_nomes": [
     "papel toalha kitchen 120 folhas com 2 unid"
+   ]
+  },
+  {
+   "arquivo": "papel-toalha-mili-gran-chef-200-folhas.jpg",
+   "produto": "Papel-Toalha Mili Gran Chef (200 Folhas)",
+   "tamanho": "",
+   "outros_nomes": [
+    "papel toalha mili gran chef 200 folhas"
    ]
   },
   {
@@ -11924,7 +11966,8 @@
    "tamanho": "85 g",
    "outros_nomes": [
     "sabonete em barra nivea hidratante aveia flow pack 85g",
-    "sabonete em barra nivea aveia 85g"
+    "sabonete em barra nivea aveia 85g",
+    "sabonete barra hidratante aveia nivea flow pack 85g"
    ]
   },
   {
@@ -11940,7 +11983,8 @@
    "produto": "Sabonete em Barra Nivea Hidratante Leite Flow Pack 85g",
    "tamanho": "85 g",
    "outros_nomes": [
-    "sabonete em barra nivea hidratante leite flow pack 85g"
+    "sabonete em barra nivea hidratante leite flow pack 85g",
+    "sabonete barra hidratante leite nivea flow pack 85g"
    ]
   },
   {
@@ -12275,6 +12319,22 @@
    ]
   },
   {
+   "arquivo": "saco-para-lixo-proeza-100l-com-5und.jpg",
+   "produto": "Saco Para Lixo Proeza 100L Com 5Und",
+   "tamanho": "100000 ml",
+   "outros_nomes": [
+    "saco para lixo proeza 100l com 5und"
+   ]
+  },
+  {
+   "arquivo": "saco-para-lixo-proeza-30l-com-10und.jpg",
+   "produto": "Saco Para Lixo Proeza 30L Com 10Und",
+   "tamanho": "30000 ml",
+   "outros_nomes": [
+    "saco para lixo proeza 30l com 10und"
+   ]
+  },
+  {
    "arquivo": "sal-cisne-fino-1kg.jpg",
    "produto": "Sal Cisne Fino 1Kg",
    "tamanho": "1000 g",
@@ -12594,6 +12654,22 @@
    "tamanho": "75 g",
    "outros_nomes": [
     "sardinha com oleo 88 lata abre facil 75g"
+   ]
+  },
+  {
+   "arquivo": "sardinha-coqueiro-com-molho-de-tomate-125g.jpg",
+   "produto": "Sardinha Coqueiro Com Molho De Tomate 125G",
+   "tamanho": "125 g",
+   "outros_nomes": [
+    "sardinha coqueiro com molho de tomate 125g"
+   ]
+  },
+  {
+   "arquivo": "sardinha-coqueiro-com-oleo-125g.jpg",
+   "produto": "Sardinha Coqueiro Com Óleo 125G",
+   "tamanho": "125 g",
+   "outros_nomes": [
+    "sardinha coqueiro com oleo 125g"
    ]
   },
   {
@@ -12973,6 +13049,14 @@
    "tamanho": "1300 ml",
    "outros_nomes": [
     "sorvete nobrelli duo baunilha e morango pote 1,3 litros"
+   ]
+  },
+  {
+   "arquivo": "sorvete-nobrelli-duo-nata-e-chocolate-pote-1-3-litros.jpg",
+   "produto": "Sorvete Nobrelli Duo Nata e Chocolate Pote 1,3 Litros",
+   "tamanho": "1300 ml",
+   "outros_nomes": [
+    "sorvete nobrelli duo nata e chocolate pote 1,3 litros"
    ]
   },
   {
