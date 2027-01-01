@@ -1,6 +1,6 @@
 {
- "atualizado": "2026-12-31 13:02",
- "total": 1660,
+ "atualizado": "2027-01-01 05:05",
+ "total": 1663,
  "fotos": [
   {
    "arquivo": "abacaxi-em-calda-tozzi-400g.jpg",
@@ -444,7 +444,8 @@
    "tamanho": "",
    "outros_nomes": [
     "agua sanitaria qboa 1 litro",
-    "agua sanitaria qboa frasco 1l"
+    "agua sanitaria qboa frasco 1l",
+    "agua sanitaria qboa"
    ]
   },
   {
@@ -662,7 +663,8 @@
    "produto": "Amaciante De Roupas Ype (20",
    "tamanho": "",
    "outros_nomes": [
-    "amaciante de roupas ype 20"
+    "amaciante de roupas ype 20",
+    "amaciante de omo todo ciclo roupas ype caixa 2kg"
    ]
   },
   {
@@ -3796,6 +3798,14 @@
    ]
   },
   {
+   "arquivo": "creme-de-ricota-galbani-200g.jpg",
+   "produto": "Creme De Ricota Galbani 200G",
+   "tamanho": "200 g",
+   "outros_nomes": [
+    "creme de ricota galbani 200g"
+   ]
+  },
+  {
    "arquivo": "creme-dental-closeip-triple-hortela-70g.jpg",
    "produto": "Creme Dental Closeip Triple Hortelã 70g",
    "tamanho": "70 g",
@@ -4231,6 +4241,14 @@
    "tamanho": "2000 ml",
    "outros_nomes": [
     "desinfetante urca lavanda 2l"
+   ]
+  },
+  {
+   "arquivo": "desinfetante-uso-geral-ki-joia-lavanda-transparente-2l.jpg",
+   "produto": "Desinfetante Uso Geral Ki-Joia Lavanda Transparente 2l",
+   "tamanho": "2000 ml",
+   "outros_nomes": [
+    "desinfetante uso geral ki joia lavanda transparente 2l"
    ]
   },
   {
@@ -5259,6 +5277,14 @@
    "tamanho": "100 g",
    "outros_nomes": [
     "fermento em po royal 100g"
+   ]
+  },
+  {
+   "arquivo": "figado-de-frango-resf-preco-por-quilo-na-bandeja.jpg",
+   "produto": "Fígado de Frango Resf Preço por quilo na bandeja",
+   "tamanho": "",
+   "outros_nomes": [
+    "figado de frango resf preco por quilo na bandeja"
    ]
   },
   {
@@ -9820,7 +9846,8 @@
    "produto": "Papel-Toalha Mili Gran Chef (200 Folhas)",
    "tamanho": "",
    "outros_nomes": [
-    "papel toalha mili gran chef 200 folhas"
+    "papel toalha mili gran chef 200 folhas",
+    "papel toalha mili suco del valle gran chef 200 folhas frut pet i,sl"
    ]
   },
   {
